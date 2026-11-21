@@ -1,0 +1,6 @@
+Command: lean verification/work/MainSuffixAddressCanonicalAudit.lean
+'SchurFormal.MainVM.suffix_address_abstract' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchurFormal.MainVM.main_suffix_data_address_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SchurFormal.MainVM.main_suffix_heap_address' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Remote Lean exit: 0

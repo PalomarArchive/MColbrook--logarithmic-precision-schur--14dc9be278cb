@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "scope": "Static packaging checks only; not a Lean kernel, axiom-closure or full Comparator check",
+  "policy_checked": "Official Palomar submission requirements inspected 2026-11-20; minimum v4.35.0-rc2",
+  "root": ".",
+  "file_count": 1493,
+  "package_bytes_excluding_build_caches": 11919729,
+  "solution_local_module_count": 1436,
+  "challenge_lines": 310,
+  "challenge_bytes": 14005,
+  "checks": [
+    "file inventory, module headers, source-size limits, no external symlinks/submodules/LFS or compiled artifacts",
+    "separate Challenge, identical model definitions and one deliberate statement hole",
+    "complete local Solution import closure and absence of explicit proof holes/custom axioms/native trust",
+    "every registered proof source exists and matches the exact Solution import closure",
+    "main Comparator configuration, three permitted axioms and pinned public dependencies/toolchain",
+    "metadata identity, classification, methods, reviews, source-origin profile, main result and Apache-2.0 declaration"
+  ],
+  "warnings": [
+    "Challenge exceeds the preferred 300 lines or 32 KiB; it remains below the hard size limits"
+  ],
+  "errors": []
+}

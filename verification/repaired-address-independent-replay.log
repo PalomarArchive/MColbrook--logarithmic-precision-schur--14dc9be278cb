@@ -1,0 +1,3 @@
+Command: lean -o .lake/build/lib/lean/verification/work/MainSweepHeapResourcesIntegratedReplay.olean verification/work/MainSweepHeapResourcesIntegratedReplay.lean
+
+Remote Lean exit: 0

@@ -1,0 +1,4 @@
+Command: lean -o .lake/build/lib/lean/Solution.olean Solution.lean
+'SchurFormal.main_result' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+Remote Lean exit: 0

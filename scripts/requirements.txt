@@ -1,0 +1,2 @@
+# Only needed for the optional full metadata-schema validation.
+jsonschema==4.23.0

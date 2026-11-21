@@ -1,0 +1,133 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "Schur decomposition with logarithmic precision in cubic time up to squared logarithmic factors",
+    "description": "A finite randomised floating-point program computes an approximate complex Schur decomposition for every input of spectral norm at most one. For tolerance delta and requested failure probability p in (0,1/2), the joint residual and orthogonality errors are at most delta with probability at least 1-p. The program uses logarithmically many significand and natural control-word bits, and cubic work times a squared logarithm. Exact triangular storage and the work bound hold on every execution.",
+    "authors": [
+      "Matthew J. Colbrook"
+    ],
+    "responsible_maintainers": [
+      "Matthew J. Colbrook"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.NA"
+    ],
+    "msc2020": [
+      "65F15",
+      "65G50",
+      "68W20",
+      "15A16"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Schur decomposition with logarithmic precision in cubic time up to logarithmic factors",
+      "authors": [
+        "Matthew J. Colbrook"
+      ],
+      "type": "paper",
+      "id": "author-manuscript-main-theorem-2026-11-20",
+      "location": "sources/paper-main-theorem.tex, thm:main",
+      "relationship": "formalizes",
+      "author_endorsement": "participated",
+      "note": "The exact main theorem is retained as a manuscript excerpt. The complete main claim is formalized. Some intermediate estimates use a different proved route, described in fidelity.divergences and PROOF.md."
+    },
+    {
+      "title": "OpenProblemsInNLA IE-08 Lean statement",
+      "type": "other",
+      "id": "https://github.com/ajt60gaibb/OpenProblemsInNLA/blob/main/lean-statements/NLA/Statements/IE08.lean",
+      "relationship": "adapts",
+      "note": "The finite-register statement infrastructure is adapted. This source supplies a proposition, not a completed proof of the present requested-confidence theorem."
+    }
+  ],
+  "related_formalizations": [
+    {
+      "id": "https://github.com/ajt60gaibb/OpenProblemsInNLA/tree/main/lean-statements",
+      "relationship": "adapts",
+      "note": "Related statement infrastructure with different confidence and work conventions. No upstream completed Schur proof is claimed."
+    }
+  ],
+  "status": {
+    "scope": "The complete unchanged MainTheorem passed the full submission build, its exact three-axiom audit and Lean Comparator against the independent Challenge. The pinned NanoDa checker and Lean default kernel both accepted the full exported proof. The local run used 32 NanoDa workers, changing scheduling only. All checked input files and the manuscript remained unchanged. This is local evidence, not Palomar production or editorial acceptance.",
+    "main_results": [
+      {
+        "declaration": "SchurFormal.main_result",
+        "file": "Solution.lean",
+        "sorry_count": 0,
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "comparator_config": "comparator.json",
+        "literature_dependencies": []
+      }
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "OpenAI Codex; exact model identifiers were not retained"
+        ],
+        "framework": "Human-directed OpenAI Codex multi-agent workflow",
+        "tool_setup": "AI-assisted source comparison, Lean proof development, checking helpers, parallel kernel builds, numerical tactics checked by Lean, and separately labelled AI source reviews. Generated certificates are checked by Lean rather than trusted as proof oracles.",
+        "cost": {
+          "wall_time": "not tracked",
+          "spend_usd": "not tracked",
+          "hardware": "Local workstation and remote Linux proof builds"
+        },
+        "prompting_notes": "The author requested the full main theorem without statement weakening or unproved assumptions, independent AI checks, and an unchanged manuscript and numerical files. An earlier full comparison was deferred, then the author explicitly authorised completion. The successful full local run used a scheduling-only 32-worker NanoDa adapter with the same pinned checker and axiom settings."
+      }
+    ],
+    "notes": "Human authorship and responsibility are distinct from the material AI contribution. There is no claim of independent human certification."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "Codex statement-fidelity review agent (AI)",
+      "Codex scalar and full-orbit review agent (AI)",
+      "Codex proof-dependencies review agent (AI)",
+      "Codex rounding and operational review agent (AI)"
+    ],
+    "notes": "Separate AI reviews cover the paper statement, Challenge, mathematical and operational dependencies, final assembly and equivalent address-proof repair. Authorship overlap is disclosed. Current package fidelity is reviewed in reviews/main-theorem-fidelity.md. The reviews are not human peer review, a completed full-main Comparator result or Palomar acceptance."
+  },
+  "fidelity": {
+    "divergences": "The full main statement, schedule and conclusions are preserved. The formal Gaussian gap coefficient is 2304 rather than the paper's intermediate 576, giving total failure at most 31*p/32 under the unchanged schedule. The sharper coefficient and the paper's intermediate 5*p/8 ledger are not claimed as formalized. Binary exponents are unrestricted and half ties round upward. There is no bounded-exponent hardware, bit-complexity or end-to-end numerical-software refinement claim. Not every intermediate claim or citation in the paper is formalized."
+  },
+  "alignment": {
+    "namespace": "SchurFormal",
+    "statements": [
+      {
+        "source": "Paper main theorem, thm:main",
+        "lean": "SchurFormal.main_result",
+        "module": "Solution",
+        "status": "proved; full Lean Comparator and NanoDa checks passed",
+        "note": "One fixed program and universal constant, all real tolerance and confidence requests through every valid dyadic encoding, joint original-input errors, exact triangularity, every-execution work and precision bounds."
+      }
+    ]
+  },
+  "verification": {
+    "lean": "v4.35.0-rc3",
+    "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
+    "dependency_lock": "lake-manifest.json",
+    "local_static_check": "python3 scripts/check-package.py --output verification/package-check.json",
+    "reproduce_full_check": "SCHUR_NANODA_THREADS=32 bash scripts/check-main.sh",
+    "full_main_comparator": "PASS: complete local main-theorem comparison, NanoDa and Lean default kernel",
+    "evidence_index": "verification/README.md",
+    "evidence": [
+      "verification/check-result.json",
+      "verification/full-submission-check.log",
+      "verification/full-main-comparator.log",
+      "verification/full-main-axioms.log",
+      "verification/full-main-axiom-policy.log",
+      "verification/checker-versions.log",
+      "verification/checker-configuration.json"
+    ]
+  },
+  "acknowledgements": "Lean, Mathlib and its contributors, the public OpenProblemsInNLA statement infrastructure, Palomar's public submission documentation, and OpenAI Codex assistance."
+}

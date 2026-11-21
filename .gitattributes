@@ -1,0 +1,16 @@
+* text=auto
+# The verified Lean sources have mixed line endings. Keep their exact bytes.
+*.lean -text
+verification/*.log -text
+sources/paper-main-theorem.tex -text
+*.toml text eol=lf
+*.json text eol=lf
+# Preserve the Lake inputs from the checked build as well.
+lakefile.toml -text !eol
+lake-manifest.json -text !eol
+lean-toolchain text eol=lf
+sources/mathlib-lean-toolchain text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.sh text eol=lf
+*.py text eol=lf

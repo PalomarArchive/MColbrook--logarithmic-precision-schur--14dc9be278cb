@@ -1,0 +1,3 @@
+Command: lean -o .lake/build/lib/lean/Schur/MainSweepHeapResources.olean Schur/MainSweepHeapResources.lean
+
+Remote Lean exit: 0

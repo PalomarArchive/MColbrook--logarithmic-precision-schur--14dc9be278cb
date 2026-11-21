@@ -1,0 +1,13 @@
+% Exact excerpt from the manuscript on 20 November 2026.
+\begin{theorem}\label{thm:main}
+There are a randomised floating-point algorithm and a universal constant $C>0$ with the following guarantees. For every integer $n\ge1$, every matrix $A\in\C^{n\times n}$ satisfying $\|A\|\le1$, every tolerance $0<\delta<1/2$, and every requested failure probability $0<p<1/2$, the algorithm needs at most
+\[
+ Cn^3\log^2(n/(\delta p))
+\]
+arithmetic operations and at most $C\log(n/(\delta p))$ mantissa bits per real component. The same constant applies for every $n,\delta,p$. It returns stored matrices $Q,T\in\C^{n\times n}$, with $T$ exactly upper triangular, and jointly with probability at least $1-p$,
+\begin{equation}\label{eq:target}
+ \|A-QTQ^*\|\le\delta,
+ \qquad \|Q^*Q-I\|\le\delta.
+\end{equation}
+No diagonalisability or eigenvalue-separation assumption is imposed on the input. Every execution satisfies the work bound, whether or not the residual guarantee succeeds.
+\end{theorem}

@@ -1,0 +1,4 @@
+Command: python scripts/check-main-axioms.py verification/main-solution-lean.log
+PASS: SchurFormal.main_result uses only Classical.choice, Quot.sound, propext
+Exit: 0
+Scope: retained pre-address-repair full main Lean check, not a new build.

@@ -1,0 +1,7195 @@
+{
+  "date": "2026-11-20",
+  "selection": "Exact recursive local import closure of Solution, plus the independent Challenge and a minimal Schur aggregate.",
+  "proof_bytes_unchanged": true,
+  "local_proof_modules": 1436,
+  "files": [
+    {
+      "module": "Schur.ActiveReturnUnique",
+      "file": "Schur/ActiveReturnUnique.lean",
+      "bytes": 958
+    },
+    {
+      "module": "Schur.ActualSignIteration",
+      "file": "Schur/ActualSignIteration.lean",
+      "bytes": 8465
+    },
+    {
+      "module": "Schur.AdaptiveHistory",
+      "file": "Schur/AdaptiveHistory.lean",
+      "bytes": 12656
+    },
+    {
+      "module": "Schur.AdaptiveWeightedHistory",
+      "file": "Schur/AdaptiveWeightedHistory.lean",
+      "bytes": 7141
+    },
+    {
+      "module": "Schur.AdjointBounds",
+      "file": "Schur/AdjointBounds.lean",
+      "bytes": 5775
+    },
+    {
+      "module": "Schur.AdjointDisjointMemory",
+      "file": "Schur/AdjointDisjointMemory.lean",
+      "bytes": 6087
+    },
+    {
+      "module": "Schur.AdjointIndices",
+      "file": "Schur/AdjointIndices.lean",
+      "bytes": 1642
+    },
+    {
+      "module": "Schur.AdjointMemory",
+      "file": "Schur/AdjointMemory.lean",
+      "bytes": 7123
+    },
+    {
+      "module": "Schur.AdjointProgram",
+      "file": "Schur/AdjointProgram.lean",
+      "bytes": 10875
+    },
+    {
+      "module": "Schur.AdjointRefinement",
+      "file": "Schur/AdjointRefinement.lean",
+      "bytes": 2426
+    },
+    {
+      "module": "Schur.AlignedChildCells",
+      "file": "Schur/AlignedChildCells.lean",
+      "bytes": 8184
+    },
+    {
+      "module": "Schur.AlignedChildSpectrum",
+      "file": "Schur/AlignedChildSpectrum.lean",
+      "bytes": 4427
+    },
+    {
+      "module": "Schur.BFSActualNumericalAllPaths",
+      "file": "Schur/BFSActualNumericalAllPaths.lean",
+      "bytes": 4227
+    },
+    {
+      "module": "Schur.BFSActualNumericalBounds",
+      "file": "Schur/BFSActualNumericalBounds.lean",
+      "bytes": 6768
+    },
+    {
+      "module": "Schur.BFSActualNumericalCall",
+      "file": "Schur/BFSActualNumericalCall.lean",
+      "bytes": 4380
+    },
+    {
+      "module": "Schur.BFSActualNumericalTrace",
+      "file": "Schur/BFSActualNumericalTrace.lean",
+      "bytes": 7743
+    },
+    {
+      "module": "Schur.BFSActualPrograms",
+      "file": "Schur/BFSActualPrograms.lean",
+      "bytes": 936
+    },
+    {
+      "module": "Schur.BFSActualSplitInputs",
+      "file": "Schur/BFSActualSplitInputs.lean",
+      "bytes": 3541
+    },
+    {
+      "module": "Schur.BFSAllPathParentFrame",
+      "file": "Schur/BFSAllPathParentFrame.lean",
+      "bytes": 1927
+    },
+    {
+      "module": "Schur.BFSAllPathsHead",
+      "file": "Schur/BFSAllPathsHead.lean",
+      "bytes": 7523
+    },
+    {
+      "module": "Schur.BFSAllPathsHeadTrace",
+      "file": "Schur/BFSAllPathsHeadTrace.lean",
+      "bytes": 8710
+    },
+    {
+      "module": "Schur.BFSAllPathsInitialization",
+      "file": "Schur/BFSAllPathsInitialization.lean",
+      "bytes": 4532
+    },
+    {
+      "module": "Schur.BFSAllPathsLevel",
+      "file": "Schur/BFSAllPathsLevel.lean",
+      "bytes": 3739
+    },
+    {
+      "module": "Schur.BFSAllPathsLevelReturn",
+      "file": "Schur/BFSAllPathsLevelReturn.lean",
+      "bytes": 1638
+    },
+    {
+      "module": "Schur.BFSAllPathsParentInvariant",
+      "file": "Schur/BFSAllPathsParentInvariant.lean",
+      "bytes": 3996
+    },
+    {
+      "module": "Schur.BFSAllPathsSuffixComposition",
+      "file": "Schur/BFSAllPathsSuffixComposition.lean",
+      "bytes": 7760
+    },
+    {
+      "module": "Schur.BFSAllPathsSweepComposition",
+      "file": "Schur/BFSAllPathsSweepComposition.lean",
+      "bytes": 2883
+    },
+    {
+      "module": "Schur.BFSAllPathsSweepFold",
+      "file": "Schur/BFSAllPathsSweepFold.lean",
+      "bytes": 3268
+    },
+    {
+      "module": "Schur.BFSAllPathsSweepInvariant",
+      "file": "Schur/BFSAllPathsSweepInvariant.lean",
+      "bytes": 3829
+    },
+    {
+      "module": "Schur.BFSBoundaryLoadedPrefix",
+      "file": "Schur/BFSBoundaryLoadedPrefix.lean",
+      "bytes": 4945
+    },
+    {
+      "module": "Schur.BFSCellCallTrace",
+      "file": "Schur/BFSCellCallTrace.lean",
+      "bytes": 2594
+    },
+    {
+      "module": "Schur.BFSCellCopyNaturalBounds",
+      "file": "Schur/BFSCellCopyNaturalBounds.lean",
+      "bytes": 4137
+    },
+    {
+      "module": "Schur.BFSCellMemoryFrame",
+      "file": "Schur/BFSCellMemoryFrame.lean",
+      "bytes": 1922
+    },
+    {
+      "module": "Schur.BFSCellMutation",
+      "file": "Schur/BFSCellMutation.lean",
+      "bytes": 4784
+    },
+    {
+      "module": "Schur.BFSCellPhaseNaturalBounds",
+      "file": "Schur/BFSCellPhaseNaturalBounds.lean",
+      "bytes": 6224
+    },
+    {
+      "module": "Schur.BFSControlNaturalReset",
+      "file": "Schur/BFSControlNaturalReset.lean",
+      "bytes": 5693
+    },
+    {
+      "module": "Schur.BFSDescriptorTrace",
+      "file": "Schur/BFSDescriptorTrace.lean",
+      "bytes": 473
+    },
+    {
+      "module": "Schur.BFSDyadicMidpoints",
+      "file": "Schur/BFSDyadicMidpoints.lean",
+      "bytes": 1445
+    },
+    {
+      "module": "Schur.BFSExtractionNaturalBounds",
+      "file": "Schur/BFSExtractionNaturalBounds.lean",
+      "bytes": 4217
+    },
+    {
+      "module": "Schur.BFSExtractionTrace",
+      "file": "Schur/BFSExtractionTrace.lean",
+      "bytes": 3982
+    },
+    {
+      "module": "Schur.BFSFrameAppend",
+      "file": "Schur/BFSFrameAppend.lean",
+      "bytes": 3124
+    },
+    {
+      "module": "Schur.BFSFrameCopyMemory",
+      "file": "Schur/BFSFrameCopyMemory.lean",
+      "bytes": 1925
+    },
+    {
+      "module": "Schur.BFSFrameCopyNaturalBounds",
+      "file": "Schur/BFSFrameCopyNaturalBounds.lean",
+      "bytes": 4176
+    },
+    {
+      "module": "Schur.BFSFrameCopyTrace",
+      "file": "Schur/BFSFrameCopyTrace.lean",
+      "bytes": 4483
+    },
+    {
+      "module": "Schur.BFSFrameParentAllPaths",
+      "file": "Schur/BFSFrameParentAllPaths.lean",
+      "bytes": 7360
+    },
+    {
+      "module": "Schur.BFSFrameParentNaturalBounds",
+      "file": "Schur/BFSFrameParentNaturalBounds.lean",
+      "bytes": 4077
+    },
+    {
+      "module": "Schur.BFSFrameParentProtectedPrefix",
+      "file": "Schur/BFSFrameParentProtectedPrefix.lean",
+      "bytes": 3071
+    },
+    {
+      "module": "Schur.BFSGenericCopyTrace",
+      "file": "Schur/BFSGenericCopyTrace.lean",
+      "bytes": 1488
+    },
+    {
+      "module": "Schur.BFSGenericFillTrace",
+      "file": "Schur/BFSGenericFillTrace.lean",
+      "bytes": 2498
+    },
+    {
+      "module": "Schur.BFSHeadCounters",
+      "file": "Schur/BFSHeadCounters.lean",
+      "bytes": 1833
+    },
+    {
+      "module": "Schur.BFSHeadRefinement",
+      "file": "Schur/BFSHeadRefinement.lean",
+      "bytes": 6643
+    },
+    {
+      "module": "Schur.BFSHeapInitialization",
+      "file": "Schur/BFSHeapInitialization.lean",
+      "bytes": 3489
+    },
+    {
+      "module": "Schur.BFSHeapLayout",
+      "file": "Schur/BFSHeapLayout.lean",
+      "bytes": 4372
+    },
+    {
+      "module": "Schur.BFSIdentityCallNaturalBounds",
+      "file": "Schur/BFSIdentityCallNaturalBounds.lean",
+      "bytes": 3729
+    },
+    {
+      "module": "Schur.BFSIdentityMemory",
+      "file": "Schur/BFSIdentityMemory.lean",
+      "bytes": 3505
+    },
+    {
+      "module": "Schur.BFSIdentityNaturalBounds",
+      "file": "Schur/BFSIdentityNaturalBounds.lean",
+      "bytes": 4533
+    },
+    {
+      "module": "Schur.BFSIdentityTrace",
+      "file": "Schur/BFSIdentityTrace.lean",
+      "bytes": 5867
+    },
+    {
+      "module": "Schur.BFSInitializationBounds",
+      "file": "Schur/BFSInitializationBounds.lean",
+      "bytes": 8508
+    },
+    {
+      "module": "Schur.BFSInitializationCalls",
+      "file": "Schur/BFSInitializationCalls.lean",
+      "bytes": 3214
+    },
+    {
+      "module": "Schur.BFSInitializationControls",
+      "file": "Schur/BFSInitializationControls.lean",
+      "bytes": 7080
+    },
+    {
+      "module": "Schur.BFSInitializationExecution",
+      "file": "Schur/BFSInitializationExecution.lean",
+      "bytes": 6937
+    },
+    {
+      "module": "Schur.BFSInitializationLayout",
+      "file": "Schur/BFSInitializationLayout.lean",
+      "bytes": 5185
+    },
+    {
+      "module": "Schur.BFSInitializationTrace",
+      "file": "Schur/BFSInitializationTrace.lean",
+      "bytes": 3900
+    },
+    {
+      "module": "Schur.BFSInitializationValue",
+      "file": "Schur/BFSInitializationValue.lean",
+      "bytes": 6308
+    },
+    {
+      "module": "Schur.BFSKernelMemoryFrame",
+      "file": "Schur/BFSKernelMemoryFrame.lean",
+      "bytes": 3207
+    },
+    {
+      "module": "Schur.BFSLevelBlockContext",
+      "file": "Schur/BFSLevelBlockContext.lean",
+      "bytes": 1857
+    },
+    {
+      "module": "Schur.BFSLevelBoundaryBounded",
+      "file": "Schur/BFSLevelBoundaryBounded.lean",
+      "bytes": 8108
+    },
+    {
+      "module": "Schur.BFSLevelBoundaryFull",
+      "file": "Schur/BFSLevelBoundaryFull.lean",
+      "bytes": 5795
+    },
+    {
+      "module": "Schur.BFSLevelBoundaryTrace",
+      "file": "Schur/BFSLevelBoundaryTrace.lean",
+      "bytes": 9743
+    },
+    {
+      "module": "Schur.BFSLevelBranches",
+      "file": "Schur/BFSLevelBranches.lean",
+      "bytes": 7256
+    },
+    {
+      "module": "Schur.BFSLevelCellCalls",
+      "file": "Schur/BFSLevelCellCalls.lean",
+      "bytes": 6500
+    },
+    {
+      "module": "Schur.BFSLevelCellCopy",
+      "file": "Schur/BFSLevelCellCopy.lean",
+      "bytes": 5531
+    },
+    {
+      "module": "Schur.BFSLevelCellPhases",
+      "file": "Schur/BFSLevelCellPhases.lean",
+      "bytes": 4907
+    },
+    {
+      "module": "Schur.BFSLevelControls",
+      "file": "Schur/BFSLevelControls.lean",
+      "bytes": 88851
+    },
+    {
+      "module": "Schur.BFSLevelCopyCall",
+      "file": "Schur/BFSLevelCopyCall.lean",
+      "bytes": 4899
+    },
+    {
+      "module": "Schur.BFSLevelCopyInputs",
+      "file": "Schur/BFSLevelCopyInputs.lean",
+      "bytes": 5340
+    },
+    {
+      "module": "Schur.BFSLevelCopyReturn",
+      "file": "Schur/BFSLevelCopyReturn.lean",
+      "bytes": 2515
+    },
+    {
+      "module": "Schur.BFSLevelCounterFrame",
+      "file": "Schur/BFSLevelCounterFrame.lean",
+      "bytes": 10357
+    },
+    {
+      "module": "Schur.BFSLevelCutDispatch",
+      "file": "Schur/BFSLevelCutDispatch.lean",
+      "bytes": 1997
+    },
+    {
+      "module": "Schur.BFSLevelExceptions",
+      "file": "Schur/BFSLevelExceptions.lean",
+      "bytes": 2930
+    },
+    {
+      "module": "Schur.BFSLevelExtractedValue",
+      "file": "Schur/BFSLevelExtractedValue.lean",
+      "bytes": 6141
+    },
+    {
+      "module": "Schur.BFSLevelExtraction",
+      "file": "Schur/BFSLevelExtraction.lean",
+      "bytes": 4395
+    },
+    {
+      "module": "Schur.BFSLevelFrameControl",
+      "file": "Schur/BFSLevelFrameControl.lean",
+      "bytes": 3295
+    },
+    {
+      "module": "Schur.BFSLevelFrameCopy",
+      "file": "Schur/BFSLevelFrameCopy.lean",
+      "bytes": 4385
+    },
+    {
+      "module": "Schur.BFSLevelFrameRefinement",
+      "file": "Schur/BFSLevelFrameRefinement.lean",
+      "bytes": 9882
+    },
+    {
+      "module": "Schur.BFSLevelIdentity",
+      "file": "Schur/BFSLevelIdentity.lean",
+      "bytes": 5467
+    },
+    {
+      "module": "Schur.BFSLevelIdentityCalls",
+      "file": "Schur/BFSLevelIdentityCalls.lean",
+      "bytes": 7583
+    },
+    {
+      "module": "Schur.BFSLevelIdentityValue",
+      "file": "Schur/BFSLevelIdentityValue.lean",
+      "bytes": 2078
+    },
+    {
+      "module": "Schur.BFSLevelInitialization",
+      "file": "Schur/BFSLevelInitialization.lean",
+      "bytes": 4032
+    },
+    {
+      "module": "Schur.BFSLevelInitializationBounds",
+      "file": "Schur/BFSLevelInitializationBounds.lean",
+      "bytes": 4928
+    },
+    {
+      "module": "Schur.BFSLevelInitializationFrame",
+      "file": "Schur/BFSLevelInitializationFrame.lean",
+      "bytes": 11801
+    },
+    {
+      "module": "Schur.BFSLevelInitializationMemory",
+      "file": "Schur/BFSLevelInitializationMemory.lean",
+      "bytes": 2603
+    },
+    {
+      "module": "Schur.BFSLevelLayout",
+      "file": "Schur/BFSLevelLayout.lean",
+      "bytes": 24547
+    },
+    {
+      "module": "Schur.BFSLevelLinking",
+      "file": "Schur/BFSLevelLinking.lean",
+      "bytes": 62953
+    },
+    {
+      "module": "Schur.BFSLevelLiteralArithmetic",
+      "file": "Schur/BFSLevelLiteralArithmetic.lean",
+      "bytes": 570
+    },
+    {
+      "module": "Schur.BFSLevelLoadedMidpoint",
+      "file": "Schur/BFSLevelLoadedMidpoint.lean",
+      "bytes": 2797
+    },
+    {
+      "module": "Schur.BFSLevelMatrixCalls",
+      "file": "Schur/BFSLevelMatrixCalls.lean",
+      "bytes": 4423
+    },
+    {
+      "module": "Schur.BFSLevelMidpointCall",
+      "file": "Schur/BFSLevelMidpointCall.lean",
+      "bytes": 3729
+    },
+    {
+      "module": "Schur.BFSLevelMidpointFrame",
+      "file": "Schur/BFSLevelMidpointFrame.lean",
+      "bytes": 2849
+    },
+    {
+      "module": "Schur.BFSLevelNontrivialCuts",
+      "file": "Schur/BFSLevelNontrivialCuts.lean",
+      "bytes": 10318
+    },
+    {
+      "module": "Schur.BFSLevelNontrivialRank",
+      "file": "Schur/BFSLevelNontrivialRank.lean",
+      "bytes": 4770
+    },
+    {
+      "module": "Schur.BFSLevelNumericalCall",
+      "file": "Schur/BFSLevelNumericalCall.lean",
+      "bytes": 4232
+    },
+    {
+      "module": "Schur.BFSLevelNumericalEntry",
+      "file": "Schur/BFSLevelNumericalEntry.lean",
+      "bytes": 5145
+    },
+    {
+      "module": "Schur.BFSLevelNumericalEntryCut",
+      "file": "Schur/BFSLevelNumericalEntryCut.lean",
+      "bytes": 2540
+    },
+    {
+      "module": "Schur.BFSLevelNumericalEntryFrame",
+      "file": "Schur/BFSLevelNumericalEntryFrame.lean",
+      "bytes": 4941
+    },
+    {
+      "module": "Schur.BFSLevelPhases",
+      "file": "Schur/BFSLevelPhases.lean",
+      "bytes": 28775
+    },
+    {
+      "module": "Schur.BFSLevelPreparation",
+      "file": "Schur/BFSLevelPreparation.lean",
+      "bytes": 3574
+    },
+    {
+      "module": "Schur.BFSLevelRankMemory",
+      "file": "Schur/BFSLevelRankMemory.lean",
+      "bytes": 3392
+    },
+    {
+      "module": "Schur.BFSLevelRankPartition",
+      "file": "Schur/BFSLevelRankPartition.lean",
+      "bytes": 5787
+    },
+    {
+      "module": "Schur.BFSLevelReadyBasisOrder",
+      "file": "Schur/BFSLevelReadyBasisOrder.lean",
+      "bytes": 1848
+    },
+    {
+      "module": "Schur.BFSLevelReadyBasisValue",
+      "file": "Schur/BFSLevelReadyBasisValue.lean",
+      "bytes": 5700
+    },
+    {
+      "module": "Schur.BFSLevelReturns",
+      "file": "Schur/BFSLevelReturns.lean",
+      "bytes": 10480
+    },
+    {
+      "module": "Schur.BFSLevelScalarBlock",
+      "file": "Schur/BFSLevelScalarBlock.lean",
+      "bytes": 3384
+    },
+    {
+      "module": "Schur.BFSLevelScalarParent",
+      "file": "Schur/BFSLevelScalarParent.lean",
+      "bytes": 5390
+    },
+    {
+      "module": "Schur.BFSLevelScalarRefinement",
+      "file": "Schur/BFSLevelScalarRefinement.lean",
+      "bytes": 3164
+    },
+    {
+      "module": "Schur.BFSLevelSuffixBasisBounds",
+      "file": "Schur/BFSLevelSuffixBasisBounds.lean",
+      "bytes": 4499
+    },
+    {
+      "module": "Schur.BFSLevelSuffixBasisTotal",
+      "file": "Schur/BFSLevelSuffixBasisTotal.lean",
+      "bytes": 3082
+    },
+    {
+      "module": "Schur.BFSLevelSuffixBounds",
+      "file": "Schur/BFSLevelSuffixBounds.lean",
+      "bytes": 4611
+    },
+    {
+      "module": "Schur.BFSLevelSuffixContext",
+      "file": "Schur/BFSLevelSuffixContext.lean",
+      "bytes": 2746
+    },
+    {
+      "module": "Schur.BFSLevelSuffixControl",
+      "file": "Schur/BFSLevelSuffixControl.lean",
+      "bytes": 8568
+    },
+    {
+      "module": "Schur.BFSLevelSuffixFinalStageBounds",
+      "file": "Schur/BFSLevelSuffixFinalStageBounds.lean",
+      "bytes": 8827
+    },
+    {
+      "module": "Schur.BFSLevelSuffixFinalStages",
+      "file": "Schur/BFSLevelSuffixFinalStages.lean",
+      "bytes": 7987
+    },
+    {
+      "module": "Schur.BFSLevelSuffixFrame",
+      "file": "Schur/BFSLevelSuffixFrame.lean",
+      "bytes": 3022
+    },
+    {
+      "module": "Schur.BFSLevelSuffixGuard",
+      "file": "Schur/BFSLevelSuffixGuard.lean",
+      "bytes": 3402
+    },
+    {
+      "module": "Schur.BFSLevelSuffixGuardBounds",
+      "file": "Schur/BFSLevelSuffixGuardBounds.lean",
+      "bytes": 2939
+    },
+    {
+      "module": "Schur.BFSLevelSuffixGuardStage",
+      "file": "Schur/BFSLevelSuffixGuardStage.lean",
+      "bytes": 4940
+    },
+    {
+      "module": "Schur.BFSLevelSuffixGuardStageBounds",
+      "file": "Schur/BFSLevelSuffixGuardStageBounds.lean",
+      "bytes": 5500
+    },
+    {
+      "module": "Schur.BFSLevelSuffixKernel",
+      "file": "Schur/BFSLevelSuffixKernel.lean",
+      "bytes": 2713
+    },
+    {
+      "module": "Schur.BFSLevelSuffixLayout",
+      "file": "Schur/BFSLevelSuffixLayout.lean",
+      "bytes": 2152
+    },
+    {
+      "module": "Schur.BFSLevelSuffixLeftBounds",
+      "file": "Schur/BFSLevelSuffixLeftBounds.lean",
+      "bytes": 3797
+    },
+    {
+      "module": "Schur.BFSLevelSuffixLeftTotal",
+      "file": "Schur/BFSLevelSuffixLeftTotal.lean",
+      "bytes": 2601
+    },
+    {
+      "module": "Schur.BFSLevelSuffixMask",
+      "file": "Schur/BFSLevelSuffixMask.lean",
+      "bytes": 3367
+    },
+    {
+      "module": "Schur.BFSLevelSuffixMatrix",
+      "file": "Schur/BFSLevelSuffixMatrix.lean",
+      "bytes": 4616
+    },
+    {
+      "module": "Schur.BFSLevelSuffixMultiplyStage",
+      "file": "Schur/BFSLevelSuffixMultiplyStage.lean",
+      "bytes": 6380
+    },
+    {
+      "module": "Schur.BFSLevelSuffixMultiplyStageBounds",
+      "file": "Schur/BFSLevelSuffixMultiplyStageBounds.lean",
+      "bytes": 6962
+    },
+    {
+      "module": "Schur.BFSLevelSuffixRawBounds",
+      "file": "Schur/BFSLevelSuffixRawBounds.lean",
+      "bytes": 3835
+    },
+    {
+      "module": "Schur.BFSLevelSuffixRawTotal",
+      "file": "Schur/BFSLevelSuffixRawTotal.lean",
+      "bytes": 2720
+    },
+    {
+      "module": "Schur.BFSLevelSuffixSetupBounds",
+      "file": "Schur/BFSLevelSuffixSetupBounds.lean",
+      "bytes": 2778
+    },
+    {
+      "module": "Schur.BFSLevelSuffixTotal",
+      "file": "Schur/BFSLevelSuffixTotal.lean",
+      "bytes": 2718
+    },
+    {
+      "module": "Schur.BFSLevelSuffixTotalFrame",
+      "file": "Schur/BFSLevelSuffixTotalFrame.lean",
+      "bytes": 4005
+    },
+    {
+      "module": "Schur.BFSLevelSuffixValueModel",
+      "file": "Schur/BFSLevelSuffixValueModel.lean",
+      "bytes": 1929
+    },
+    {
+      "module": "Schur.BFSLevelSuffixValuePrefix",
+      "file": "Schur/BFSLevelSuffixValuePrefix.lean",
+      "bytes": 5176
+    },
+    {
+      "module": "Schur.BFSLevelSuffixValueResult",
+      "file": "Schur/BFSLevelSuffixValueResult.lean",
+      "bytes": 1425
+    },
+    {
+      "module": "Schur.BFSLevelSuffixValueTail",
+      "file": "Schur/BFSLevelSuffixValueTail.lean",
+      "bytes": 7043
+    },
+    {
+      "module": "Schur.BFSLevelTrace",
+      "file": "Schur/BFSLevelTrace.lean",
+      "bytes": 2639
+    },
+    {
+      "module": "Schur.BFSLevelTraceFromHeads",
+      "file": "Schur/BFSLevelTraceFromHeads.lean",
+      "bytes": 9804
+    },
+    {
+      "module": "Schur.BFSLevelTrivialCut",
+      "file": "Schur/BFSLevelTrivialCut.lean",
+      "bytes": 3041
+    },
+    {
+      "module": "Schur.BFSLevelTrivialRanks",
+      "file": "Schur/BFSLevelTrivialRanks.lean",
+      "bytes": 3314
+    },
+    {
+      "module": "Schur.BFSLoadedNumericalAllPaths",
+      "file": "Schur/BFSLoadedNumericalAllPaths.lean",
+      "bytes": 6486
+    },
+    {
+      "module": "Schur.BFSLoadedNumericalRefinement",
+      "file": "Schur/BFSLoadedNumericalRefinement.lean",
+      "bytes": 7958
+    },
+    {
+      "module": "Schur.BFSLoadedNumericalTrace",
+      "file": "Schur/BFSLoadedNumericalTrace.lean",
+      "bytes": 5796
+    },
+    {
+      "module": "Schur.BFSLoadedParentAllPaths",
+      "file": "Schur/BFSLoadedParentAllPaths.lean",
+      "bytes": 7718
+    },
+    {
+      "module": "Schur.BFSLoadedParentRefinement",
+      "file": "Schur/BFSLoadedParentRefinement.lean",
+      "bytes": 4318
+    },
+    {
+      "module": "Schur.BFSLoadedParentTrace",
+      "file": "Schur/BFSLoadedParentTrace.lean",
+      "bytes": 9188
+    },
+    {
+      "module": "Schur.BFSLoadedRequestPrefix",
+      "file": "Schur/BFSLoadedRequestPrefix.lean",
+      "bytes": 4560
+    },
+    {
+      "module": "Schur.BFSLoopAppend",
+      "file": "Schur/BFSLoopAppend.lean",
+      "bytes": 3752
+    },
+    {
+      "module": "Schur.BFSLoopInvariant",
+      "file": "Schur/BFSLoopInvariant.lean",
+      "bytes": 3376
+    },
+    {
+      "module": "Schur.BFSLoopLayout",
+      "file": "Schur/BFSLoopLayout.lean",
+      "bytes": 2706
+    },
+    {
+      "module": "Schur.BFSLoopMemoryFrame",
+      "file": "Schur/BFSLoopMemoryFrame.lean",
+      "bytes": 1825
+    },
+    {
+      "module": "Schur.BFSMarkerPartition",
+      "file": "Schur/BFSMarkerPartition.lean",
+      "bytes": 2860
+    },
+    {
+      "module": "Schur.BFSMarkerSnapshotMemory",
+      "file": "Schur/BFSMarkerSnapshotMemory.lean",
+      "bytes": 2513
+    },
+    {
+      "module": "Schur.BFSNonScalarExtractionNaturalBounds",
+      "file": "Schur/BFSNonScalarExtractionNaturalBounds.lean",
+      "bytes": 2608
+    },
+    {
+      "module": "Schur.BFSNonScalarExtractionTrace",
+      "file": "Schur/BFSNonScalarExtractionTrace.lean",
+      "bytes": 3043
+    },
+    {
+      "module": "Schur.BFSNonScalarParentAllPaths",
+      "file": "Schur/BFSNonScalarParentAllPaths.lean",
+      "bytes": 7048
+    },
+    {
+      "module": "Schur.BFSNonScalarParentRefinement",
+      "file": "Schur/BFSNonScalarParentRefinement.lean",
+      "bytes": 8007
+    },
+    {
+      "module": "Schur.BFSNonScalarParentTrace",
+      "file": "Schur/BFSNonScalarParentTrace.lean",
+      "bytes": 8500
+    },
+    {
+      "module": "Schur.BFSNontrivialCutsNaturalBounds",
+      "file": "Schur/BFSNontrivialCutsNaturalBounds.lean",
+      "bytes": 8824
+    },
+    {
+      "module": "Schur.BFSNumericalContinuationNaturalBounds",
+      "file": "Schur/BFSNumericalContinuationNaturalBounds.lean",
+      "bytes": 5893
+    },
+    {
+      "module": "Schur.BFSNumericalContinuationTrace",
+      "file": "Schur/BFSNumericalContinuationTrace.lean",
+      "bytes": 4466
+    },
+    {
+      "module": "Schur.BFSNumericalMarkerNormal",
+      "file": "Schur/BFSNumericalMarkerNormal.lean",
+      "bytes": 1012
+    },
+    {
+      "module": "Schur.BFSNumericalMarkerPartition",
+      "file": "Schur/BFSNumericalMarkerPartition.lean",
+      "bytes": 4562
+    },
+    {
+      "module": "Schur.BFSNumericalMarkerTotal",
+      "file": "Schur/BFSNumericalMarkerTotal.lean",
+      "bytes": 4198
+    },
+    {
+      "module": "Schur.BFSNumericalPreparationBounds",
+      "file": "Schur/BFSNumericalPreparationBounds.lean",
+      "bytes": 3684
+    },
+    {
+      "module": "Schur.BFSNumericalPreparationTrace",
+      "file": "Schur/BFSNumericalPreparationTrace.lean",
+      "bytes": 5718
+    },
+    {
+      "module": "Schur.BFSNumericalRequestPrefix",
+      "file": "Schur/BFSNumericalRequestPrefix.lean",
+      "bytes": 3631
+    },
+    {
+      "module": "Schur.BFSNumericalSweepNaturalBounds",
+      "file": "Schur/BFSNumericalSweepNaturalBounds.lean",
+      "bytes": 1651
+    },
+    {
+      "module": "Schur.BFSNumericalTraceLift",
+      "file": "Schur/BFSNumericalTraceLift.lean",
+      "bytes": 3413
+    },
+    {
+      "module": "Schur.BFSParentBodyAllPaths",
+      "file": "Schur/BFSParentBodyAllPaths.lean",
+      "bytes": 2499
+    },
+    {
+      "module": "Schur.BFSParentBodyTrace",
+      "file": "Schur/BFSParentBodyTrace.lean",
+      "bytes": 3556
+    },
+    {
+      "module": "Schur.BFSParentCosts",
+      "file": "Schur/BFSParentCosts.lean",
+      "bytes": 4049
+    },
+    {
+      "module": "Schur.BFSParentOutcomePrepend",
+      "file": "Schur/BFSParentOutcomePrepend.lean",
+      "bytes": 929
+    },
+    {
+      "module": "Schur.BFSPhysicalExtreme",
+      "file": "Schur/BFSPhysicalExtreme.lean",
+      "bytes": 3893
+    },
+    {
+      "module": "Schur.BFSPhysicalFrame",
+      "file": "Schur/BFSPhysicalFrame.lean",
+      "bytes": 1657
+    },
+    {
+      "module": "Schur.BFSPhysicalPartition",
+      "file": "Schur/BFSPhysicalPartition.lean",
+      "bytes": 4828
+    },
+    {
+      "module": "Schur.BFSPreparedNumericalAllPaths",
+      "file": "Schur/BFSPreparedNumericalAllPaths.lean",
+      "bytes": 6044
+    },
+    {
+      "module": "Schur.BFSPreparedNumericalBounds",
+      "file": "Schur/BFSPreparedNumericalBounds.lean",
+      "bytes": 6956
+    },
+    {
+      "module": "Schur.BFSPreparedNumericalOrder",
+      "file": "Schur/BFSPreparedNumericalOrder.lean",
+      "bytes": 3842
+    },
+    {
+      "module": "Schur.BFSPreparedNumericalSome",
+      "file": "Schur/BFSPreparedNumericalSome.lean",
+      "bytes": 7041
+    },
+    {
+      "module": "Schur.BFSPreparedNumericalTrace",
+      "file": "Schur/BFSPreparedNumericalTrace.lean",
+      "bytes": 7692
+    },
+    {
+      "module": "Schur.BFSPreparedRequestOrder",
+      "file": "Schur/BFSPreparedRequestOrder.lean",
+      "bytes": 2705
+    },
+    {
+      "module": "Schur.BFSPreparedRequestPrefix",
+      "file": "Schur/BFSPreparedRequestPrefix.lean",
+      "bytes": 4255
+    },
+    {
+      "module": "Schur.BFSProcessHead",
+      "file": "Schur/BFSProcessHead.lean",
+      "bytes": 4305
+    },
+    {
+      "module": "Schur.BFSRankController",
+      "file": "Schur/BFSRankController.lean",
+      "bytes": 4745
+    },
+    {
+      "module": "Schur.BFSRankCutTrace",
+      "file": "Schur/BFSRankCutTrace.lean",
+      "bytes": 9685
+    },
+    {
+      "module": "Schur.BFSRankHighFrameParts",
+      "file": "Schur/BFSRankHighFrameParts.lean",
+      "bytes": 11057
+    },
+    {
+      "module": "Schur.BFSRankMarkerPartition",
+      "file": "Schur/BFSRankMarkerPartition.lean",
+      "bytes": 5304
+    },
+    {
+      "module": "Schur.BFSRankNaturalBounds",
+      "file": "Schur/BFSRankNaturalBounds.lean",
+      "bytes": 6184
+    },
+    {
+      "module": "Schur.BFSRankPhaseTrace",
+      "file": "Schur/BFSRankPhaseTrace.lean",
+      "bytes": 4972
+    },
+    {
+      "module": "Schur.BFSRankReturnFrames",
+      "file": "Schur/BFSRankReturnFrames.lean",
+      "bytes": 5054
+    },
+    {
+      "module": "Schur.BFSRankShortAdvance",
+      "file": "Schur/BFSRankShortAdvance.lean",
+      "bytes": 1385
+    },
+    {
+      "module": "Schur.BFSRankShortCellCopy",
+      "file": "Schur/BFSRankShortCellCopy.lean",
+      "bytes": 1403
+    },
+    {
+      "module": "Schur.BFSRankShortCopyDispatch",
+      "file": "Schur/BFSRankShortCopyDispatch.lean",
+      "bytes": 1444
+    },
+    {
+      "module": "Schur.BFSRankShortCount",
+      "file": "Schur/BFSRankShortCount.lean",
+      "bytes": 1402
+    },
+    {
+      "module": "Schur.BFSRankShortCutDispatch",
+      "file": "Schur/BFSRankShortCutDispatch.lean",
+      "bytes": 1442
+    },
+    {
+      "module": "Schur.BFSRankShortEndpoint",
+      "file": "Schur/BFSRankShortEndpoint.lean",
+      "bytes": 1400
+    },
+    {
+      "module": "Schur.BFSRankShortFirstCut",
+      "file": "Schur/BFSRankShortFirstCut.lean",
+      "bytes": 1402
+    },
+    {
+      "module": "Schur.BFSRankShortFullRank",
+      "file": "Schur/BFSRankShortFullRank.lean",
+      "bytes": 1578
+    },
+    {
+      "module": "Schur.BFSRankShortMarker",
+      "file": "Schur/BFSRankShortMarker.lean",
+      "bytes": 1396
+    },
+    {
+      "module": "Schur.BFSRankShortNontrivialRank",
+      "file": "Schur/BFSRankShortNontrivialRank.lean",
+      "bytes": 1510
+    },
+    {
+      "module": "Schur.BFSRankShortSecondCut",
+      "file": "Schur/BFSRankShortSecondCut.lean",
+      "bytes": 1404
+    },
+    {
+      "module": "Schur.BFSRankShortTrace",
+      "file": "Schur/BFSRankShortTrace.lean",
+      "bytes": 536
+    },
+    {
+      "module": "Schur.BFSRankShortZeroRank",
+      "file": "Schur/BFSRankShortZeroRank.lean",
+      "bytes": 1440
+    },
+    {
+      "module": "Schur.BFSRankTrace",
+      "file": "Schur/BFSRankTrace.lean",
+      "bytes": 6481
+    },
+    {
+      "module": "Schur.BFSReadyMarkerPartition",
+      "file": "Schur/BFSReadyMarkerPartition.lean",
+      "bytes": 8280
+    },
+    {
+      "module": "Schur.BFSReadyNaturalBounds",
+      "file": "Schur/BFSReadyNaturalBounds.lean",
+      "bytes": 5451
+    },
+    {
+      "module": "Schur.BFSReadyTrace",
+      "file": "Schur/BFSReadyTrace.lean",
+      "bytes": 4781
+    },
+    {
+      "module": "Schur.BFSRepeatAllPathsCall",
+      "file": "Schur/BFSRepeatAllPathsCall.lean",
+      "bytes": 5562
+    },
+    {
+      "module": "Schur.BFSRepeatBounds",
+      "file": "Schur/BFSRepeatBounds.lean",
+      "bytes": 6243
+    },
+    {
+      "module": "Schur.BFSRepeatControlBounds",
+      "file": "Schur/BFSRepeatControlBounds.lean",
+      "bytes": 2993
+    },
+    {
+      "module": "Schur.BFSRepeatControlTrace",
+      "file": "Schur/BFSRepeatControlTrace.lean",
+      "bytes": 2526
+    },
+    {
+      "module": "Schur.BFSRepeatControls",
+      "file": "Schur/BFSRepeatControls.lean",
+      "bytes": 5860
+    },
+    {
+      "module": "Schur.BFSRepeatEntryBounds",
+      "file": "Schur/BFSRepeatEntryBounds.lean",
+      "bytes": 2611
+    },
+    {
+      "module": "Schur.BFSRepeatEntryTrace",
+      "file": "Schur/BFSRepeatEntryTrace.lean",
+      "bytes": 3357
+    },
+    {
+      "module": "Schur.BFSRepeatLevelEntry",
+      "file": "Schur/BFSRepeatLevelEntry.lean",
+      "bytes": 1284
+    },
+    {
+      "module": "Schur.BFSRepeatLevelTraceCall",
+      "file": "Schur/BFSRepeatLevelTraceCall.lean",
+      "bytes": 8292
+    },
+    {
+      "module": "Schur.BFSRepeatPhases",
+      "file": "Schur/BFSRepeatPhases.lean",
+      "bytes": 5108
+    },
+    {
+      "module": "Schur.BFSRepeatProgram",
+      "file": "Schur/BFSRepeatProgram.lean",
+      "bytes": 3437
+    },
+    {
+      "module": "Schur.BFSRepeatSafeBounds",
+      "file": "Schur/BFSRepeatSafeBounds.lean",
+      "bytes": 6357
+    },
+    {
+      "module": "Schur.BFSRepeatSafeEntryBounds",
+      "file": "Schur/BFSRepeatSafeEntryBounds.lean",
+      "bytes": 2417
+    },
+    {
+      "module": "Schur.BFSRepeatSourceHorizon",
+      "file": "Schur/BFSRepeatSourceHorizon.lean",
+      "bytes": 4942
+    },
+    {
+      "module": "Schur.BFSRepeatSourceInduction",
+      "file": "Schur/BFSRepeatSourceInduction.lean",
+      "bytes": 4729
+    },
+    {
+      "module": "Schur.BFSRepeatSweepContext",
+      "file": "Schur/BFSRepeatSweepContext.lean",
+      "bytes": 3230
+    },
+    {
+      "module": "Schur.BFSRepeatSweepContinue",
+      "file": "Schur/BFSRepeatSweepContinue.lean",
+      "bytes": 2242
+    },
+    {
+      "module": "Schur.BFSRepeatTermination",
+      "file": "Schur/BFSRepeatTermination.lean",
+      "bytes": 5769
+    },
+    {
+      "module": "Schur.BFSRepeatTraceFold",
+      "file": "Schur/BFSRepeatTraceFold.lean",
+      "bytes": 7207
+    },
+    {
+      "module": "Schur.BFSRequestLocations",
+      "file": "Schur/BFSRequestLocations.lean",
+      "bytes": 546
+    },
+    {
+      "module": "Schur.BFSReturnedFrameRefinement",
+      "file": "Schur/BFSReturnedFrameRefinement.lean",
+      "bytes": 7718
+    },
+    {
+      "module": "Schur.BFSScalarBlockAllPaths",
+      "file": "Schur/BFSScalarBlockAllPaths.lean",
+      "bytes": 7234
+    },
+    {
+      "module": "Schur.BFSScalarFrameAppend",
+      "file": "Schur/BFSScalarFrameAppend.lean",
+      "bytes": 2436
+    },
+    {
+      "module": "Schur.BFSScalarHeadRefinement",
+      "file": "Schur/BFSScalarHeadRefinement.lean",
+      "bytes": 5544
+    },
+    {
+      "module": "Schur.BFSScalarSweep",
+      "file": "Schur/BFSScalarSweep.lean",
+      "bytes": 4687
+    },
+    {
+      "module": "Schur.BFSScalarTrace",
+      "file": "Schur/BFSScalarTrace.lean",
+      "bytes": 1950
+    },
+    {
+      "module": "Schur.BFSSourceBlockPrefixes",
+      "file": "Schur/BFSSourceBlockPrefixes.lean",
+      "bytes": 6925
+    },
+    {
+      "module": "Schur.BFSSourceCandidateHook",
+      "file": "Schur/BFSSourceCandidateHook.lean",
+      "bytes": 4571
+    },
+    {
+      "module": "Schur.BFSSourceLevel",
+      "file": "Schur/BFSSourceLevel.lean",
+      "bytes": 2876
+    },
+    {
+      "module": "Schur.BFSSourceLevelBody",
+      "file": "Schur/BFSSourceLevelBody.lean",
+      "bytes": 7525
+    },
+    {
+      "module": "Schur.BFSSourceLevelCandidate",
+      "file": "Schur/BFSSourceLevelCandidate.lean",
+      "bytes": 3339
+    },
+    {
+      "module": "Schur.BFSSourceLevelInitialization",
+      "file": "Schur/BFSSourceLevelInitialization.lean",
+      "bytes": 3680
+    },
+    {
+      "module": "Schur.BFSSourceRepeatCall",
+      "file": "Schur/BFSSourceRepeatCall.lean",
+      "bytes": 3563
+    },
+    {
+      "module": "Schur.BFSSourceRepeatCandidate",
+      "file": "Schur/BFSSourceRepeatCandidate.lean",
+      "bytes": 4753
+    },
+    {
+      "module": "Schur.BFSSourceRepeatCycle",
+      "file": "Schur/BFSSourceRepeatCycle.lean",
+      "bytes": 5180
+    },
+    {
+      "module": "Schur.BFSSourceRepeatRetarget",
+      "file": "Schur/BFSSourceRepeatRetarget.lean",
+      "bytes": 3074
+    },
+    {
+      "module": "Schur.BFSSourceStateFrame",
+      "file": "Schur/BFSSourceStateFrame.lean",
+      "bytes": 1156
+    },
+    {
+      "module": "Schur.BFSSourceStateRetarget",
+      "file": "Schur/BFSSourceStateRetarget.lean",
+      "bytes": 3678
+    },
+    {
+      "module": "Schur.BFSSourceSweep",
+      "file": "Schur/BFSSourceSweep.lean",
+      "bytes": 4884
+    },
+    {
+      "module": "Schur.BFSSourceWork",
+      "file": "Schur/BFSSourceWork.lean",
+      "bytes": 3735
+    },
+    {
+      "module": "Schur.BFSStoredCells",
+      "file": "Schur/BFSStoredCells.lean",
+      "bytes": 4908
+    },
+    {
+      "module": "Schur.BFSStoredCellsReplace",
+      "file": "Schur/BFSStoredCellsReplace.lean",
+      "bytes": 1890
+    },
+    {
+      "module": "Schur.BFSStructuralCallTrace",
+      "file": "Schur/BFSStructuralCallTrace.lean",
+      "bytes": 3265
+    },
+    {
+      "module": "Schur.BFSStructuralCopyBounds",
+      "file": "Schur/BFSStructuralCopyBounds.lean",
+      "bytes": 2151
+    },
+    {
+      "module": "Schur.BFSSuffixAllPathsValue",
+      "file": "Schur/BFSSuffixAllPathsValue.lean",
+      "bytes": 2685
+    },
+    {
+      "module": "Schur.BFSSuffixNormalFirst",
+      "file": "Schur/BFSSuffixNormalFirst.lean",
+      "bytes": 2416
+    },
+    {
+      "module": "Schur.BFSSuffixNormalGuard",
+      "file": "Schur/BFSSuffixNormalGuard.lean",
+      "bytes": 2649
+    },
+    {
+      "module": "Schur.BFSSuffixNormalTail",
+      "file": "Schur/BFSSuffixNormalTail.lean",
+      "bytes": 3617
+    },
+    {
+      "module": "Schur.BFSSuffixNormalValue",
+      "file": "Schur/BFSSuffixNormalValue.lean",
+      "bytes": 2896
+    },
+    {
+      "module": "Schur.BFSSuffixSweepContext",
+      "file": "Schur/BFSSuffixSweepContext.lean",
+      "bytes": 3742
+    },
+    {
+      "module": "Schur.BFSSuffixTraceZero",
+      "file": "Schur/BFSSuffixTraceZero.lean",
+      "bytes": 22350
+    },
+    {
+      "module": "Schur.BFSSweepArbitraryMemoryFrame",
+      "file": "Schur/BFSSweepArbitraryMemoryFrame.lean",
+      "bytes": 2287
+    },
+    {
+      "module": "Schur.BFSSweepComposition",
+      "file": "Schur/BFSSweepComposition.lean",
+      "bytes": 2651
+    },
+    {
+      "module": "Schur.BFSSweepContext",
+      "file": "Schur/BFSSweepContext.lean",
+      "bytes": 1716
+    },
+    {
+      "module": "Schur.BFSSweepContinuationResources",
+      "file": "Schur/BFSSweepContinuationResources.lean",
+      "bytes": 1591
+    },
+    {
+      "module": "Schur.BFSSweepControlFrame",
+      "file": "Schur/BFSSweepControlFrame.lean",
+      "bytes": 6663
+    },
+    {
+      "module": "Schur.BFSSweepInitializationMemory",
+      "file": "Schur/BFSSweepInitializationMemory.lean",
+      "bytes": 4977
+    },
+    {
+      "module": "Schur.BFSSweepLayout",
+      "file": "Schur/BFSSweepLayout.lean",
+      "bytes": 1912
+    },
+    {
+      "module": "Schur.BFSSweepLoadedPrefix",
+      "file": "Schur/BFSSweepLoadedPrefix.lean",
+      "bytes": 5260
+    },
+    {
+      "module": "Schur.BFSSweepNaturalResources",
+      "file": "Schur/BFSSweepNaturalResources.lean",
+      "bytes": 2515
+    },
+    {
+      "module": "Schur.BFSSweepNumerics",
+      "file": "Schur/BFSSweepNumerics.lean",
+      "bytes": 1102
+    },
+    {
+      "module": "Schur.BFSTrivialRankNaturalBounds",
+      "file": "Schur/BFSTrivialRankNaturalBounds.lean",
+      "bytes": 5209
+    },
+    {
+      "module": "Schur.BasisAccumulation",
+      "file": "Schur/BasisAccumulation.lean",
+      "bytes": 8723
+    },
+    {
+      "module": "Schur.BauerFike",
+      "file": "Schur/BauerFike.lean",
+      "bytes": 4159
+    },
+    {
+      "module": "Schur.BitWordArithmetic",
+      "file": "Schur/BitWordArithmetic.lean",
+      "bytes": 2867
+    },
+    {
+      "module": "Schur.BlockAssembly",
+      "file": "Schur/BlockAssembly.lean",
+      "bytes": 7418
+    },
+    {
+      "module": "Schur.BlockCompression",
+      "file": "Schur/BlockCompression.lean",
+      "bytes": 4213
+    },
+    {
+      "module": "Schur.BlockExtractStorage",
+      "file": "Schur/BlockExtractStorage.lean",
+      "bytes": 2808
+    },
+    {
+      "module": "Schur.BoundaryScanBounds",
+      "file": "Schur/BoundaryScanBounds.lean",
+      "bytes": 5378
+    },
+    {
+      "module": "Schur.BoundaryScanExecution",
+      "file": "Schur/BoundaryScanExecution.lean",
+      "bytes": 6904
+    },
+    {
+      "module": "Schur.BoundaryScanFrame",
+      "file": "Schur/BoundaryScanFrame.lean",
+      "bytes": 1853
+    },
+    {
+      "module": "Schur.BoundaryScanProgram",
+      "file": "Schur/BoundaryScanProgram.lean",
+      "bytes": 9084
+    },
+    {
+      "module": "Schur.CausalRangeRequests",
+      "file": "Schur/CausalRangeRequests.lean",
+      "bytes": 6464
+    },
+    {
+      "module": "Schur.CellAlternation",
+      "file": "Schur/CellAlternation.lean",
+      "bytes": 2191
+    },
+    {
+      "module": "Schur.CellEndpointProgram",
+      "file": "Schur/CellEndpointProgram.lean",
+      "bytes": 4837
+    },
+    {
+      "module": "Schur.CellMidpointExact",
+      "file": "Schur/CellMidpointExact.lean",
+      "bytes": 5277
+    },
+    {
+      "module": "Schur.CellMidpointProgram",
+      "file": "Schur/CellMidpointProgram.lean",
+      "bytes": 2957
+    },
+    {
+      "module": "Schur.CellStorage",
+      "file": "Schur/CellStorage.lean",
+      "bytes": 4283
+    },
+    {
+      "module": "Schur.CellStore",
+      "file": "Schur/CellStore.lean",
+      "bytes": 4311
+    },
+    {
+      "module": "Schur.CellSubdivision",
+      "file": "Schur/CellSubdivision.lean",
+      "bytes": 5476
+    },
+    {
+      "module": "Schur.CheckedNewtonAcceptedScan",
+      "file": "Schur/CheckedNewtonAcceptedScan.lean",
+      "bytes": 1900
+    },
+    {
+      "module": "Schur.CheckedNewtonAllPathGuards",
+      "file": "Schur/CheckedNewtonAllPathGuards.lean",
+      "bytes": 6635
+    },
+    {
+      "module": "Schur.CheckedNewtonAllPathInverse",
+      "file": "Schur/CheckedNewtonAllPathInverse.lean",
+      "bytes": 2631
+    },
+    {
+      "module": "Schur.CheckedNewtonAllPathInversePhase",
+      "file": "Schur/CheckedNewtonAllPathInversePhase.lean",
+      "bytes": 2876
+    },
+    {
+      "module": "Schur.CheckedNewtonAllPathKernel",
+      "file": "Schur/CheckedNewtonAllPathKernel.lean",
+      "bytes": 4424
+    },
+    {
+      "module": "Schur.CheckedNewtonAllPathOrbit",
+      "file": "Schur/CheckedNewtonAllPathOrbit.lean",
+      "bytes": 3057
+    },
+    {
+      "module": "Schur.CheckedNewtonAllPathStep",
+      "file": "Schur/CheckedNewtonAllPathStep.lean",
+      "bytes": 4285
+    },
+    {
+      "module": "Schur.CheckedNewtonArithmeticBoundedCalls",
+      "file": "Schur/CheckedNewtonArithmeticBoundedCalls.lean",
+      "bytes": 5213
+    },
+    {
+      "module": "Schur.CheckedNewtonArithmeticBoundedPhase",
+      "file": "Schur/CheckedNewtonArithmeticBoundedPhase.lean",
+      "bytes": 3992
+    },
+    {
+      "module": "Schur.CheckedNewtonArithmeticCalls",
+      "file": "Schur/CheckedNewtonArithmeticCalls.lean",
+      "bytes": 4068
+    },
+    {
+      "module": "Schur.CheckedNewtonArithmeticPhases",
+      "file": "Schur/CheckedNewtonArithmeticPhases.lean",
+      "bytes": 5514
+    },
+    {
+      "module": "Schur.CheckedNewtonArithmeticStage",
+      "file": "Schur/CheckedNewtonArithmeticStage.lean",
+      "bytes": 3308
+    },
+    {
+      "module": "Schur.CheckedNewtonBoundedKernel",
+      "file": "Schur/CheckedNewtonBoundedKernel.lean",
+      "bytes": 3730
+    },
+    {
+      "module": "Schur.CheckedNewtonBoundedOrbit",
+      "file": "Schur/CheckedNewtonBoundedOrbit.lean",
+      "bytes": 3633
+    },
+    {
+      "module": "Schur.CheckedNewtonBoundedStep",
+      "file": "Schur/CheckedNewtonBoundedStep.lean",
+      "bytes": 5752
+    },
+    {
+      "module": "Schur.CheckedNewtonCalls",
+      "file": "Schur/CheckedNewtonCalls.lean",
+      "bytes": 6898
+    },
+    {
+      "module": "Schur.CheckedNewtonControl",
+      "file": "Schur/CheckedNewtonControl.lean",
+      "bytes": 11275
+    },
+    {
+      "module": "Schur.CheckedNewtonGenericArithmetic",
+      "file": "Schur/CheckedNewtonGenericArithmetic.lean",
+      "bytes": 3337
+    },
+    {
+      "module": "Schur.CheckedNewtonInitialBoundedGuard",
+      "file": "Schur/CheckedNewtonInitialBoundedGuard.lean",
+      "bytes": 5196
+    },
+    {
+      "module": "Schur.CheckedNewtonInitialGuard",
+      "file": "Schur/CheckedNewtonInitialGuard.lean",
+      "bytes": 5346
+    },
+    {
+      "module": "Schur.CheckedNewtonInitialSafe",
+      "file": "Schur/CheckedNewtonInitialSafe.lean",
+      "bytes": 745
+    },
+    {
+      "module": "Schur.CheckedNewtonInitialization",
+      "file": "Schur/CheckedNewtonInitialization.lean",
+      "bytes": 3708
+    },
+    {
+      "module": "Schur.CheckedNewtonInverseBoundedCall",
+      "file": "Schur/CheckedNewtonInverseBoundedCall.lean",
+      "bytes": 2926
+    },
+    {
+      "module": "Schur.CheckedNewtonInverseBoundedGuards",
+      "file": "Schur/CheckedNewtonInverseBoundedGuards.lean",
+      "bytes": 7545
+    },
+    {
+      "module": "Schur.CheckedNewtonInverseBoundedPhase",
+      "file": "Schur/CheckedNewtonInverseBoundedPhase.lean",
+      "bytes": 3008
+    },
+    {
+      "module": "Schur.CheckedNewtonInverseGuards",
+      "file": "Schur/CheckedNewtonInverseGuards.lean",
+      "bytes": 4342
+    },
+    {
+      "module": "Schur.CheckedNewtonInversePhase",
+      "file": "Schur/CheckedNewtonInversePhase.lean",
+      "bytes": 4061
+    },
+    {
+      "module": "Schur.CheckedNewtonInverseStart",
+      "file": "Schur/CheckedNewtonInverseStart.lean",
+      "bytes": 2794
+    },
+    {
+      "module": "Schur.CheckedNewtonKernel",
+      "file": "Schur/CheckedNewtonKernel.lean",
+      "bytes": 2720
+    },
+    {
+      "module": "Schur.CheckedNewtonLinkedBounds",
+      "file": "Schur/CheckedNewtonLinkedBounds.lean",
+      "bytes": 2928
+    },
+    {
+      "module": "Schur.CheckedNewtonMemoryRegion",
+      "file": "Schur/CheckedNewtonMemoryRegion.lean",
+      "bytes": 1318
+    },
+    {
+      "module": "Schur.CheckedNewtonNaturalControl",
+      "file": "Schur/CheckedNewtonNaturalControl.lean",
+      "bytes": 3394
+    },
+    {
+      "module": "Schur.CheckedNewtonOrbitExecution",
+      "file": "Schur/CheckedNewtonOrbitExecution.lean",
+      "bytes": 3339
+    },
+    {
+      "module": "Schur.CheckedNewtonProgram",
+      "file": "Schur/CheckedNewtonProgram.lean",
+      "bytes": 14253
+    },
+    {
+      "module": "Schur.CheckedNewtonReturns",
+      "file": "Schur/CheckedNewtonReturns.lean",
+      "bytes": 6733
+    },
+    {
+      "module": "Schur.CheckedNewtonScanBoundedCall",
+      "file": "Schur/CheckedNewtonScanBoundedCall.lean",
+      "bytes": 2304
+    },
+    {
+      "module": "Schur.CheckedNewtonScanBoundedGuard",
+      "file": "Schur/CheckedNewtonScanBoundedGuard.lean",
+      "bytes": 3325
+    },
+    {
+      "module": "Schur.CheckedNewtonScanBoundedPhase",
+      "file": "Schur/CheckedNewtonScanBoundedPhase.lean",
+      "bytes": 4317
+    },
+    {
+      "module": "Schur.CheckedNewtonScanCall",
+      "file": "Schur/CheckedNewtonScanCall.lean",
+      "bytes": 4495
+    },
+    {
+      "module": "Schur.CheckedNewtonScanExceptional",
+      "file": "Schur/CheckedNewtonScanExceptional.lean",
+      "bytes": 3281
+    },
+    {
+      "module": "Schur.CheckedNewtonScanPhases",
+      "file": "Schur/CheckedNewtonScanPhases.lean",
+      "bytes": 4770
+    },
+    {
+      "module": "Schur.CheckedNewtonSource",
+      "file": "Schur/CheckedNewtonSource.lean",
+      "bytes": 4735
+    },
+    {
+      "module": "Schur.CheckedNewtonSourceOrbit",
+      "file": "Schur/CheckedNewtonSourceOrbit.lean",
+      "bytes": 2299
+    },
+    {
+      "module": "Schur.CheckedNewtonStepExecution",
+      "file": "Schur/CheckedNewtonStepExecution.lean",
+      "bytes": 3725
+    },
+    {
+      "module": "Schur.CheckedSignIteration",
+      "file": "Schur/CheckedSignIteration.lean",
+      "bytes": 8463
+    },
+    {
+      "module": "Schur.ChildLabelPropagation",
+      "file": "Schur/ChildLabelPropagation.lean",
+      "bytes": 5373
+    },
+    {
+      "module": "Schur.ChildPerturbationValue",
+      "file": "Schur/ChildPerturbationValue.lean",
+      "bytes": 5194
+    },
+    {
+      "module": "Schur.ComplexRounding",
+      "file": "Schur/ComplexRounding.lean",
+      "bytes": 6247
+    },
+    {
+      "module": "Schur.ComponentArithmeticBounds",
+      "file": "Schur/ComponentArithmeticBounds.lean",
+      "bytes": 8917
+    },
+    {
+      "module": "Schur.ComponentArithmeticExecution",
+      "file": "Schur/ComponentArithmeticExecution.lean",
+      "bytes": 6710
+    },
+    {
+      "module": "Schur.ComponentArithmeticForwardMatrix",
+      "file": "Schur/ComponentArithmeticForwardMatrix.lean",
+      "bytes": 6395
+    },
+    {
+      "module": "Schur.ComponentArithmeticForwardValue",
+      "file": "Schur/ComponentArithmeticForwardValue.lean",
+      "bytes": 8683
+    },
+    {
+      "module": "Schur.ComponentArithmeticFramedMatrix",
+      "file": "Schur/ComponentArithmeticFramedMatrix.lean",
+      "bytes": 6672
+    },
+    {
+      "module": "Schur.ComponentArithmeticMatrix",
+      "file": "Schur/ComponentArithmeticMatrix.lean",
+      "bytes": 5384
+    },
+    {
+      "module": "Schur.ComponentArithmeticProgram",
+      "file": "Schur/ComponentArithmeticProgram.lean",
+      "bytes": 9581
+    },
+    {
+      "module": "Schur.ComponentArithmeticSubtractMatrix",
+      "file": "Schur/ComponentArithmeticSubtractMatrix.lean",
+      "bytes": 3635
+    },
+    {
+      "module": "Schur.ComponentArithmeticValue",
+      "file": "Schur/ComponentArithmeticValue.lean",
+      "bytes": 8131
+    },
+    {
+      "module": "Schur.ComputedProjector",
+      "file": "Schur/ComputedProjector.lean",
+      "bytes": 5854
+    },
+    {
+      "module": "Schur.ComputedTraceRank",
+      "file": "Schur/ComputedTraceRank.lean",
+      "bytes": 4808
+    },
+    {
+      "module": "Schur.ComputedTraceRankSource",
+      "file": "Schur/ComputedTraceRankSource.lean",
+      "bytes": 4588
+    },
+    {
+      "module": "Schur.ConcreteNewtonStep",
+      "file": "Schur/ConcreteNewtonStep.lean",
+      "bytes": 5245
+    },
+    {
+      "module": "Schur.ConfidenceSchedule",
+      "file": "Schur/ConfidenceSchedule.lean",
+      "bytes": 12212
+    },
+    {
+      "module": "Schur.ControlDyadic",
+      "file": "Schur/ControlDyadic.lean",
+      "bytes": 5580
+    },
+    {
+      "module": "Schur.ControlEnvelope",
+      "file": "Schur/ControlEnvelope.lean",
+      "bytes": 5698
+    },
+    {
+      "module": "Schur.ControlGrowth",
+      "file": "Schur/ControlGrowth.lean",
+      "bytes": 5873
+    },
+    {
+      "module": "Schur.ControlWordLengths",
+      "file": "Schur/ControlWordLengths.lean",
+      "bytes": 1477
+    },
+    {
+      "module": "Schur.CopyBounds",
+      "file": "Schur/CopyBounds.lean",
+      "bytes": 10976
+    },
+    {
+      "module": "Schur.CopyIntervals",
+      "file": "Schur/CopyIntervals.lean",
+      "bytes": 1534
+    },
+    {
+      "module": "Schur.CopyMemory",
+      "file": "Schur/CopyMemory.lean",
+      "bytes": 11220
+    },
+    {
+      "module": "Schur.CopyOutside",
+      "file": "Schur/CopyOutside.lean",
+      "bytes": 2829
+    },
+    {
+      "module": "Schur.CopyProgram",
+      "file": "Schur/CopyProgram.lean",
+      "bytes": 17316
+    },
+    {
+      "module": "Schur.DescriptorNoHook",
+      "file": "Schur/DescriptorNoHook.lean",
+      "bytes": 1460
+    },
+    {
+      "module": "Schur.DescriptorTrace",
+      "file": "Schur/DescriptorTrace.lean",
+      "bytes": 6521
+    },
+    {
+      "module": "Schur.DescriptorTraceFold",
+      "file": "Schur/DescriptorTraceFold.lean",
+      "bytes": 3736
+    },
+    {
+      "module": "Schur.DetectorBudget",
+      "file": "Schur/DetectorBudget.lean",
+      "bytes": 3385
+    },
+    {
+      "module": "Schur.DiagonalBlockConditioning",
+      "file": "Schur/DiagonalBlockConditioning.lean",
+      "bytes": 5830
+    },
+    {
+      "module": "Schur.DotProduct",
+      "file": "Schur/DotProduct.lean",
+      "bytes": 7736
+    },
+    {
+      "module": "Schur.DyadicCellGeometry",
+      "file": "Schur/DyadicCellGeometry.lean",
+      "bytes": 5844
+    },
+    {
+      "module": "Schur.DyadicRequests",
+      "file": "Schur/DyadicRequests.lean",
+      "bytes": 4018
+    },
+    {
+      "module": "Schur.EigenbasisAssembly",
+      "file": "Schur/EigenbasisAssembly.lean",
+      "bytes": 7607
+    },
+    {
+      "module": "Schur.EigenbasisNormalization",
+      "file": "Schur/EigenbasisNormalization.lean",
+      "bytes": 3977
+    },
+    {
+      "module": "Schur.EigenbasisResidues",
+      "file": "Schur/EigenbasisResidues.lean",
+      "bytes": 4795
+    },
+    {
+      "module": "Schur.EigenvectorConstruction",
+      "file": "Schur/EigenvectorConstruction.lean",
+      "bytes": 6696
+    },
+    {
+      "module": "Schur.EigenvectorFixedPoint",
+      "file": "Schur/EigenvectorFixedPoint.lean",
+      "bytes": 7283
+    },
+    {
+      "module": "Schur.ExactRepresentation",
+      "file": "Schur/ExactRepresentation.lean",
+      "bytes": 9579
+    },
+    {
+      "module": "Schur.ExecutionComposition",
+      "file": "Schur/ExecutionComposition.lean",
+      "bytes": 2985
+    },
+    {
+      "module": "Schur.ExecutionRangeRequests",
+      "file": "Schur/ExecutionRangeRequests.lean",
+      "bytes": 2570
+    },
+    {
+      "module": "Schur.ExplicitParameters",
+      "file": "Schur/ExplicitParameters.lean",
+      "bytes": 4912
+    },
+    {
+      "module": "Schur.FairBitArrays",
+      "file": "Schur/FairBitArrays.lean",
+      "bytes": 3610
+    },
+    {
+      "module": "Schur.FairBitEquivalences",
+      "file": "Schur/FairBitEquivalences.lean",
+      "bytes": 3393
+    },
+    {
+      "module": "Schur.FairBitMeasure",
+      "file": "Schur/FairBitMeasure.lean",
+      "bytes": 1607
+    },
+    {
+      "module": "Schur.FillBounds",
+      "file": "Schur/FillBounds.lean",
+      "bytes": 4362
+    },
+    {
+      "module": "Schur.FillProgram",
+      "file": "Schur/FillProgram.lean",
+      "bytes": 8584
+    },
+    {
+      "module": "Schur.FiniteBlockExecution",
+      "file": "Schur/FiniteBlockExecution.lean",
+      "bytes": 3900
+    },
+    {
+      "module": "Schur.FiniteBlockLinker",
+      "file": "Schur/FiniteBlockLinker.lean",
+      "bytes": 6217
+    },
+    {
+      "module": "Schur.FiniteBlockNaturalFrame",
+      "file": "Schur/FiniteBlockNaturalFrame.lean",
+      "bytes": 2004
+    },
+    {
+      "module": "Schur.FiniteFamilyLayout",
+      "file": "Schur/FiniteFamilyLayout.lean",
+      "bytes": 5354
+    },
+    {
+      "module": "Schur.FiniteProbabilityCoupling",
+      "file": "Schur/FiniteProbabilityCoupling.lean",
+      "bytes": 3831
+    },
+    {
+      "module": "Schur.FlattenPrefix",
+      "file": "Schur/FlattenPrefix.lean",
+      "bytes": 2299
+    },
+    {
+      "module": "Schur.FormationConditioned",
+      "file": "Schur/FormationConditioned.lean",
+      "bytes": 4404
+    },
+    {
+      "module": "Schur.FormationFinal",
+      "file": "Schur/FormationFinal.lean",
+      "bytes": 5554
+    },
+    {
+      "module": "Schur.FormationNoise",
+      "file": "Schur/FormationNoise.lean",
+      "bytes": 6258
+    },
+    {
+      "module": "Schur.FormationScalar",
+      "file": "Schur/FormationScalar.lean",
+      "bytes": 2748
+    },
+    {
+      "module": "Schur.FrameAlignment",
+      "file": "Schur/FrameAlignment.lean",
+      "bytes": 3004
+    },
+    {
+      "module": "Schur.FrameAssemblyValue",
+      "file": "Schur/FrameAssemblyValue.lean",
+      "bytes": 11034
+    },
+    {
+      "module": "Schur.FrameBlockStructure",
+      "file": "Schur/FrameBlockStructure.lean",
+      "bytes": 6917
+    },
+    {
+      "module": "Schur.FrameCertificate",
+      "file": "Schur/FrameCertificate.lean",
+      "bytes": 3760
+    },
+    {
+      "module": "Schur.FrameChildPositions",
+      "file": "Schur/FrameChildPositions.lean",
+      "bytes": 4028
+    },
+    {
+      "module": "Schur.FrameChildrenCells",
+      "file": "Schur/FrameChildrenCells.lean",
+      "bytes": 2276
+    },
+    {
+      "module": "Schur.FrameDiscard",
+      "file": "Schur/FrameDiscard.lean",
+      "bytes": 9753
+    },
+    {
+      "module": "Schur.FrameLevelValue",
+      "file": "Schur/FrameLevelValue.lean",
+      "bytes": 5325
+    },
+    {
+      "module": "Schur.FrameMaskAssembly",
+      "file": "Schur/FrameMaskAssembly.lean",
+      "bytes": 6926
+    },
+    {
+      "module": "Schur.FrameProjector",
+      "file": "Schur/FrameProjector.lean",
+      "bytes": 4003
+    },
+    {
+      "module": "Schur.FrameRefinementExtraction",
+      "file": "Schur/FrameRefinementExtraction.lean",
+      "bytes": 3967
+    },
+    {
+      "module": "Schur.FrameSimilarityValue",
+      "file": "Schur/FrameSimilarityValue.lean",
+      "bytes": 7311
+    },
+    {
+      "module": "Schur.FrameStorage",
+      "file": "Schur/FrameStorage.lean",
+      "bytes": 4251
+    },
+    {
+      "module": "Schur.FreshPacketCylinders",
+      "file": "Schur/FreshPacketCylinders.lean",
+      "bytes": 6331
+    },
+    {
+      "module": "Schur.FreshPacketGlobal",
+      "file": "Schur/FreshPacketGlobal.lean",
+      "bytes": 2483
+    },
+    {
+      "module": "Schur.FrobeniusMask",
+      "file": "Schur/FrobeniusMask.lean",
+      "bytes": 5454
+    },
+    {
+      "module": "Schur.FullCapFreshPackets",
+      "file": "Schur/FullCapFreshPackets.lean",
+      "bytes": 2262
+    },
+    {
+      "module": "Schur.GapDiskNetBasic",
+      "file": "Schur/GapDiskNetBasic.lean",
+      "bytes": 3170
+    },
+    {
+      "module": "Schur.GapDiskNetCover",
+      "file": "Schur/GapDiskNetCover.lean",
+      "bytes": 3296
+    },
+    {
+      "module": "Schur.GatedRangePackets",
+      "file": "Schur/GatedRangePackets.lean",
+      "bytes": 3356
+    },
+    {
+      "module": "Schur.GaussianAffineCoordinates",
+      "file": "Schur/GaussianAffineCoordinates.lean",
+      "bytes": 3867
+    },
+    {
+      "module": "Schur.GaussianAffinePolynomial",
+      "file": "Schur/GaussianAffinePolynomial.lean",
+      "bytes": 3940
+    },
+    {
+      "module": "Schur.GaussianAngle",
+      "file": "Schur/GaussianAngle.lean",
+      "bytes": 3555
+    },
+    {
+      "module": "Schur.GaussianArea",
+      "file": "Schur/GaussianArea.lean",
+      "bytes": 3331
+    },
+    {
+      "module": "Schur.GaussianAreaMajorant",
+      "file": "Schur/GaussianAreaMajorant.lean",
+      "bytes": 3324
+    },
+    {
+      "module": "Schur.GaussianBitCoupling",
+      "file": "Schur/GaussianBitCoupling.lean",
+      "bytes": 4115
+    },
+    {
+      "module": "Schur.GaussianBoxMuller",
+      "file": "Schur/GaussianBoxMuller.lean",
+      "bytes": 3015
+    },
+    {
+      "module": "Schur.GaussianCappedRange",
+      "file": "Schur/GaussianCappedRange.lean",
+      "bytes": 4112
+    },
+    {
+      "module": "Schur.GaussianConditioning",
+      "file": "Schur/GaussianConditioning.lean",
+      "bytes": 4188
+    },
+    {
+      "module": "Schur.GaussianConditioningGeometry",
+      "file": "Schur/GaussianConditioningGeometry.lean",
+      "bytes": 3428
+    },
+    {
+      "module": "Schur.GaussianConfidenceRegularization",
+      "file": "Schur/GaussianConfidenceRegularization.lean",
+      "bytes": 2598
+    },
+    {
+      "module": "Schur.GaussianCoordinateTail",
+      "file": "Schur/GaussianCoordinateTail.lean",
+      "bytes": 6108
+    },
+    {
+      "module": "Schur.GaussianCoordinates",
+      "file": "Schur/GaussianCoordinates.lean",
+      "bytes": 1058
+    },
+    {
+      "module": "Schur.GaussianCouplingColumns",
+      "file": "Schur/GaussianCouplingColumns.lean",
+      "bytes": 6489
+    },
+    {
+      "module": "Schur.GaussianCouplingPacket",
+      "file": "Schur/GaussianCouplingPacket.lean",
+      "bytes": 3852
+    },
+    {
+      "module": "Schur.GaussianCouplingRadius",
+      "file": "Schur/GaussianCouplingRadius.lean",
+      "bytes": 3504
+    },
+    {
+      "module": "Schur.GaussianCouplingRows",
+      "file": "Schur/GaussianCouplingRows.lean",
+      "bytes": 4979
+    },
+    {
+      "module": "Schur.GaussianDensity",
+      "file": "Schur/GaussianDensity.lean",
+      "bytes": 3278
+    },
+    {
+      "module": "Schur.GaussianDetectionConstant",
+      "file": "Schur/GaussianDetectionConstant.lean",
+      "bytes": 2469
+    },
+    {
+      "module": "Schur.GaussianDetectionMass",
+      "file": "Schur/GaussianDetectionMass.lean",
+      "bytes": 1877
+    },
+    {
+      "module": "Schur.GaussianDetector",
+      "file": "Schur/GaussianDetector.lean",
+      "bytes": 5913
+    },
+    {
+      "module": "Schur.GaussianDetectorBoxes",
+      "file": "Schur/GaussianDetectorBoxes.lean",
+      "bytes": 5622
+    },
+    {
+      "module": "Schur.GaussianDetectorCoordinates",
+      "file": "Schur/GaussianDetectorCoordinates.lean",
+      "bytes": 3211
+    },
+    {
+      "module": "Schur.GaussianDetectorGeometry",
+      "file": "Schur/GaussianDetectorGeometry.lean",
+      "bytes": 3870
+    },
+    {
+      "module": "Schur.GaussianDiagonalFrame",
+      "file": "Schur/GaussianDiagonalFrame.lean",
+      "bytes": 4064
+    },
+    {
+      "module": "Schur.GaussianDiagonalSpectrum",
+      "file": "Schur/GaussianDiagonalSpectrum.lean",
+      "bytes": 1286
+    },
+    {
+      "module": "Schur.GaussianEigenbasis",
+      "file": "Schur/GaussianEigenbasis.lean",
+      "bytes": 3384
+    },
+    {
+      "module": "Schur.GaussianEigenpairFrame",
+      "file": "Schur/GaussianEigenpairFrame.lean",
+      "bytes": 5414
+    },
+    {
+      "module": "Schur.GaussianEntryArrays",
+      "file": "Schur/GaussianEntryArrays.lean",
+      "bytes": 5903
+    },
+    {
+      "module": "Schur.GaussianFatou",
+      "file": "Schur/GaussianFatou.lean",
+      "bytes": 3089
+    },
+    {
+      "module": "Schur.GaussianFibreCompression",
+      "file": "Schur/GaussianFibreCompression.lean",
+      "bytes": 3899
+    },
+    {
+      "module": "Schur.GaussianFibreEllipsoid",
+      "file": "Schur/GaussianFibreEllipsoid.lean",
+      "bytes": 3424
+    },
+    {
+      "module": "Schur.GaussianFibreGeometry",
+      "file": "Schur/GaussianFibreGeometry.lean",
+      "bytes": 4429
+    },
+    {
+      "module": "Schur.GaussianFibreTail",
+      "file": "Schur/GaussianFibreTail.lean",
+      "bytes": 6180
+    },
+    {
+      "module": "Schur.GaussianFixedTarget",
+      "file": "Schur/GaussianFixedTarget.lean",
+      "bytes": 7128
+    },
+    {
+      "module": "Schur.GaussianFourDensity",
+      "file": "Schur/GaussianFourDensity.lean",
+      "bytes": 5408
+    },
+    {
+      "module": "Schur.GaussianFrameCompletion",
+      "file": "Schur/GaussianFrameCompletion.lean",
+      "bytes": 2854
+    },
+    {
+      "module": "Schur.GaussianFreshRange",
+      "file": "Schur/GaussianFreshRange.lean",
+      "bytes": 4146
+    },
+    {
+      "module": "Schur.GaussianGap",
+      "file": "Schur/GaussianGap.lean",
+      "bytes": 7563
+    },
+    {
+      "module": "Schur.GaussianGramDeterminant",
+      "file": "Schur/GaussianGramDeterminant.lean",
+      "bytes": 3655
+    },
+    {
+      "module": "Schur.GaussianGramGeometry",
+      "file": "Schur/GaussianGramGeometry.lean",
+      "bytes": 4321
+    },
+    {
+      "module": "Schur.GaussianGramMoment",
+      "file": "Schur/GaussianGramMoment.lean",
+      "bytes": 4734
+    },
+    {
+      "module": "Schur.GaussianInitialCoupling",
+      "file": "Schur/GaussianInitialCoupling.lean",
+      "bytes": 9088
+    },
+    {
+      "module": "Schur.GaussianInvariantFrame",
+      "file": "Schur/GaussianInvariantFrame.lean",
+      "bytes": 5319
+    },
+    {
+      "module": "Schur.GaussianInverseEvent",
+      "file": "Schur/GaussianInverseEvent.lean",
+      "bytes": 4852
+    },
+    {
+      "module": "Schur.GaussianInverseMajorant",
+      "file": "Schur/GaussianInverseMajorant.lean",
+      "bytes": 4692
+    },
+    {
+      "module": "Schur.GaussianInverseTransport",
+      "file": "Schur/GaussianInverseTransport.lean",
+      "bytes": 1573
+    },
+    {
+      "module": "Schur.GaussianInverseWitness",
+      "file": "Schur/GaussianInverseWitness.lean",
+      "bytes": 1279
+    },
+    {
+      "module": "Schur.GaussianIsotropy",
+      "file": "Schur/GaussianIsotropy.lean",
+      "bytes": 1840
+    },
+    {
+      "module": "Schur.GaussianJacobian",
+      "file": "Schur/GaussianJacobian.lean",
+      "bytes": 4877
+    },
+    {
+      "module": "Schur.GaussianLeftAction",
+      "file": "Schur/GaussianLeftAction.lean",
+      "bytes": 6336
+    },
+    {
+      "module": "Schur.GaussianMatrix",
+      "file": "Schur/GaussianMatrix.lean",
+      "bytes": 12017
+    },
+    {
+      "module": "Schur.GaussianMatrixPacking",
+      "file": "Schur/GaussianMatrixPacking.lean",
+      "bytes": 4088
+    },
+    {
+      "module": "Schur.GaussianMoments",
+      "file": "Schur/GaussianMoments.lean",
+      "bytes": 4610
+    },
+    {
+      "module": "Schur.GaussianNonsingular",
+      "file": "Schur/GaussianNonsingular.lean",
+      "bytes": 5340
+    },
+    {
+      "module": "Schur.GaussianPacketValue",
+      "file": "Schur/GaussianPacketValue.lean",
+      "bytes": 3010
+    },
+    {
+      "module": "Schur.GaussianPairCoordinates",
+      "file": "Schur/GaussianPairCoordinates.lean",
+      "bytes": 4918
+    },
+    {
+      "module": "Schur.GaussianPairLabels",
+      "file": "Schur/GaussianPairLabels.lean",
+      "bytes": 1636
+    },
+    {
+      "module": "Schur.GaussianPhysicalRows",
+      "file": "Schur/GaussianPhysicalRows.lean",
+      "bytes": 3815
+    },
+    {
+      "module": "Schur.GaussianPolar",
+      "file": "Schur/GaussianPolar.lean",
+      "bytes": 2375
+    },
+    {
+      "module": "Schur.GaussianPoleArea",
+      "file": "Schur/GaussianPoleArea.lean",
+      "bytes": 5512
+    },
+    {
+      "module": "Schur.GaussianPoleAreaTheorem",
+      "file": "Schur/GaussianPoleAreaTheorem.lean",
+      "bytes": 2903
+    },
+    {
+      "module": "Schur.GaussianPoleGeometry",
+      "file": "Schur/GaussianPoleGeometry.lean",
+      "bytes": 2689
+    },
+    {
+      "module": "Schur.GaussianPoleLiminf",
+      "file": "Schur/GaussianPoleLiminf.lean",
+      "bytes": 3277
+    },
+    {
+      "module": "Schur.GaussianPoleLimit",
+      "file": "Schur/GaussianPoleLimit.lean",
+      "bytes": 4436
+    },
+    {
+      "module": "Schur.GaussianPolynomial",
+      "file": "Schur/GaussianPolynomial.lean",
+      "bytes": 6142
+    },
+    {
+      "module": "Schur.GaussianProjection",
+      "file": "Schur/GaussianProjection.lean",
+      "bytes": 2884
+    },
+    {
+      "module": "Schur.GaussianProperConditioning",
+      "file": "Schur/GaussianProperConditioning.lean",
+      "bytes": 3690
+    },
+    {
+      "module": "Schur.GaussianProperNonsingular",
+      "file": "Schur/GaussianProperNonsingular.lean",
+      "bytes": 2274
+    },
+    {
+      "module": "Schur.GaussianProperVectors",
+      "file": "Schur/GaussianProperVectors.lean",
+      "bytes": 2940
+    },
+    {
+      "module": "Schur.GaussianRadial",
+      "file": "Schur/GaussianRadial.lean",
+      "bytes": 5238
+    },
+    {
+      "module": "Schur.GaussianRadialBands",
+      "file": "Schur/GaussianRadialBands.lean",
+      "bytes": 1475
+    },
+    {
+      "module": "Schur.GaussianRadius",
+      "file": "Schur/GaussianRadius.lean",
+      "bytes": 5116
+    },
+    {
+      "module": "Schur.GaussianRange",
+      "file": "Schur/GaussianRange.lean",
+      "bytes": 12548
+    },
+    {
+      "module": "Schur.GaussianRangeCoupling",
+      "file": "Schur/GaussianRangeCoupling.lean",
+      "bytes": 7410
+    },
+    {
+      "module": "Schur.GaussianRegularization",
+      "file": "Schur/GaussianRegularization.lean",
+      "bytes": 3463
+    },
+    {
+      "module": "Schur.GaussianRejection",
+      "file": "Schur/GaussianRejection.lean",
+      "bytes": 2717
+    },
+    {
+      "module": "Schur.GaussianResolvent",
+      "file": "Schur/GaussianResolvent.lean",
+      "bytes": 4510
+    },
+    {
+      "module": "Schur.GaussianResolventPoles",
+      "file": "Schur/GaussianResolventPoles.lean",
+      "bytes": 3554
+    },
+    {
+      "module": "Schur.GaussianRowProjection",
+      "file": "Schur/GaussianRowProjection.lean",
+      "bytes": 5283
+    },
+    {
+      "module": "Schur.GaussianRowSplit",
+      "file": "Schur/GaussianRowSplit.lean",
+      "bytes": 3234
+    },
+    {
+      "module": "Schur.GaussianRowUnitary",
+      "file": "Schur/GaussianRowUnitary.lean",
+      "bytes": 5997
+    },
+    {
+      "module": "Schur.GaussianRows",
+      "file": "Schur/GaussianRows.lean",
+      "bytes": 9519
+    },
+    {
+      "module": "Schur.GaussianScalar",
+      "file": "Schur/GaussianScalar.lean",
+      "bytes": 12641
+    },
+    {
+      "module": "Schur.GaussianScaling",
+      "file": "Schur/GaussianScaling.lean",
+      "bytes": 3482
+    },
+    {
+      "module": "Schur.GaussianSimpleSpectrum",
+      "file": "Schur/GaussianSimpleSpectrum.lean",
+      "bytes": 5625
+    },
+    {
+      "module": "Schur.GaussianTargetDetection",
+      "file": "Schur/GaussianTargetDetection.lean",
+      "bytes": 6638
+    },
+    {
+      "module": "Schur.GaussianTargetGram",
+      "file": "Schur/GaussianTargetGram.lean",
+      "bytes": 3932
+    },
+    {
+      "module": "Schur.GaussianTwoRows",
+      "file": "Schur/GaussianTwoRows.lean",
+      "bytes": 4297
+    },
+    {
+      "module": "Schur.GaussianUnitMatrix",
+      "file": "Schur/GaussianUnitMatrix.lean",
+      "bytes": 3591
+    },
+    {
+      "module": "Schur.GaussianVectorMoments",
+      "file": "Schur/GaussianVectorMoments.lean",
+      "bytes": 6323
+    },
+    {
+      "module": "Schur.GlobalLevelInvariant",
+      "file": "Schur/GlobalLevelInvariant.lean",
+      "bytes": 7433
+    },
+    {
+      "module": "Schur.GlobalSpectralInvariant",
+      "file": "Schur/GlobalSpectralInvariant.lean",
+      "bytes": 4819
+    },
+    {
+      "module": "Schur.GridBitSampling",
+      "file": "Schur/GridBitSampling.lean",
+      "bytes": 9715
+    },
+    {
+      "module": "Schur.GridMidpointExact",
+      "file": "Schur/GridMidpointExact.lean",
+      "bytes": 2085
+    },
+    {
+      "module": "Schur.GridOffsetsBounds",
+      "file": "Schur/GridOffsetsBounds.lean",
+      "bytes": 4781
+    },
+    {
+      "module": "Schur.GridOffsetsCalls",
+      "file": "Schur/GridOffsetsCalls.lean",
+      "bytes": 2429
+    },
+    {
+      "module": "Schur.GridOffsetsKernel",
+      "file": "Schur/GridOffsetsKernel.lean",
+      "bytes": 3689
+    },
+    {
+      "module": "Schur.GridOffsetsProgram",
+      "file": "Schur/GridOffsetsProgram.lean",
+      "bytes": 4334
+    },
+    {
+      "module": "Schur.GridOffsetsRefinement",
+      "file": "Schur/GridOffsetsRefinement.lean",
+      "bytes": 1634
+    },
+    {
+      "module": "Schur.GridRootExact",
+      "file": "Schur/GridRootExact.lean",
+      "bytes": 1731
+    },
+    {
+      "module": "Schur.GridSeparation",
+      "file": "Schur/GridSeparation.lean",
+      "bytes": 8869
+    },
+    {
+      "module": "Schur.HFCNewtonPolynomials",
+      "file": "Schur/HFCNewtonPolynomials.lean",
+      "bytes": 5061
+    },
+    {
+      "module": "Schur.HFCResolventDecay",
+      "file": "Schur/HFCResolventDecay.lean",
+      "bytes": 10624
+    },
+    {
+      "module": "Schur.HouseholderApply",
+      "file": "Schur/HouseholderApply.lean",
+      "bytes": 10391
+    },
+    {
+      "module": "Schur.HouseholderExact",
+      "file": "Schur/HouseholderExact.lean",
+      "bytes": 10478
+    },
+    {
+      "module": "Schur.HouseholderNorm",
+      "file": "Schur/HouseholderNorm.lean",
+      "bytes": 13475
+    },
+    {
+      "module": "Schur.HouseholderReflector",
+      "file": "Schur/HouseholderReflector.lean",
+      "bytes": 3031
+    },
+    {
+      "module": "Schur.HouseholderRounded",
+      "file": "Schur/HouseholderRounded.lean",
+      "bytes": 18932
+    },
+    {
+      "module": "Schur.IncrementalFrameAssembly",
+      "file": "Schur/IncrementalFrameAssembly.lean",
+      "bytes": 4233
+    },
+    {
+      "module": "Schur.InitialFormationAllPaths",
+      "file": "Schur/InitialFormationAllPaths.lean",
+      "bytes": 7144
+    },
+    {
+      "module": "Schur.InitialFormationArithmeticCalls",
+      "file": "Schur/InitialFormationArithmeticCalls.lean",
+      "bytes": 6605
+    },
+    {
+      "module": "Schur.InitialFormationArithmeticFrame",
+      "file": "Schur/InitialFormationArithmeticFrame.lean",
+      "bytes": 1687
+    },
+    {
+      "module": "Schur.InitialFormationBounds",
+      "file": "Schur/InitialFormationBounds.lean",
+      "bytes": 6990
+    },
+    {
+      "module": "Schur.InitialFormationComponentBounds",
+      "file": "Schur/InitialFormationComponentBounds.lean",
+      "bytes": 2245
+    },
+    {
+      "module": "Schur.InitialFormationComponentFrame",
+      "file": "Schur/InitialFormationComponentFrame.lean",
+      "bytes": 4092
+    },
+    {
+      "module": "Schur.InitialFormationControl",
+      "file": "Schur/InitialFormationControl.lean",
+      "bytes": 10181
+    },
+    {
+      "module": "Schur.InitialFormationControlFrames",
+      "file": "Schur/InitialFormationControlFrames.lean",
+      "bytes": 2914
+    },
+    {
+      "module": "Schur.InitialFormationDivide",
+      "file": "Schur/InitialFormationDivide.lean",
+      "bytes": 3371
+    },
+    {
+      "module": "Schur.InitialFormationFrames",
+      "file": "Schur/InitialFormationFrames.lean",
+      "bytes": 3696
+    },
+    {
+      "module": "Schur.InitialFormationInputBounds",
+      "file": "Schur/InitialFormationInputBounds.lean",
+      "bytes": 2600
+    },
+    {
+      "module": "Schur.InitialFormationInputCall",
+      "file": "Schur/InitialFormationInputCall.lean",
+      "bytes": 2190
+    },
+    {
+      "module": "Schur.InitialFormationKernel",
+      "file": "Schur/InitialFormationKernel.lean",
+      "bytes": 3760
+    },
+    {
+      "module": "Schur.InitialFormationLinking",
+      "file": "Schur/InitialFormationLinking.lean",
+      "bytes": 4794
+    },
+    {
+      "module": "Schur.InitialFormationNormalAccounting",
+      "file": "Schur/InitialFormationNormalAccounting.lean",
+      "bytes": 6404
+    },
+    {
+      "module": "Schur.InitialFormationNumericBounds",
+      "file": "Schur/InitialFormationNumericBounds.lean",
+      "bytes": 6585
+    },
+    {
+      "module": "Schur.InitialFormationNumericTotal",
+      "file": "Schur/InitialFormationNumericTotal.lean",
+      "bytes": 5217
+    },
+    {
+      "module": "Schur.InitialFormationNumericTotalFrame",
+      "file": "Schur/InitialFormationNumericTotalFrame.lean",
+      "bytes": 5158
+    },
+    {
+      "module": "Schur.InitialFormationNumericValue",
+      "file": "Schur/InitialFormationNumericValue.lean",
+      "bytes": 5837
+    },
+    {
+      "module": "Schur.InitialFormationPrepareBounds",
+      "file": "Schur/InitialFormationPrepareBounds.lean",
+      "bytes": 2580
+    },
+    {
+      "module": "Schur.InitialFormationPrepareFrame",
+      "file": "Schur/InitialFormationPrepareFrame.lean",
+      "bytes": 1626
+    },
+    {
+      "module": "Schur.InitialFormationProgram",
+      "file": "Schur/InitialFormationProgram.lean",
+      "bytes": 5142
+    },
+    {
+      "module": "Schur.InitialFormationRootControl",
+      "file": "Schur/InitialFormationRootControl.lean",
+      "bytes": 7107
+    },
+    {
+      "module": "Schur.InitialFormationSampleValue",
+      "file": "Schur/InitialFormationSampleValue.lean",
+      "bytes": 4527
+    },
+    {
+      "module": "Schur.InitialFormationSamplerAccountedCall",
+      "file": "Schur/InitialFormationSamplerAccountedCall.lean",
+      "bytes": 3353
+    },
+    {
+      "module": "Schur.InitialFormationSamplerBounds",
+      "file": "Schur/InitialFormationSamplerBounds.lean",
+      "bytes": 3701
+    },
+    {
+      "module": "Schur.InitialFormationSamplerCall",
+      "file": "Schur/InitialFormationSamplerCall.lean",
+      "bytes": 5089
+    },
+    {
+      "module": "Schur.InitialFormationSamplerFrame",
+      "file": "Schur/InitialFormationSamplerFrame.lean",
+      "bytes": 2856
+    },
+    {
+      "module": "Schur.InitialFormationSamplingReady",
+      "file": "Schur/InitialFormationSamplingReady.lean",
+      "bytes": 3905
+    },
+    {
+      "module": "Schur.InitialFormationSetup",
+      "file": "Schur/InitialFormationSetup.lean",
+      "bytes": 7189
+    },
+    {
+      "module": "Schur.InitialFormationSetupBounds",
+      "file": "Schur/InitialFormationSetupBounds.lean",
+      "bytes": 5596
+    },
+    {
+      "module": "Schur.InitialFormationTotalCalls",
+      "file": "Schur/InitialFormationTotalCalls.lean",
+      "bytes": 2274
+    },
+    {
+      "module": "Schur.InitialOutputMemory",
+      "file": "Schur/InitialOutputMemory.lean",
+      "bytes": 4313
+    },
+    {
+      "module": "Schur.InitialShift",
+      "file": "Schur/InitialShift.lean",
+      "bytes": 4299
+    },
+    {
+      "module": "Schur.InitialShiftExecution",
+      "file": "Schur/InitialShiftExecution.lean",
+      "bytes": 8500
+    },
+    {
+      "module": "Schur.InitialShiftKernel",
+      "file": "Schur/InitialShiftKernel.lean",
+      "bytes": 3643
+    },
+    {
+      "module": "Schur.InitialShiftMemory",
+      "file": "Schur/InitialShiftMemory.lean",
+      "bytes": 2574
+    },
+    {
+      "module": "Schur.InitialShiftMemoryLoops",
+      "file": "Schur/InitialShiftMemoryLoops.lean",
+      "bytes": 4951
+    },
+    {
+      "module": "Schur.InitialShiftNaturalBounds",
+      "file": "Schur/InitialShiftNaturalBounds.lean",
+      "bytes": 4008
+    },
+    {
+      "module": "Schur.InitialShiftNaturalLoops",
+      "file": "Schur/InitialShiftNaturalLoops.lean",
+      "bytes": 5236
+    },
+    {
+      "module": "Schur.InitialShiftProgram",
+      "file": "Schur/InitialShiftProgram.lean",
+      "bytes": 4851
+    },
+    {
+      "module": "Schur.InitialShiftValue",
+      "file": "Schur/InitialShiftValue.lean",
+      "bytes": 4415
+    },
+    {
+      "module": "Schur.InputIrrelevance",
+      "file": "Schur/InputIrrelevance.lean",
+      "bytes": 1568
+    },
+    {
+      "module": "Schur.InputMatrixBounds",
+      "file": "Schur/InputMatrixBounds.lean",
+      "bytes": 4473
+    },
+    {
+      "module": "Schur.InputMatrixProgram",
+      "file": "Schur/InputMatrixProgram.lean",
+      "bytes": 8998
+    },
+    {
+      "module": "Schur.InputMatrixValue",
+      "file": "Schur/InputMatrixValue.lean",
+      "bytes": 2630
+    },
+    {
+      "module": "Schur.IntegerSelectors",
+      "file": "Schur/IntegerSelectors.lean",
+      "bytes": 2829
+    },
+    {
+      "module": "Schur.InverseKernelCondition",
+      "file": "Schur/InverseKernelCondition.lean",
+      "bytes": 4485
+    },
+    {
+      "module": "Schur.InverseKernelDivProgram",
+      "file": "Schur/InverseKernelDivProgram.lean",
+      "bytes": 13231
+    },
+    {
+      "module": "Schur.InverseKernelFinal",
+      "file": "Schur/InverseKernelFinal.lean",
+      "bytes": 9510
+    },
+    {
+      "module": "Schur.InverseKernelNorm",
+      "file": "Schur/InverseKernelNorm.lean",
+      "bytes": 7635
+    },
+    {
+      "module": "Schur.InverseKernelRows",
+      "file": "Schur/InverseKernelRows.lean",
+      "bytes": 6229
+    },
+    {
+      "module": "Schur.InverseKernelScalar",
+      "file": "Schur/InverseKernelScalar.lean",
+      "bytes": 8264
+    },
+    {
+      "module": "Schur.InverseQRAllPaths",
+      "file": "Schur/InverseQRAllPaths.lean",
+      "bytes": 4390
+    },
+    {
+      "module": "Schur.InverseQRAllPathsFrame",
+      "file": "Schur/InverseQRAllPathsFrame.lean",
+      "bytes": 6559
+    },
+    {
+      "module": "Schur.InverseQRBounds",
+      "file": "Schur/InverseQRBounds.lean",
+      "bytes": 7699
+    },
+    {
+      "module": "Schur.InverseQRCalls",
+      "file": "Schur/InverseQRCalls.lean",
+      "bytes": 7107
+    },
+    {
+      "module": "Schur.InverseQRControl",
+      "file": "Schur/InverseQRControl.lean",
+      "bytes": 8080
+    },
+    {
+      "module": "Schur.InverseQRKernel",
+      "file": "Schur/InverseQRKernel.lean",
+      "bytes": 5740
+    },
+    {
+      "module": "Schur.InverseQRLinkedBounds",
+      "file": "Schur/InverseQRLinkedBounds.lean",
+      "bytes": 2537
+    },
+    {
+      "module": "Schur.InverseQRLiteralBounds",
+      "file": "Schur/InverseQRLiteralBounds.lean",
+      "bytes": 919
+    },
+    {
+      "module": "Schur.InverseQRProgram",
+      "file": "Schur/InverseQRProgram.lean",
+      "bytes": 3410
+    },
+    {
+      "module": "Schur.InverseQRSetupBounds",
+      "file": "Schur/InverseQRSetupBounds.lean",
+      "bytes": 3670
+    },
+    {
+      "module": "Schur.InverseSolveAllPaths",
+      "file": "Schur/InverseSolveAllPaths.lean",
+      "bytes": 4803
+    },
+    {
+      "module": "Schur.InverseSolveAllPathsFrame",
+      "file": "Schur/InverseSolveAllPathsFrame.lean",
+      "bytes": 6122
+    },
+    {
+      "module": "Schur.InverseSolveBounds",
+      "file": "Schur/InverseSolveBounds.lean",
+      "bytes": 2847
+    },
+    {
+      "module": "Schur.InverseSolveColumn",
+      "file": "Schur/InverseSolveColumn.lean",
+      "bytes": 3507
+    },
+    {
+      "module": "Schur.InverseSolveColumns",
+      "file": "Schur/InverseSolveColumns.lean",
+      "bytes": 5834
+    },
+    {
+      "module": "Schur.InverseSolveColumnsBounds",
+      "file": "Schur/InverseSolveColumnsBounds.lean",
+      "bytes": 4487
+    },
+    {
+      "module": "Schur.InverseSolveControl",
+      "file": "Schur/InverseSolveControl.lean",
+      "bytes": 8853
+    },
+    {
+      "module": "Schur.InverseSolveControlBounds",
+      "file": "Schur/InverseSolveControlBounds.lean",
+      "bytes": 3658
+    },
+    {
+      "module": "Schur.InverseSolveDivisionBounds",
+      "file": "Schur/InverseSolveDivisionBounds.lean",
+      "bytes": 2010
+    },
+    {
+      "module": "Schur.InverseSolveDivisionCall",
+      "file": "Schur/InverseSolveDivisionCall.lean",
+      "bytes": 3766
+    },
+    {
+      "module": "Schur.InverseSolveInner",
+      "file": "Schur/InverseSolveInner.lean",
+      "bytes": 6840
+    },
+    {
+      "module": "Schur.InverseSolveInnerBounds",
+      "file": "Schur/InverseSolveInnerBounds.lean",
+      "bytes": 3868
+    },
+    {
+      "module": "Schur.InverseSolveInnerLoop",
+      "file": "Schur/InverseSolveInnerLoop.lean",
+      "bytes": 4343
+    },
+    {
+      "module": "Schur.InverseSolveKernel",
+      "file": "Schur/InverseSolveKernel.lean",
+      "bytes": 3853
+    },
+    {
+      "module": "Schur.InverseSolveLinkedBounds",
+      "file": "Schur/InverseSolveLinkedBounds.lean",
+      "bytes": 2126
+    },
+    {
+      "module": "Schur.InverseSolveOuterControl",
+      "file": "Schur/InverseSolveOuterControl.lean",
+      "bytes": 3860
+    },
+    {
+      "module": "Schur.InverseSolveProgram",
+      "file": "Schur/InverseSolveProgram.lean",
+      "bytes": 5288
+    },
+    {
+      "module": "Schur.InverseSolveRecurrence",
+      "file": "Schur/InverseSolveRecurrence.lean",
+      "bytes": 2156
+    },
+    {
+      "module": "Schur.InverseSolveRow",
+      "file": "Schur/InverseSolveRow.lean",
+      "bytes": 8127
+    },
+    {
+      "module": "Schur.InverseSolveRowBounds",
+      "file": "Schur/InverseSolveRowBounds.lean",
+      "bytes": 6013
+    },
+    {
+      "module": "Schur.InverseSolveRowControl",
+      "file": "Schur/InverseSolveRowControl.lean",
+      "bytes": 7982
+    },
+    {
+      "module": "Schur.InverseSolveRows",
+      "file": "Schur/InverseSolveRows.lean",
+      "bytes": 4994
+    },
+    {
+      "module": "Schur.InverseSolveRowsBounds",
+      "file": "Schur/InverseSolveRowsBounds.lean",
+      "bytes": 2421
+    },
+    {
+      "module": "Schur.InverseSolveValues",
+      "file": "Schur/InverseSolveValues.lean",
+      "bytes": 5445
+    },
+    {
+      "module": "Schur.JumpNaturalBounds",
+      "file": "Schur/JumpNaturalBounds.lean",
+      "bytes": 1524
+    },
+    {
+      "module": "Schur.LeftLevelUpdate",
+      "file": "Schur/LeftLevelUpdate.lean",
+      "bytes": 7396
+    },
+    {
+      "module": "Schur.LevelGuardsValue",
+      "file": "Schur/LevelGuardsValue.lean",
+      "bytes": 3623
+    },
+    {
+      "module": "Schur.LevelUpdate",
+      "file": "Schur/LevelUpdate.lean",
+      "bytes": 8293
+    },
+    {
+      "module": "Schur.LevelValueOutput",
+      "file": "Schur/LevelValueOutput.lean",
+      "bytes": 1667
+    },
+    {
+      "module": "Schur.LinkedComponentBounds",
+      "file": "Schur/LinkedComponentBounds.lean",
+      "bytes": 3042
+    },
+    {
+      "module": "Schur.LinkedLabelFlow",
+      "file": "Schur/LinkedLabelFlow.lean",
+      "bytes": 2669
+    },
+    {
+      "module": "Schur.LinkedMatrixNaturalBounds",
+      "file": "Schur/LinkedMatrixNaturalBounds.lean",
+      "bytes": 3360
+    },
+    {
+      "module": "Schur.LinkedNaturalFlow",
+      "file": "Schur/LinkedNaturalFlow.lean",
+      "bytes": 1211
+    },
+    {
+      "module": "Schur.LocalChildMatching",
+      "file": "Schur/LocalChildMatching.lean",
+      "bytes": 3624
+    },
+    {
+      "module": "Schur.LocalErrors",
+      "file": "Schur/LocalErrors.lean",
+      "bytes": 6356
+    },
+    {
+      "module": "Schur.LocalRankProbe",
+      "file": "Schur/LocalRankProbe.lean",
+      "bytes": 3769
+    },
+    {
+      "module": "Schur.LocalRankStages",
+      "file": "Schur/LocalRankStages.lean",
+      "bytes": 2074
+    },
+    {
+      "module": "Schur.LocalSplitAdjointCall",
+      "file": "Schur/LocalSplitAdjointCall.lean",
+      "bytes": 2573
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsAdjoint",
+      "file": "Schur/LocalSplitAllPathsAdjoint.lean",
+      "bytes": 1971
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsFrame",
+      "file": "Schur/LocalSplitAllPathsFrame.lean",
+      "bytes": 3927
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsKernel",
+      "file": "Schur/LocalSplitAllPathsKernel.lean",
+      "bytes": 5232
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsLeftReject",
+      "file": "Schur/LocalSplitAllPathsLeftReject.lean",
+      "bytes": 2626
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsNewton",
+      "file": "Schur/LocalSplitAllPathsNewton.lean",
+      "bytes": 3230
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsNontrivial",
+      "file": "Schur/LocalSplitAllPathsNontrivial.lean",
+      "bytes": 6662
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsPadding",
+      "file": "Schur/LocalSplitAllPathsPadding.lean",
+      "bytes": 6304
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsProductScan",
+      "file": "Schur/LocalSplitAllPathsProductScan.lean",
+      "bytes": 3680
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsRange",
+      "file": "Schur/LocalSplitAllPathsRange.lean",
+      "bytes": 2612
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsRank",
+      "file": "Schur/LocalSplitAllPathsRank.lean",
+      "bytes": 6445
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsResult",
+      "file": "Schur/LocalSplitAllPathsResult.lean",
+      "bytes": 2027
+    },
+    {
+      "module": "Schur.LocalSplitAllPathsTriangularReject",
+      "file": "Schur/LocalSplitAllPathsTriangularReject.lean",
+      "bytes": 3850
+    },
+    {
+      "module": "Schur.LocalSplitBitCheckpoints",
+      "file": "Schur/LocalSplitBitCheckpoints.lean",
+      "bytes": 1918
+    },
+    {
+      "module": "Schur.LocalSplitBounds",
+      "file": "Schur/LocalSplitBounds.lean",
+      "bytes": 7271
+    },
+    {
+      "module": "Schur.LocalSplitConstants",
+      "file": "Schur/LocalSplitConstants.lean",
+      "bytes": 4696
+    },
+    {
+      "module": "Schur.LocalSplitContext",
+      "file": "Schur/LocalSplitContext.lean",
+      "bytes": 7550
+    },
+    {
+      "module": "Schur.LocalSplitControl",
+      "file": "Schur/LocalSplitControl.lean",
+      "bytes": 21265
+    },
+    {
+      "module": "Schur.LocalSplitCounters",
+      "file": "Schur/LocalSplitCounters.lean",
+      "bytes": 3311
+    },
+    {
+      "module": "Schur.LocalSplitDescriptorCharges",
+      "file": "Schur/LocalSplitDescriptorCharges.lean",
+      "bytes": 2162
+    },
+    {
+      "module": "Schur.LocalSplitDescriptorRankFrame",
+      "file": "Schur/LocalSplitDescriptorRankFrame.lean",
+      "bytes": 2591
+    },
+    {
+      "module": "Schur.LocalSplitDescriptorRegisterFrame",
+      "file": "Schur/LocalSplitDescriptorRegisterFrame.lean",
+      "bytes": 2369
+    },
+    {
+      "module": "Schur.LocalSplitDescriptorTrace",
+      "file": "Schur/LocalSplitDescriptorTrace.lean",
+      "bytes": 4292
+    },
+    {
+      "module": "Schur.LocalSplitDescriptorUnique",
+      "file": "Schur/LocalSplitDescriptorUnique.lean",
+      "bytes": 2669
+    },
+    {
+      "module": "Schur.LocalSplitEarlyBounds",
+      "file": "Schur/LocalSplitEarlyBounds.lean",
+      "bytes": 3841
+    },
+    {
+      "module": "Schur.LocalSplitEntryBitCheckpoint",
+      "file": "Schur/LocalSplitEntryBitCheckpoint.lean",
+      "bytes": 2773
+    },
+    {
+      "module": "Schur.LocalSplitExecution",
+      "file": "Schur/LocalSplitExecution.lean",
+      "bytes": 2876
+    },
+    {
+      "module": "Schur.LocalSplitFactorBoundedCall",
+      "file": "Schur/LocalSplitFactorBoundedCall.lean",
+      "bytes": 3683
+    },
+    {
+      "module": "Schur.LocalSplitFactorCall",
+      "file": "Schur/LocalSplitFactorCall.lean",
+      "bytes": 2945
+    },
+    {
+      "module": "Schur.LocalSplitInitialization",
+      "file": "Schur/LocalSplitInitialization.lean",
+      "bytes": 1957
+    },
+    {
+      "module": "Schur.LocalSplitInitializationBounds",
+      "file": "Schur/LocalSplitInitializationBounds.lean",
+      "bytes": 3711
+    },
+    {
+      "module": "Schur.LocalSplitKernel",
+      "file": "Schur/LocalSplitKernel.lean",
+      "bytes": 5650
+    },
+    {
+      "module": "Schur.LocalSplitLateControl",
+      "file": "Schur/LocalSplitLateControl.lean",
+      "bytes": 17453
+    },
+    {
+      "module": "Schur.LocalSplitLateControlBounds",
+      "file": "Schur/LocalSplitLateControlBounds.lean",
+      "bytes": 2888
+    },
+    {
+      "module": "Schur.LocalSplitLateFrame",
+      "file": "Schur/LocalSplitLateFrame.lean",
+      "bytes": 2180
+    },
+    {
+      "module": "Schur.LocalSplitLinking",
+      "file": "Schur/LocalSplitLinking.lean",
+      "bytes": 70312
+    },
+    {
+      "module": "Schur.LocalSplitMatrixCallBounds",
+      "file": "Schur/LocalSplitMatrixCallBounds.lean",
+      "bytes": 2558
+    },
+    {
+      "module": "Schur.LocalSplitMemoryBounds",
+      "file": "Schur/LocalSplitMemoryBounds.lean",
+      "bytes": 1607
+    },
+    {
+      "module": "Schur.LocalSplitMultiplyCall",
+      "file": "Schur/LocalSplitMultiplyCall.lean",
+      "bytes": 2668
+    },
+    {
+      "module": "Schur.LocalSplitNaturalFrame",
+      "file": "Schur/LocalSplitNaturalFrame.lean",
+      "bytes": 3288
+    },
+    {
+      "module": "Schur.LocalSplitNaturalResources",
+      "file": "Schur/LocalSplitNaturalResources.lean",
+      "bytes": 3251
+    },
+    {
+      "module": "Schur.LocalSplitNaturalRoom",
+      "file": "Schur/LocalSplitNaturalRoom.lean",
+      "bytes": 666
+    },
+    {
+      "module": "Schur.LocalSplitNewtonBoundedCall",
+      "file": "Schur/LocalSplitNewtonBoundedCall.lean",
+      "bytes": 3516
+    },
+    {
+      "module": "Schur.LocalSplitNewtonCall",
+      "file": "Schur/LocalSplitNewtonCall.lean",
+      "bytes": 6035
+    },
+    {
+      "module": "Schur.LocalSplitNewtonPrepare",
+      "file": "Schur/LocalSplitNewtonPrepare.lean",
+      "bytes": 4373
+    },
+    {
+      "module": "Schur.LocalSplitNewtonPrepareBounds",
+      "file": "Schur/LocalSplitNewtonPrepareBounds.lean",
+      "bytes": 1557
+    },
+    {
+      "module": "Schur.LocalSplitNewtonStage",
+      "file": "Schur/LocalSplitNewtonStage.lean",
+      "bytes": 3451
+    },
+    {
+      "module": "Schur.LocalSplitNontrivialBounds",
+      "file": "Schur/LocalSplitNontrivialBounds.lean",
+      "bytes": 9377
+    },
+    {
+      "module": "Schur.LocalSplitNontrivialStage",
+      "file": "Schur/LocalSplitNontrivialStage.lean",
+      "bytes": 5207
+    },
+    {
+      "module": "Schur.LocalSplitNormalCounters",
+      "file": "Schur/LocalSplitNormalCounters.lean",
+      "bytes": 1083
+    },
+    {
+      "module": "Schur.LocalSplitNormalDescriptorCharges",
+      "file": "Schur/LocalSplitNormalDescriptorCharges.lean",
+      "bytes": 2226
+    },
+    {
+      "module": "Schur.LocalSplitPaddingBounds",
+      "file": "Schur/LocalSplitPaddingBounds.lean",
+      "bytes": 8725
+    },
+    {
+      "module": "Schur.LocalSplitPaddingCall",
+      "file": "Schur/LocalSplitPaddingCall.lean",
+      "bytes": 6086
+    },
+    {
+      "module": "Schur.LocalSplitPaddingControl",
+      "file": "Schur/LocalSplitPaddingControl.lean",
+      "bytes": 9679
+    },
+    {
+      "module": "Schur.LocalSplitPaddingControlBounds",
+      "file": "Schur/LocalSplitPaddingControlBounds.lean",
+      "bytes": 2328
+    },
+    {
+      "module": "Schur.LocalSplitPaddingRanks",
+      "file": "Schur/LocalSplitPaddingRanks.lean",
+      "bytes": 1636
+    },
+    {
+      "module": "Schur.LocalSplitPaddingScan",
+      "file": "Schur/LocalSplitPaddingScan.lean",
+      "bytes": 2964
+    },
+    {
+      "module": "Schur.LocalSplitPaddingStage",
+      "file": "Schur/LocalSplitPaddingStage.lean",
+      "bytes": 6257
+    },
+    {
+      "module": "Schur.LocalSplitPaddingUnconditionalBounds",
+      "file": "Schur/LocalSplitPaddingUnconditionalBounds.lean",
+      "bytes": 1928
+    },
+    {
+      "module": "Schur.LocalSplitProgram",
+      "file": "Schur/LocalSplitProgram.lean",
+      "bytes": 14730
+    },
+    {
+      "module": "Schur.LocalSplitProjectorBoundedCalls",
+      "file": "Schur/LocalSplitProjectorBoundedCalls.lean",
+      "bytes": 5005
+    },
+    {
+      "module": "Schur.LocalSplitProjectorBounds",
+      "file": "Schur/LocalSplitProjectorBounds.lean",
+      "bytes": 6327
+    },
+    {
+      "module": "Schur.LocalSplitProjectorCalls",
+      "file": "Schur/LocalSplitProjectorCalls.lean",
+      "bytes": 6256
+    },
+    {
+      "module": "Schur.LocalSplitProjectorControl",
+      "file": "Schur/LocalSplitProjectorControl.lean",
+      "bytes": 6207
+    },
+    {
+      "module": "Schur.LocalSplitProjectorControlBounds",
+      "file": "Schur/LocalSplitProjectorControlBounds.lean",
+      "bytes": 2761
+    },
+    {
+      "module": "Schur.LocalSplitProjectorIdentity",
+      "file": "Schur/LocalSplitProjectorIdentity.lean",
+      "bytes": 4705
+    },
+    {
+      "module": "Schur.LocalSplitProjectorIdentityBounds",
+      "file": "Schur/LocalSplitProjectorIdentityBounds.lean",
+      "bytes": 4363
+    },
+    {
+      "module": "Schur.LocalSplitProjectorMemory",
+      "file": "Schur/LocalSplitProjectorMemory.lean",
+      "bytes": 1789
+    },
+    {
+      "module": "Schur.LocalSplitProjectorReady",
+      "file": "Schur/LocalSplitProjectorReady.lean",
+      "bytes": 4604
+    },
+    {
+      "module": "Schur.LocalSplitRandomFrame",
+      "file": "Schur/LocalSplitRandomFrame.lean",
+      "bytes": 5300
+    },
+    {
+      "module": "Schur.LocalSplitRangeAdjoint",
+      "file": "Schur/LocalSplitRangeAdjoint.lean",
+      "bytes": 5113
+    },
+    {
+      "module": "Schur.LocalSplitRangeAdjointAllBounds",
+      "file": "Schur/LocalSplitRangeAdjointAllBounds.lean",
+      "bytes": 2443
+    },
+    {
+      "module": "Schur.LocalSplitRangeAdjointBounds",
+      "file": "Schur/LocalSplitRangeAdjointBounds.lean",
+      "bytes": 7212
+    },
+    {
+      "module": "Schur.LocalSplitRangeAllBounds",
+      "file": "Schur/LocalSplitRangeAllBounds.lean",
+      "bytes": 3384
+    },
+    {
+      "module": "Schur.LocalSplitRangeFactor",
+      "file": "Schur/LocalSplitRangeFactor.lean",
+      "bytes": 4950
+    },
+    {
+      "module": "Schur.LocalSplitRangeFactorBounds",
+      "file": "Schur/LocalSplitRangeFactorBounds.lean",
+      "bytes": 3815
+    },
+    {
+      "module": "Schur.LocalSplitRangeLeftRejectBounds",
+      "file": "Schur/LocalSplitRangeLeftRejectBounds.lean",
+      "bytes": 3858
+    },
+    {
+      "module": "Schur.LocalSplitRangeProductBounds",
+      "file": "Schur/LocalSplitRangeProductBounds.lean",
+      "bytes": 5579
+    },
+    {
+      "module": "Schur.LocalSplitRangeSuffix",
+      "file": "Schur/LocalSplitRangeSuffix.lean",
+      "bytes": 2329
+    },
+    {
+      "module": "Schur.LocalSplitRangeTriangularRejectBounds",
+      "file": "Schur/LocalSplitRangeTriangularRejectBounds.lean",
+      "bytes": 5631
+    },
+    {
+      "module": "Schur.LocalSplitRankBitCheckpoint",
+      "file": "Schur/LocalSplitRankBitCheckpoint.lean",
+      "bytes": 2803
+    },
+    {
+      "module": "Schur.LocalSplitRankBoundedCall",
+      "file": "Schur/LocalSplitRankBoundedCall.lean",
+      "bytes": 3315
+    },
+    {
+      "module": "Schur.LocalSplitRankBounds",
+      "file": "Schur/LocalSplitRankBounds.lean",
+      "bytes": 7318
+    },
+    {
+      "module": "Schur.LocalSplitRankCall",
+      "file": "Schur/LocalSplitRankCall.lean",
+      "bytes": 2867
+    },
+    {
+      "module": "Schur.LocalSplitRankControl",
+      "file": "Schur/LocalSplitRankControl.lean",
+      "bytes": 7005
+    },
+    {
+      "module": "Schur.LocalSplitRankControlBounds",
+      "file": "Schur/LocalSplitRankControlBounds.lean",
+      "bytes": 1708
+    },
+    {
+      "module": "Schur.LocalSplitRankStage",
+      "file": "Schur/LocalSplitRankStage.lean",
+      "bytes": 4465
+    },
+    {
+      "module": "Schur.LocalSplitRequestEdges",
+      "file": "Schur/LocalSplitRequestEdges.lean",
+      "bytes": 7165
+    },
+    {
+      "module": "Schur.LocalSplitRequestFlow",
+      "file": "Schur/LocalSplitRequestFlow.lean",
+      "bytes": 5756
+    },
+    {
+      "module": "Schur.LocalSplitRequestPredecessor",
+      "file": "Schur/LocalSplitRequestPredecessor.lean",
+      "bytes": 7709
+    },
+    {
+      "module": "Schur.LocalSplitRequestPrefix",
+      "file": "Schur/LocalSplitRequestPrefix.lean",
+      "bytes": 7134
+    },
+    {
+      "module": "Schur.LocalSplitRequestReservation",
+      "file": "Schur/LocalSplitRequestReservation.lean",
+      "bytes": 9325
+    },
+    {
+      "module": "Schur.LocalSplitRequestWindow",
+      "file": "Schur/LocalSplitRequestWindow.lean",
+      "bytes": 4002
+    },
+    {
+      "module": "Schur.LocalSplitReservationRejectedBits",
+      "file": "Schur/LocalSplitReservationRejectedBits.lean",
+      "bytes": 2177
+    },
+    {
+      "module": "Schur.LocalSplitReservedDescriptorCharges",
+      "file": "Schur/LocalSplitReservedDescriptorCharges.lean",
+      "bytes": 1439
+    },
+    {
+      "module": "Schur.LocalSplitSamplerAccountedCall",
+      "file": "Schur/LocalSplitSamplerAccountedCall.lean",
+      "bytes": 5056
+    },
+    {
+      "module": "Schur.LocalSplitSamplerCall",
+      "file": "Schur/LocalSplitSamplerCall.lean",
+      "bytes": 5579
+    },
+    {
+      "module": "Schur.LocalSplitSamplerPrepare",
+      "file": "Schur/LocalSplitSamplerPrepare.lean",
+      "bytes": 3232
+    },
+    {
+      "module": "Schur.LocalSplitSamplerPrepareBounds",
+      "file": "Schur/LocalSplitSamplerPrepareBounds.lean",
+      "bytes": 1970
+    },
+    {
+      "module": "Schur.LocalSplitSamplerReservedCall",
+      "file": "Schur/LocalSplitSamplerReservedCall.lean",
+      "bytes": 3332
+    },
+    {
+      "module": "Schur.LocalSplitScanBoundedCall",
+      "file": "Schur/LocalSplitScanBoundedCall.lean",
+      "bytes": 3383
+    },
+    {
+      "module": "Schur.LocalSplitScanCall",
+      "file": "Schur/LocalSplitScanCall.lean",
+      "bytes": 3886
+    },
+    {
+      "module": "Schur.LocalSplitShape",
+      "file": "Schur/LocalSplitShape.lean",
+      "bytes": 992
+    },
+    {
+      "module": "Schur.LocalSplitShiftBoundedCall",
+      "file": "Schur/LocalSplitShiftBoundedCall.lean",
+      "bytes": 3019
+    },
+    {
+      "module": "Schur.LocalSplitShiftCall",
+      "file": "Schur/LocalSplitShiftCall.lean",
+      "bytes": 2019
+    },
+    {
+      "module": "Schur.LocalSplitSource",
+      "file": "Schur/LocalSplitSource.lean",
+      "bytes": 2056
+    },
+    {
+      "module": "Schur.LocalSplitSourceSuffix",
+      "file": "Schur/LocalSplitSourceSuffix.lean",
+      "bytes": 3374
+    },
+    {
+      "module": "Schur.LocalSplitTracedBounds",
+      "file": "Schur/LocalSplitTracedBounds.lean",
+      "bytes": 2203
+    },
+    {
+      "module": "Schur.LocalSplitTrivialBounds",
+      "file": "Schur/LocalSplitTrivialBounds.lean",
+      "bytes": 1458
+    },
+    {
+      "module": "Schur.LocalSplitValue",
+      "file": "Schur/LocalSplitValue.lean",
+      "bytes": 4881
+    },
+    {
+      "module": "Schur.LocalSplitWorkspace",
+      "file": "Schur/LocalSplitWorkspace.lean",
+      "bytes": 4071
+    },
+    {
+      "module": "Schur.LoopPrefixBounds",
+      "file": "Schur/LoopPrefixBounds.lean",
+      "bytes": 6198
+    },
+    {
+      "module": "Schur.LoopPrefixTools",
+      "file": "Schur/LoopPrefixTools.lean",
+      "bytes": 1265
+    },
+    {
+      "module": "Schur.MachineNaturalBounds",
+      "file": "Schur/MachineNaturalBounds.lean",
+      "bytes": 2700
+    },
+    {
+      "module": "Schur.MachineSafety",
+      "file": "Schur/MachineSafety.lean",
+      "bytes": 4664
+    },
+    {
+      "module": "Schur.MagnitudeGuard",
+      "file": "Schur/MagnitudeGuard.lean",
+      "bytes": 2373
+    },
+    {
+      "module": "Schur.MagnitudeSchedule",
+      "file": "Schur/MagnitudeSchedule.lean",
+      "bytes": 3814
+    },
+    {
+      "module": "Schur.MagnitudeSymmetry",
+      "file": "Schur/MagnitudeSymmetry.lean",
+      "bytes": 837
+    },
+    {
+      "module": "Schur.MagnitudeThresholdExact",
+      "file": "Schur/MagnitudeThresholdExact.lean",
+      "bytes": 1816
+    },
+    {
+      "module": "Schur.MainAdaptiveRangeProbability",
+      "file": "Schur/MainAdaptiveRangeProbability.lean",
+      "bytes": 3644
+    },
+    {
+      "module": "Schur.MainAllPathWorkPadding",
+      "file": "Schur/MainAllPathWorkPadding.lean",
+      "bytes": 3269
+    },
+    {
+      "module": "Schur.MainAllPathsRepeatInitial",
+      "file": "Schur/MainAllPathsRepeatInitial.lean",
+      "bytes": 3597
+    },
+    {
+      "module": "Schur.MainAllPathsRepeatLoop",
+      "file": "Schur/MainAllPathsRepeatLoop.lean",
+      "bytes": 3080
+    },
+    {
+      "module": "Schur.MainAllPathsRepeatNext",
+      "file": "Schur/MainAllPathsRepeatNext.lean",
+      "bytes": 3410
+    },
+    {
+      "module": "Schur.MainAllPathsRepeatState",
+      "file": "Schur/MainAllPathsRepeatState.lean",
+      "bytes": 4566
+    },
+    {
+      "module": "Schur.MainAllPathsRepeatStep",
+      "file": "Schur/MainAllPathsRepeatStep.lean",
+      "bytes": 3887
+    },
+    {
+      "module": "Schur.MainAllPathsRepeatTrace",
+      "file": "Schur/MainAllPathsRepeatTrace.lean",
+      "bytes": 3203
+    },
+    {
+      "module": "Schur.MainAllPathsRepeatTraceStep",
+      "file": "Schur/MainAllPathsRepeatTraceStep.lean",
+      "bytes": 5787
+    },
+    {
+      "module": "Schur.MainAllPathsRun",
+      "file": "Schur/MainAllPathsRun.lean",
+      "bytes": 2177
+    },
+    {
+      "module": "Schur.MainBeforeTraceZero",
+      "file": "Schur/MainBeforeTraceZero.lean",
+      "bytes": 5610
+    },
+    {
+      "module": "Schur.MainCacheExecution",
+      "file": "Schur/MainCacheExecution.lean",
+      "bytes": 2999
+    },
+    {
+      "module": "Schur.MainCacheState",
+      "file": "Schur/MainCacheState.lean",
+      "bytes": 3772
+    },
+    {
+      "module": "Schur.MainCallCache",
+      "file": "Schur/MainCallCache.lean",
+      "bytes": 1422
+    },
+    {
+      "module": "Schur.MainCertifiedInitial",
+      "file": "Schur/MainCertifiedInitial.lean",
+      "bytes": 2510
+    },
+    {
+      "module": "Schur.MainConstantPrepBounds",
+      "file": "Schur/MainConstantPrepBounds.lean",
+      "bytes": 2193
+    },
+    {
+      "module": "Schur.MainConstantPrepCall",
+      "file": "Schur/MainConstantPrepCall.lean",
+      "bytes": 2824
+    },
+    {
+      "module": "Schur.MainCostEnvelope",
+      "file": "Schur/MainCostEnvelope.lean",
+      "bytes": 5663
+    },
+    {
+      "module": "Schur.MainElementaryLiteralBounds",
+      "file": "Schur/MainElementaryLiteralBounds.lean",
+      "bytes": 1083
+    },
+    {
+      "module": "Schur.MainEventGoodOutput",
+      "file": "Schur/MainEventGoodOutput.lean",
+      "bytes": 4112
+    },
+    {
+      "module": "Schur.MainExceptionalMemory",
+      "file": "Schur/MainExceptionalMemory.lean",
+      "bytes": 3306
+    },
+    {
+      "module": "Schur.MainExecutionTrace",
+      "file": "Schur/MainExecutionTrace.lean",
+      "bytes": 1277
+    },
+    {
+      "module": "Schur.MainExecutionTraceComposition",
+      "file": "Schur/MainExecutionTraceComposition.lean",
+      "bytes": 6729
+    },
+    {
+      "module": "Schur.MainFailureEvents",
+      "file": "Schur/MainFailureEvents.lean",
+      "bytes": 5047
+    },
+    {
+      "module": "Schur.MainFinalOutputProperties",
+      "file": "Schur/MainFinalOutputProperties.lean",
+      "bytes": 4311
+    },
+    {
+      "module": "Schur.MainFinalOutputRun",
+      "file": "Schur/MainFinalOutputRun.lean",
+      "bytes": 5687
+    },
+    {
+      "module": "Schur.MainFinalOutputSetup",
+      "file": "Schur/MainFinalOutputSetup.lean",
+      "bytes": 5413
+    },
+    {
+      "module": "Schur.MainFinalOutputValue",
+      "file": "Schur/MainFinalOutputValue.lean",
+      "bytes": 2701
+    },
+    {
+      "module": "Schur.MainFinalTraceZero",
+      "file": "Schur/MainFinalTraceZero.lean",
+      "bytes": 4783
+    },
+    {
+      "module": "Schur.MainFormationAllPaths",
+      "file": "Schur/MainFormationAllPaths.lean",
+      "bytes": 5744
+    },
+    {
+      "module": "Schur.MainFormationCall",
+      "file": "Schur/MainFormationCall.lean",
+      "bytes": 4682
+    },
+    {
+      "module": "Schur.MainFormationMemory",
+      "file": "Schur/MainFormationMemory.lean",
+      "bytes": 3326
+    },
+    {
+      "module": "Schur.MainFormationPreparation",
+      "file": "Schur/MainFormationPreparation.lean",
+      "bytes": 4863
+    },
+    {
+      "module": "Schur.MainFormationRunCall",
+      "file": "Schur/MainFormationRunCall.lean",
+      "bytes": 5539
+    },
+    {
+      "module": "Schur.MainFormationRunControl",
+      "file": "Schur/MainFormationRunControl.lean",
+      "bytes": 2013
+    },
+    {
+      "module": "Schur.MainFormationRunSetup",
+      "file": "Schur/MainFormationRunSetup.lean",
+      "bytes": 2867
+    },
+    {
+      "module": "Schur.MainFormationRunSome",
+      "file": "Schur/MainFormationRunSome.lean",
+      "bytes": 4445
+    },
+    {
+      "module": "Schur.MainFormationRunSomeCall",
+      "file": "Schur/MainFormationRunSomeCall.lean",
+      "bytes": 8056
+    },
+    {
+      "module": "Schur.MainFormationRunTotal",
+      "file": "Schur/MainFormationRunTotal.lean",
+      "bytes": 6411
+    },
+    {
+      "module": "Schur.MainFormationSetup",
+      "file": "Schur/MainFormationSetup.lean",
+      "bytes": 12548
+    },
+    {
+      "module": "Schur.MainFormationSetupProperties",
+      "file": "Schur/MainFormationSetupProperties.lean",
+      "bytes": 16852
+    },
+    {
+      "module": "Schur.MainFormationTraceZero",
+      "file": "Schur/MainFormationTraceZero.lean",
+      "bytes": 6651
+    },
+    {
+      "module": "Schur.MainGammaBounds",
+      "file": "Schur/MainGammaBounds.lean",
+      "bytes": 3743
+    },
+    {
+      "module": "Schur.MainGammaKernel",
+      "file": "Schur/MainGammaKernel.lean",
+      "bytes": 2785
+    },
+    {
+      "module": "Schur.MainGammaSteps",
+      "file": "Schur/MainGammaSteps.lean",
+      "bytes": 4065
+    },
+    {
+      "module": "Schur.MainGatedLevelPackets",
+      "file": "Schur/MainGatedLevelPackets.lean",
+      "bytes": 4544
+    },
+    {
+      "module": "Schur.MainGlobalGatedPackets",
+      "file": "Schur/MainGlobalGatedPackets.lean",
+      "bytes": 3524
+    },
+    {
+      "module": "Schur.MainGridBounds",
+      "file": "Schur/MainGridBounds.lean",
+      "bytes": 3853
+    },
+    {
+      "module": "Schur.MainGridCache",
+      "file": "Schur/MainGridCache.lean",
+      "bytes": 2766
+    },
+    {
+      "module": "Schur.MainGridCall",
+      "file": "Schur/MainGridCall.lean",
+      "bytes": 3019
+    },
+    {
+      "module": "Schur.MainGridCallBounds",
+      "file": "Schur/MainGridCallBounds.lean",
+      "bytes": 2884
+    },
+    {
+      "module": "Schur.MainGridGeometry",
+      "file": "Schur/MainGridGeometry.lean",
+      "bytes": 3264
+    },
+    {
+      "module": "Schur.MainGridKernel",
+      "file": "Schur/MainGridKernel.lean",
+      "bytes": 2773
+    },
+    {
+      "module": "Schur.MainGridPowerBound",
+      "file": "Schur/MainGridPowerBound.lean",
+      "bytes": 1921
+    },
+    {
+      "module": "Schur.MainGridProbability",
+      "file": "Schur/MainGridProbability.lean",
+      "bytes": 4028
+    },
+    {
+      "module": "Schur.MainGridRootRun",
+      "file": "Schur/MainGridRootRun.lean",
+      "bytes": 5849
+    },
+    {
+      "module": "Schur.MainGridRun",
+      "file": "Schur/MainGridRun.lean",
+      "bytes": 4027
+    },
+    {
+      "module": "Schur.MainGridRunBounds",
+      "file": "Schur/MainGridRunBounds.lean",
+      "bytes": 4309
+    },
+    {
+      "module": "Schur.MainGridSetup",
+      "file": "Schur/MainGridSetup.lean",
+      "bytes": 3264
+    },
+    {
+      "module": "Schur.MainGridSetupProperties",
+      "file": "Schur/MainGridSetupProperties.lean",
+      "bytes": 3209
+    },
+    {
+      "module": "Schur.MainGridSteps",
+      "file": "Schur/MainGridSteps.lean",
+      "bytes": 4680
+    },
+    {
+      "module": "Schur.MainGuarantees",
+      "file": "Schur/MainGuarantees.lean",
+      "bytes": 1090
+    },
+    {
+      "module": "Schur.MainHaltAssembly",
+      "file": "Schur/MainHaltAssembly.lean",
+      "bytes": 4720
+    },
+    {
+      "module": "Schur.MainHeapEnvelope",
+      "file": "Schur/MainHeapEnvelope.lean",
+      "bytes": 4163
+    },
+    {
+      "module": "Schur.MainHeapPreparation",
+      "file": "Schur/MainHeapPreparation.lean",
+      "bytes": 6298
+    },
+    {
+      "module": "Schur.MainHeapPreparationBounds",
+      "file": "Schur/MainHeapPreparationBounds.lean",
+      "bytes": 7366
+    },
+    {
+      "module": "Schur.MainHeapSetupKernel",
+      "file": "Schur/MainHeapSetupKernel.lean",
+      "bytes": 4874
+    },
+    {
+      "module": "Schur.MainHeapSetupProperties",
+      "file": "Schur/MainHeapSetupProperties.lean",
+      "bytes": 4985
+    },
+    {
+      "module": "Schur.MainHeapSetupSteps",
+      "file": "Schur/MainHeapSetupSteps.lean",
+      "bytes": 35066
+    },
+    {
+      "module": "Schur.MainInitialAllPaths",
+      "file": "Schur/MainInitialAllPaths.lean",
+      "bytes": 6387
+    },
+    {
+      "module": "Schur.MainInitialOutputCall",
+      "file": "Schur/MainInitialOutputCall.lean",
+      "bytes": 2594
+    },
+    {
+      "module": "Schur.MainInitialProbability",
+      "file": "Schur/MainInitialProbability.lean",
+      "bytes": 3572
+    },
+    {
+      "module": "Schur.MainInitialRun",
+      "file": "Schur/MainInitialRun.lean",
+      "bytes": 8512
+    },
+    {
+      "module": "Schur.MainInitialSampleValue",
+      "file": "Schur/MainInitialSampleValue.lean",
+      "bytes": 1596
+    },
+    {
+      "module": "Schur.MainInitialSpectrum",
+      "file": "Schur/MainInitialSpectrum.lean",
+      "bytes": 3662
+    },
+    {
+      "module": "Schur.MainInitialTraceZero",
+      "file": "Schur/MainInitialTraceZero.lean",
+      "bytes": 6257
+    },
+    {
+      "module": "Schur.MainInitialWitness",
+      "file": "Schur/MainInitialWitness.lean",
+      "bytes": 3238
+    },
+    {
+      "module": "Schur.MainNativeEnvelope",
+      "file": "Schur/MainNativeEnvelope.lean",
+      "bytes": 5324
+    },
+    {
+      "module": "Schur.MainNormalOutputBounds",
+      "file": "Schur/MainNormalOutputBounds.lean",
+      "bytes": 3392
+    },
+    {
+      "module": "Schur.MainNormalOutputCall",
+      "file": "Schur/MainNormalOutputCall.lean",
+      "bytes": 4593
+    },
+    {
+      "module": "Schur.MainParameterBounds",
+      "file": "Schur/MainParameterBounds.lean",
+      "bytes": 2867
+    },
+    {
+      "module": "Schur.MainParameterExecution",
+      "file": "Schur/MainParameterExecution.lean",
+      "bytes": 5697
+    },
+    {
+      "module": "Schur.MainPowerCalls",
+      "file": "Schur/MainPowerCalls.lean",
+      "bytes": 2728
+    },
+    {
+      "module": "Schur.MainPrecisionSelection",
+      "file": "Schur/MainPrecisionSelection.lean",
+      "bytes": 4470
+    },
+    {
+      "module": "Schur.MainPreparation",
+      "file": "Schur/MainPreparation.lean",
+      "bytes": 6047
+    },
+    {
+      "module": "Schur.MainProbabilityAssembly",
+      "file": "Schur/MainProbabilityAssembly.lean",
+      "bytes": 1852
+    },
+    {
+      "module": "Schur.MainProgram",
+      "file": "Schur/MainProgram.lean",
+      "bytes": 11242
+    },
+    {
+      "module": "Schur.MainProgramBasic",
+      "file": "Schur/MainProgramBasic.lean",
+      "bytes": 3814
+    },
+    {
+      "module": "Schur.MainProgramCatalog",
+      "file": "Schur/MainProgramCatalog.lean",
+      "bytes": 5488
+    },
+    {
+      "module": "Schur.MainProgramCodes",
+      "file": "Schur/MainProgramCodes.lean",
+      "bytes": 25340
+    },
+    {
+      "module": "Schur.MainProgramControl",
+      "file": "Schur/MainProgramControl.lean",
+      "bytes": 784
+    },
+    {
+      "module": "Schur.MainProgramLinking",
+      "file": "Schur/MainProgramLinking.lean",
+      "bytes": 16356
+    },
+    {
+      "module": "Schur.MainRangeRequests",
+      "file": "Schur/MainRangeRequests.lean",
+      "bytes": 3385
+    },
+    {
+      "module": "Schur.MainRangeTraceRelation",
+      "file": "Schur/MainRangeTraceRelation.lean",
+      "bytes": 1535
+    },
+    {
+      "module": "Schur.MainReadyLevelTrace",
+      "file": "Schur/MainReadyLevelTrace.lean",
+      "bytes": 3220
+    },
+    {
+      "module": "Schur.MainRegisterFacts",
+      "file": "Schur/MainRegisterFacts.lean",
+      "bytes": 1343
+    },
+    {
+      "module": "Schur.MainRootCall",
+      "file": "Schur/MainRootCall.lean",
+      "bytes": 2397
+    },
+    {
+      "module": "Schur.MainRootRun",
+      "file": "Schur/MainRootRun.lean",
+      "bytes": 6993
+    },
+    {
+      "module": "Schur.MainRootRunCall",
+      "file": "Schur/MainRootRunCall.lean",
+      "bytes": 2293
+    },
+    {
+      "module": "Schur.MainRootRunLayout",
+      "file": "Schur/MainRootRunLayout.lean",
+      "bytes": 2119
+    },
+    {
+      "module": "Schur.MainRootRunMemory",
+      "file": "Schur/MainRootRunMemory.lean",
+      "bytes": 2561
+    },
+    {
+      "module": "Schur.MainRootSetup",
+      "file": "Schur/MainRootSetup.lean",
+      "bytes": 10620
+    },
+    {
+      "module": "Schur.MainRootSetupProperties",
+      "file": "Schur/MainRootSetupProperties.lean",
+      "bytes": 5929
+    },
+    {
+      "module": "Schur.MainRunFromSubdivision",
+      "file": "Schur/MainRunFromSubdivision.lean",
+      "bytes": 3923
+    },
+    {
+      "module": "Schur.MainSamplerResources",
+      "file": "Schur/MainSamplerResources.lean",
+      "bytes": 2639
+    },
+    {
+      "module": "Schur.MainScalarPreparation",
+      "file": "Schur/MainScalarPreparation.lean",
+      "bytes": 4732
+    },
+    {
+      "module": "Schur.MainScheduleContext",
+      "file": "Schur/MainScheduleContext.lean",
+      "bytes": 2849
+    },
+    {
+      "module": "Schur.MainScheduleValues",
+      "file": "Schur/MainScheduleValues.lean",
+      "bytes": 5283
+    },
+    {
+      "module": "Schur.MainSimpleControl",
+      "file": "Schur/MainSimpleControl.lean",
+      "bytes": 1007
+    },
+    {
+      "module": "Schur.MainSourceCandidate",
+      "file": "Schur/MainSourceCandidate.lean",
+      "bytes": 5338
+    },
+    {
+      "module": "Schur.MainSourceCorrectness",
+      "file": "Schur/MainSourceCorrectness.lean",
+      "bytes": 4055
+    },
+    {
+      "module": "Schur.MainSourceEventCorrectness",
+      "file": "Schur/MainSourceEventCorrectness.lean",
+      "bytes": 1791
+    },
+    {
+      "module": "Schur.MainSourcePrefixEntry",
+      "file": "Schur/MainSourcePrefixEntry.lean",
+      "bytes": 3725
+    },
+    {
+      "module": "Schur.MainSourceRepeatCall",
+      "file": "Schur/MainSourceRepeatCall.lean",
+      "bytes": 5952
+    },
+    {
+      "module": "Schur.MainSourceRepeatCallLayout",
+      "file": "Schur/MainSourceRepeatCallLayout.lean",
+      "bytes": 7381
+    },
+    {
+      "module": "Schur.MainSourceRepeatController",
+      "file": "Schur/MainSourceRepeatController.lean",
+      "bytes": 4903
+    },
+    {
+      "module": "Schur.MainSourceRepeatDomain",
+      "file": "Schur/MainSourceRepeatDomain.lean",
+      "bytes": 3815
+    },
+    {
+      "module": "Schur.MainSourceRepeatInitial",
+      "file": "Schur/MainSourceRepeatInitial.lean",
+      "bytes": 2779
+    },
+    {
+      "module": "Schur.MainSourceRepeatPrefixEntry",
+      "file": "Schur/MainSourceRepeatPrefixEntry.lean",
+      "bytes": 2747
+    },
+    {
+      "module": "Schur.MainSourceRepeatRequested",
+      "file": "Schur/MainSourceRepeatRequested.lean",
+      "bytes": 3249
+    },
+    {
+      "module": "Schur.MainSourceRepeatRequestedPrefix",
+      "file": "Schur/MainSourceRepeatRequestedPrefix.lean",
+      "bytes": 3139
+    },
+    {
+      "module": "Schur.MainSourceRepeatState",
+      "file": "Schur/MainSourceRepeatState.lean",
+      "bytes": 5122
+    },
+    {
+      "module": "Schur.MainSubdivisionAllPathsCall",
+      "file": "Schur/MainSubdivisionAllPathsCall.lean",
+      "bytes": 7847
+    },
+    {
+      "module": "Schur.MainSubdivisionAllPathsReturn",
+      "file": "Schur/MainSubdivisionAllPathsReturn.lean",
+      "bytes": 2258
+    },
+    {
+      "module": "Schur.MainSubdivisionEntry",
+      "file": "Schur/MainSubdivisionEntry.lean",
+      "bytes": 2329
+    },
+    {
+      "module": "Schur.MainSubdivisionProjection",
+      "file": "Schur/MainSubdivisionProjection.lean",
+      "bytes": 7083
+    },
+    {
+      "module": "Schur.MainSubdivisionSetup",
+      "file": "Schur/MainSubdivisionSetup.lean",
+      "bytes": 42957
+    },
+    {
+      "module": "Schur.MainSubdivisionSetupInputs",
+      "file": "Schur/MainSubdivisionSetupInputs.lean",
+      "bytes": 9074
+    },
+    {
+      "module": "Schur.MainSubdivisionSetupProperties",
+      "file": "Schur/MainSubdivisionSetupProperties.lean",
+      "bytes": 5459
+    },
+    {
+      "module": "Schur.MainSubdivisionSetupTraceZero",
+      "file": "Schur/MainSubdivisionSetupTraceZero.lean",
+      "bytes": 3071
+    },
+    {
+      "module": "Schur.MainSubdivisionTrace",
+      "file": "Schur/MainSubdivisionTrace.lean",
+      "bytes": 2645
+    },
+    {
+      "module": "Schur.MainSubdivisionTraceCall",
+      "file": "Schur/MainSubdivisionTraceCall.lean",
+      "bytes": 12344
+    },
+    {
+      "module": "Schur.MainSuccessBudget",
+      "file": "Schur/MainSuccessBudget.lean",
+      "bytes": 3349
+    },
+    {
+      "module": "Schur.MainSweepHeapResources",
+      "file": "Schur/MainSweepHeapResources.lean",
+      "bytes": 4549
+    },
+    {
+      "module": "Schur.MainSweepLayout",
+      "file": "Schur/MainSweepLayout.lean",
+      "bytes": 6001
+    },
+    {
+      "module": "Schur.MainSweepLiteralBounds",
+      "file": "Schur/MainSweepLiteralBounds.lean",
+      "bytes": 1159
+    },
+    {
+      "module": "Schur.MainSweepNaturalResources",
+      "file": "Schur/MainSweepNaturalResources.lean",
+      "bytes": 1876
+    },
+    {
+      "module": "Schur.MainSweepSuffixLayout",
+      "file": "Schur/MainSweepSuffixLayout.lean",
+      "bytes": 5909
+    },
+    {
+      "module": "Schur.MainTableMagnitude",
+      "file": "Schur/MainTableMagnitude.lean",
+      "bytes": 4040
+    },
+    {
+      "module": "Schur.MainTheoremAssembly",
+      "file": "Schur/MainTheoremAssembly.lean",
+      "bytes": 4112
+    },
+    {
+      "module": "Schur.MainThresholdBounds",
+      "file": "Schur/MainThresholdBounds.lean",
+      "bytes": 3911
+    },
+    {
+      "module": "Schur.MainThresholdKernel",
+      "file": "Schur/MainThresholdKernel.lean",
+      "bytes": 3140
+    },
+    {
+      "module": "Schur.MainThresholdSteps",
+      "file": "Schur/MainThresholdSteps.lean",
+      "bytes": 5339
+    },
+    {
+      "module": "Schur.MainTraceLocations",
+      "file": "Schur/MainTraceLocations.lean",
+      "bytes": 3210
+    },
+    {
+      "module": "Schur.MainTraceSuccessProbability",
+      "file": "Schur/MainTraceSuccessProbability.lean",
+      "bytes": 2266
+    },
+    {
+      "module": "Schur.MainWorkPadding",
+      "file": "Schur/MainWorkPadding.lean",
+      "bytes": 2841
+    },
+    {
+      "module": "Schur.MainZeroTraceFit",
+      "file": "Schur/MainZeroTraceFit.lean",
+      "bytes": 2190
+    },
+    {
+      "module": "Schur.MarkerStoreProgram",
+      "file": "Schur/MarkerStoreProgram.lean",
+      "bytes": 4066
+    },
+    {
+      "module": "Schur.MaskBounds",
+      "file": "Schur/MaskBounds.lean",
+      "bytes": 10442
+    },
+    {
+      "module": "Schur.MaskMemory",
+      "file": "Schur/MaskMemory.lean",
+      "bytes": 7152
+    },
+    {
+      "module": "Schur.MaskProgram",
+      "file": "Schur/MaskProgram.lean",
+      "bytes": 23671
+    },
+    {
+      "module": "Schur.MatrixCompression",
+      "file": "Schur/MatrixCompression.lean",
+      "bytes": 5965
+    },
+    {
+      "module": "Schur.MatrixEntryBounds",
+      "file": "Schur/MatrixEntryBounds.lean",
+      "bytes": 3304
+    },
+    {
+      "module": "Schur.MatrixEntrySharp",
+      "file": "Schur/MatrixEntrySharp.lean",
+      "bytes": 1222
+    },
+    {
+      "module": "Schur.MatrixInexactNewton",
+      "file": "Schur/MatrixInexactNewton.lean",
+      "bytes": 8216
+    },
+    {
+      "module": "Schur.MatrixLogDerivative",
+      "file": "Schur/MatrixLogDerivative.lean",
+      "bytes": 4536
+    },
+    {
+      "module": "Schur.MatrixMagnitudeBounds",
+      "file": "Schur/MatrixMagnitudeBounds.lean",
+      "bytes": 5174
+    },
+    {
+      "module": "Schur.MatrixMagnitudeExecution",
+      "file": "Schur/MatrixMagnitudeExecution.lean",
+      "bytes": 4327
+    },
+    {
+      "module": "Schur.MatrixMagnitudeMatrix",
+      "file": "Schur/MatrixMagnitudeMatrix.lean",
+      "bytes": 4402
+    },
+    {
+      "module": "Schur.MatrixMagnitudeProgram",
+      "file": "Schur/MatrixMagnitudeProgram.lean",
+      "bytes": 5396
+    },
+    {
+      "module": "Schur.MatrixMultiplication",
+      "file": "Schur/MatrixMultiplication.lean",
+      "bytes": 4422
+    },
+    {
+      "module": "Schur.MatrixMultiplyDisjointMemory",
+      "file": "Schur/MatrixMultiplyDisjointMemory.lean",
+      "bytes": 8901
+    },
+    {
+      "module": "Schur.MatrixMultiplyDotBounds",
+      "file": "Schur/MatrixMultiplyDotBounds.lean",
+      "bytes": 2798
+    },
+    {
+      "module": "Schur.MatrixMultiplyEntryBounds",
+      "file": "Schur/MatrixMultiplyEntryBounds.lean",
+      "bytes": 3396
+    },
+    {
+      "module": "Schur.MatrixMultiplyKernel",
+      "file": "Schur/MatrixMultiplyKernel.lean",
+      "bytes": 3565
+    },
+    {
+      "module": "Schur.MatrixMultiplyLoops",
+      "file": "Schur/MatrixMultiplyLoops.lean",
+      "bytes": 8351
+    },
+    {
+      "module": "Schur.MatrixMultiplyMemory",
+      "file": "Schur/MatrixMultiplyMemory.lean",
+      "bytes": 6491
+    },
+    {
+      "module": "Schur.MatrixMultiplyMetadata",
+      "file": "Schur/MatrixMultiplyMetadata.lean",
+      "bytes": 3196
+    },
+    {
+      "module": "Schur.MatrixMultiplyNaturalBounds",
+      "file": "Schur/MatrixMultiplyNaturalBounds.lean",
+      "bytes": 3732
+    },
+    {
+      "module": "Schur.MatrixMultiplyOuterBounds",
+      "file": "Schur/MatrixMultiplyOuterBounds.lean",
+      "bytes": 6455
+    },
+    {
+      "module": "Schur.MatrixMultiplyOutside",
+      "file": "Schur/MatrixMultiplyOutside.lean",
+      "bytes": 2988
+    },
+    {
+      "module": "Schur.MatrixMultiplyProgram",
+      "file": "Schur/MatrixMultiplyProgram.lean",
+      "bytes": 16393
+    },
+    {
+      "module": "Schur.MatrixMultiplyReturn",
+      "file": "Schur/MatrixMultiplyReturn.lean",
+      "bytes": 4159
+    },
+    {
+      "module": "Schur.MatrixMultiplyRows",
+      "file": "Schur/MatrixMultiplyRows.lean",
+      "bytes": 11017
+    },
+    {
+      "module": "Schur.MatrixMultiplyStorage",
+      "file": "Schur/MatrixMultiplyStorage.lean",
+      "bytes": 3472
+    },
+    {
+      "module": "Schur.MatrixNewton",
+      "file": "Schur/MatrixNewton.lean",
+      "bytes": 16519
+    },
+    {
+      "module": "Schur.MatrixNewtonLipschitz",
+      "file": "Schur/MatrixNewtonLipschitz.lean",
+      "bytes": 10010
+    },
+    {
+      "module": "Schur.MatrixPartialFractions",
+      "file": "Schur/MatrixPartialFractions.lean",
+      "bytes": 4316
+    },
+    {
+      "module": "Schur.MatrixRationalNewton",
+      "file": "Schur/MatrixRationalNewton.lean",
+      "bytes": 5911
+    },
+    {
+      "module": "Schur.MatrixRounding",
+      "file": "Schur/MatrixRounding.lean",
+      "bytes": 2647
+    },
+    {
+      "module": "Schur.Model",
+      "file": "Schur/Model.lean",
+      "bytes": 13880
+    },
+    {
+      "module": "Schur.NativeBudgetGrowth",
+      "file": "Schur/NativeBudgetGrowth.lean",
+      "bytes": 4331
+    },
+    {
+      "module": "Schur.NativeCircuit",
+      "file": "Schur/NativeCircuit.lean",
+      "bytes": 4064
+    },
+    {
+      "module": "Schur.NativeCircuitCertificates",
+      "file": "Schur/NativeCircuitCertificates.lean",
+      "bytes": 2066
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerBoundedCall",
+      "file": "Schur/NativeCircuitCompilerBoundedCall.lean",
+      "bytes": 3387
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerCall",
+      "file": "Schur/NativeCircuitCompilerCall.lean",
+      "bytes": 2700
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerCore",
+      "file": "Schur/NativeCircuitCompilerCore.lean",
+      "bytes": 3418
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerNodeBounds",
+      "file": "Schur/NativeCircuitCompilerNodeBounds.lean",
+      "bytes": 5703
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerNodeExecution",
+      "file": "Schur/NativeCircuitCompilerNodeExecution.lean",
+      "bytes": 6092
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerNodeLayout",
+      "file": "Schur/NativeCircuitCompilerNodeLayout.lean",
+      "bytes": 7317
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerNodePrefix",
+      "file": "Schur/NativeCircuitCompilerNodePrefix.lean",
+      "bytes": 4043
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerPlan",
+      "file": "Schur/NativeCircuitCompilerPlan.lean",
+      "bytes": 4642
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerPlanBudget",
+      "file": "Schur/NativeCircuitCompilerPlanBudget.lean",
+      "bytes": 4846
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerPlanBuild",
+      "file": "Schur/NativeCircuitCompilerPlanBuild.lean",
+      "bytes": 3727
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerSequenceBounds",
+      "file": "Schur/NativeCircuitCompilerSequenceBounds.lean",
+      "bytes": 4034
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerSequenceExecution",
+      "file": "Schur/NativeCircuitCompilerSequenceExecution.lean",
+      "bytes": 4959
+    },
+    {
+      "module": "Schur.NativeCircuitCompilerSequenceLayout",
+      "file": "Schur/NativeCircuitCompilerSequenceLayout.lean",
+      "bytes": 8199
+    },
+    {
+      "module": "Schur.NativeCircuitCostBounds",
+      "file": "Schur/NativeCircuitCostBounds.lean",
+      "bytes": 1523
+    },
+    {
+      "module": "Schur.NativeCircuitSafety",
+      "file": "Schur/NativeCircuitSafety.lean",
+      "bytes": 802
+    },
+    {
+      "module": "Schur.NativeCircuitTableCertificates",
+      "file": "Schur/NativeCircuitTableCertificates.lean",
+      "bytes": 3806
+    },
+    {
+      "module": "Schur.NativeCompilerOnly",
+      "file": "Schur/NativeCompilerOnly.lean",
+      "bytes": 4653
+    },
+    {
+      "module": "Schur.NativeEvaluatorBudget",
+      "file": "Schur/NativeEvaluatorBudget.lean",
+      "bytes": 4339
+    },
+    {
+      "module": "Schur.NativeEvaluatorValueBound",
+      "file": "Schur/NativeEvaluatorValueBound.lean",
+      "bytes": 2186
+    },
+    {
+      "module": "Schur.NativeExpression",
+      "file": "Schur/NativeExpression.lean",
+      "bytes": 6127
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerBinaryExecution",
+      "file": "Schur/NativeExpressionCompilerBinaryExecution.lean",
+      "bytes": 8033
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerBinaryLayout",
+      "file": "Schur/NativeExpressionCompilerBinaryLayout.lean",
+      "bytes": 13586
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerCall",
+      "file": "Schur/NativeExpressionCompilerCall.lean",
+      "bytes": 7686
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerChoice",
+      "file": "Schur/NativeExpressionCompilerChoice.lean",
+      "bytes": 3804
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerCore",
+      "file": "Schur/NativeExpressionCompilerCore.lean",
+      "bytes": 7942
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerFixedPower",
+      "file": "Schur/NativeExpressionCompilerFixedPower.lean",
+      "bytes": 1630
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerKernel",
+      "file": "Schur/NativeExpressionCompilerKernel.lean",
+      "bytes": 4662
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerKernelExecution",
+      "file": "Schur/NativeExpressionCompilerKernelExecution.lean",
+      "bytes": 5460
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerKernelLayout",
+      "file": "Schur/NativeExpressionCompilerKernelLayout.lean",
+      "bytes": 9469
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerKernelPrefix",
+      "file": "Schur/NativeExpressionCompilerKernelPrefix.lean",
+      "bytes": 3453
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerLink",
+      "file": "Schur/NativeExpressionCompilerLink.lean",
+      "bytes": 4395
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerNodes",
+      "file": "Schur/NativeExpressionCompilerNodes.lean",
+      "bytes": 3911
+    },
+    {
+      "module": "Schur.NativeExpressionCompilerPrivateCall",
+      "file": "Schur/NativeExpressionCompilerPrivateCall.lean",
+      "bytes": 2225
+    },
+    {
+      "module": "Schur.NativeExpressionCostTree",
+      "file": "Schur/NativeExpressionCostTree.lean",
+      "bytes": 3371
+    },
+    {
+      "module": "Schur.NativeExpressionResources",
+      "file": "Schur/NativeExpressionResources.lean",
+      "bytes": 6770
+    },
+    {
+      "module": "Schur.NativeExpressionSpecification",
+      "file": "Schur/NativeExpressionSpecification.lean",
+      "bytes": 2126
+    },
+    {
+      "module": "Schur.NativeFinitePrefixBounds",
+      "file": "Schur/NativeFinitePrefixBounds.lean",
+      "bytes": 3758
+    },
+    {
+      "module": "Schur.NativeFixedExtrema",
+      "file": "Schur/NativeFixedExtrema.lean",
+      "bytes": 2188
+    },
+    {
+      "module": "Schur.NativeFractionCertificates",
+      "file": "Schur/NativeFractionCertificates.lean",
+      "bytes": 8703
+    },
+    {
+      "module": "Schur.NativeFractionResources",
+      "file": "Schur/NativeFractionResources.lean",
+      "bytes": 6133
+    },
+    {
+      "module": "Schur.NativeKernelEvaluatorBounds",
+      "file": "Schur/NativeKernelEvaluatorBounds.lean",
+      "bytes": 4942
+    },
+    {
+      "module": "Schur.NativeKernelNaturalCaps",
+      "file": "Schur/NativeKernelNaturalCaps.lean",
+      "bytes": 2011
+    },
+    {
+      "module": "Schur.NativeLiteralBudget",
+      "file": "Schur/NativeLiteralBudget.lean",
+      "bytes": 1575
+    },
+    {
+      "module": "Schur.NativeNodeBudgetGrowth",
+      "file": "Schur/NativeNodeBudgetGrowth.lean",
+      "bytes": 3995
+    },
+    {
+      "module": "Schur.NativeNodeBudgets",
+      "file": "Schur/NativeNodeBudgets.lean",
+      "bytes": 3407
+    },
+    {
+      "module": "Schur.NativePlanBudgetGrowth",
+      "file": "Schur/NativePlanBudgetGrowth.lean",
+      "bytes": 4141
+    },
+    {
+      "module": "Schur.NativePlanGrowthContracts",
+      "file": "Schur/NativePlanGrowthContracts.lean",
+      "bytes": 5389
+    },
+    {
+      "module": "Schur.NativePowerTwo",
+      "file": "Schur/NativePowerTwo.lean",
+      "bytes": 8389
+    },
+    {
+      "module": "Schur.NativePowerTwoBounds",
+      "file": "Schur/NativePowerTwoBounds.lean",
+      "bytes": 4207
+    },
+    {
+      "module": "Schur.NativeRatioCore",
+      "file": "Schur/NativeRatioCore.lean",
+      "bytes": 3922
+    },
+    {
+      "module": "Schur.NativeReturnBounds",
+      "file": "Schur/NativeReturnBounds.lean",
+      "bytes": 4322
+    },
+    {
+      "module": "Schur.NativeScheduleBase",
+      "file": "Schur/NativeScheduleBase.lean",
+      "bytes": 8635
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitBudget",
+      "file": "Schur/NativeScheduleCircuitBudget.lean",
+      "bytes": 14806
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitCertificate",
+      "file": "Schur/NativeScheduleCircuitCertificate.lean",
+      "bytes": 78368
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitCost",
+      "file": "Schur/NativeScheduleCircuitCost.lean",
+      "bytes": 43262
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitData",
+      "file": "Schur/NativeScheduleCircuitData.lean",
+      "bytes": 132032
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitGrowth",
+      "file": "Schur/NativeScheduleCircuitGrowth.lean",
+      "bytes": 4990
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitGrowthContracts",
+      "file": "Schur/NativeScheduleCircuitGrowthContracts.lean",
+      "bytes": 175371
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitInitialBounds",
+      "file": "Schur/NativeScheduleCircuitInitialBounds.lean",
+      "bytes": 1494
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitProgram",
+      "file": "Schur/NativeScheduleCircuitProgram.lean",
+      "bytes": 59006
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitProgramCost",
+      "file": "Schur/NativeScheduleCircuitProgramCost.lean",
+      "bytes": 2402
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitProgramValues",
+      "file": "Schur/NativeScheduleCircuitProgramValues.lean",
+      "bytes": 3597
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitSafety",
+      "file": "Schur/NativeScheduleCircuitSafety.lean",
+      "bytes": 16464
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues00",
+      "file": "Schur/NativeScheduleCircuitValues00.lean",
+      "bytes": 22086
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues01",
+      "file": "Schur/NativeScheduleCircuitValues01.lean",
+      "bytes": 21929
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues02",
+      "file": "Schur/NativeScheduleCircuitValues02.lean",
+      "bytes": 22465
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues03",
+      "file": "Schur/NativeScheduleCircuitValues03.lean",
+      "bytes": 23397
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues04",
+      "file": "Schur/NativeScheduleCircuitValues04.lean",
+      "bytes": 23515
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues05",
+      "file": "Schur/NativeScheduleCircuitValues05.lean",
+      "bytes": 23513
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues06",
+      "file": "Schur/NativeScheduleCircuitValues06.lean",
+      "bytes": 22409
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues07",
+      "file": "Schur/NativeScheduleCircuitValues07.lean",
+      "bytes": 22409
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues08",
+      "file": "Schur/NativeScheduleCircuitValues08.lean",
+      "bytes": 22963
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues09",
+      "file": "Schur/NativeScheduleCircuitValues09.lean",
+      "bytes": 25177
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues10",
+      "file": "Schur/NativeScheduleCircuitValues10.lean",
+      "bytes": 24067
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues11",
+      "file": "Schur/NativeScheduleCircuitValues11.lean",
+      "bytes": 23517
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues12",
+      "file": "Schur/NativeScheduleCircuitValues12.lean",
+      "bytes": 25165
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues13",
+      "file": "Schur/NativeScheduleCircuitValues13.lean",
+      "bytes": 25161
+    },
+    {
+      "module": "Schur.NativeScheduleCircuitValues14",
+      "file": "Schur/NativeScheduleCircuitValues14.lean",
+      "bytes": 15231
+    },
+    {
+      "module": "Schur.NativeScheduleLate",
+      "file": "Schur/NativeScheduleLate.lean",
+      "bytes": 5098
+    },
+    {
+      "module": "Schur.NativeScheduleMagnitude",
+      "file": "Schur/NativeScheduleMagnitude.lean",
+      "bytes": 5038
+    },
+    {
+      "module": "Schur.NativeScheduleMiddle",
+      "file": "Schur/NativeScheduleMiddle.lean",
+      "bytes": 9117
+    },
+    {
+      "module": "Schur.NativeSchedulePrecision",
+      "file": "Schur/NativeSchedulePrecision.lean",
+      "bytes": 9801
+    },
+    {
+      "module": "Schur.NativeScheduleResourcesBase",
+      "file": "Schur/NativeScheduleResourcesBase.lean",
+      "bytes": 4897
+    },
+    {
+      "module": "Schur.NativeScheduleResourcesMiddle",
+      "file": "Schur/NativeScheduleResourcesMiddle.lean",
+      "bytes": 6545
+    },
+    {
+      "module": "Schur.NativeScheduleResourcesPrecision",
+      "file": "Schur/NativeScheduleResourcesPrecision.lean",
+      "bytes": 7113
+    },
+    {
+      "module": "Schur.NativeSelectorBounds",
+      "file": "Schur/NativeSelectorBounds.lean",
+      "bytes": 5682
+    },
+    {
+      "module": "Schur.NativeSelectorMagnitude",
+      "file": "Schur/NativeSelectorMagnitude.lean",
+      "bytes": 2392
+    },
+    {
+      "module": "Schur.NativeSqrtBounds",
+      "file": "Schur/NativeSqrtBounds.lean",
+      "bytes": 4300
+    },
+    {
+      "module": "Schur.NativeSqrtEntry",
+      "file": "Schur/NativeSqrtEntry.lean",
+      "bytes": 3058
+    },
+    {
+      "module": "Schur.NativeSqrtExecution",
+      "file": "Schur/NativeSqrtExecution.lean",
+      "bytes": 4404
+    },
+    {
+      "module": "Schur.NativeSqrtGeometry",
+      "file": "Schur/NativeSqrtGeometry.lean",
+      "bytes": 3948
+    },
+    {
+      "module": "Schur.NativeSqrtProgram",
+      "file": "Schur/NativeSqrtProgram.lean",
+      "bytes": 4586
+    },
+    {
+      "module": "Schur.NativeSubroutineBounds",
+      "file": "Schur/NativeSubroutineBounds.lean",
+      "bytes": 2971
+    },
+    {
+      "module": "Schur.NativeTableBudget",
+      "file": "Schur/NativeTableBudget.lean",
+      "bytes": 4948
+    },
+    {
+      "module": "Schur.NaturalWordBounds",
+      "file": "Schur/NaturalWordBounds.lean",
+      "bytes": 2361
+    },
+    {
+      "module": "Schur.NumericConstants",
+      "file": "Schur/NumericConstants.lean",
+      "bytes": 3641
+    },
+    {
+      "module": "Schur.OutputAssemblyBounds",
+      "file": "Schur/OutputAssemblyBounds.lean",
+      "bytes": 2769
+    },
+    {
+      "module": "Schur.OutputAssemblyCalls",
+      "file": "Schur/OutputAssemblyCalls.lean",
+      "bytes": 5559
+    },
+    {
+      "module": "Schur.OutputAssemblyCodes",
+      "file": "Schur/OutputAssemblyCodes.lean",
+      "bytes": 4969
+    },
+    {
+      "module": "Schur.OutputAssemblyControl",
+      "file": "Schur/OutputAssemblyControl.lean",
+      "bytes": 5095
+    },
+    {
+      "module": "Schur.OutputAssemblyInitial",
+      "file": "Schur/OutputAssemblyInitial.lean",
+      "bytes": 4765
+    },
+    {
+      "module": "Schur.OutputAssemblyInitialBounds",
+      "file": "Schur/OutputAssemblyInitialBounds.lean",
+      "bytes": 4678
+    },
+    {
+      "module": "Schur.OutputAssemblyLinkedBounds",
+      "file": "Schur/OutputAssemblyLinkedBounds.lean",
+      "bytes": 2241
+    },
+    {
+      "module": "Schur.OutputAssemblyNaturalBounds",
+      "file": "Schur/OutputAssemblyNaturalBounds.lean",
+      "bytes": 2698
+    },
+    {
+      "module": "Schur.OutputAssemblyNormal",
+      "file": "Schur/OutputAssemblyNormal.lean",
+      "bytes": 7357
+    },
+    {
+      "module": "Schur.OutputAssemblyNormalBounds",
+      "file": "Schur/OutputAssemblyNormalBounds.lean",
+      "bytes": 4344
+    },
+    {
+      "module": "Schur.OutputAssemblyPhases",
+      "file": "Schur/OutputAssemblyPhases.lean",
+      "bytes": 5196
+    },
+    {
+      "module": "Schur.OutputAssemblyProgram",
+      "file": "Schur/OutputAssemblyProgram.lean",
+      "bytes": 5942
+    },
+    {
+      "module": "Schur.OutputCopy",
+      "file": "Schur/OutputCopy.lean",
+      "bytes": 4055
+    },
+    {
+      "module": "Schur.ParameterMinimumBudgets",
+      "file": "Schur/ParameterMinimumBudgets.lean",
+      "bytes": 2293
+    },
+    {
+      "module": "Schur.PartitionBlockData",
+      "file": "Schur/PartitionBlockData.lean",
+      "bytes": 5404
+    },
+    {
+      "module": "Schur.PartitionCellAssembly",
+      "file": "Schur/PartitionCellAssembly.lean",
+      "bytes": 3401
+    },
+    {
+      "module": "Schur.PartitionFrames",
+      "file": "Schur/PartitionFrames.lean",
+      "bytes": 3183
+    },
+    {
+      "module": "Schur.PartitionMarkerSplit",
+      "file": "Schur/PartitionMarkerSplit.lean",
+      "bytes": 5216
+    },
+    {
+      "module": "Schur.PartitionMarkers",
+      "file": "Schur/PartitionMarkers.lean",
+      "bytes": 3486
+    },
+    {
+      "module": "Schur.PartitionMaskValue",
+      "file": "Schur/PartitionMaskValue.lean",
+      "bytes": 9108
+    },
+    {
+      "module": "Schur.PartitionRefinement",
+      "file": "Schur/PartitionRefinement.lean",
+      "bytes": 4996
+    },
+    {
+      "module": "Schur.PartitionSentinel",
+      "file": "Schur/PartitionSentinel.lean",
+      "bytes": 4111
+    },
+    {
+      "module": "Schur.PartitionSpectralCells",
+      "file": "Schur/PartitionSpectralCells.lean",
+      "bytes": 4575
+    },
+    {
+      "module": "Schur.PrecisionEnvelope",
+      "file": "Schur/PrecisionEnvelope.lean",
+      "bytes": 4418
+    },
+    {
+      "module": "Schur.PrecisionGrowth",
+      "file": "Schur/PrecisionGrowth.lean",
+      "bytes": 2812
+    },
+    {
+      "module": "Schur.PrecisionSchedule",
+      "file": "Schur/PrecisionSchedule.lean",
+      "bytes": 5289
+    },
+    {
+      "module": "Schur.PrefixBlockStructure",
+      "file": "Schur/PrefixBlockStructure.lean",
+      "bytes": 2982
+    },
+    {
+      "module": "Schur.ProbabilityBudget",
+      "file": "Schur/ProbabilityBudget.lean",
+      "bytes": 8001
+    },
+    {
+      "module": "Schur.ProgramEmbedding",
+      "file": "Schur/ProgramEmbedding.lean",
+      "bytes": 7209
+    },
+    {
+      "module": "Schur.ProgramLabelFlow",
+      "file": "Schur/ProgramLabelFlow.lean",
+      "bytes": 2057
+    },
+    {
+      "module": "Schur.ProjectionPolar",
+      "file": "Schur/ProjectionPolar.lean",
+      "bytes": 7637
+    },
+    {
+      "module": "Schur.ProjectorConditioning",
+      "file": "Schur/ProjectorConditioning.lean",
+      "bytes": 4681
+    },
+    {
+      "module": "Schur.ProjectorUniqueness",
+      "file": "Schur/ProjectorUniqueness.lean",
+      "bytes": 6397
+    },
+    {
+      "module": "Schur.QRAccumulation",
+      "file": "Schur/QRAccumulation.lean",
+      "bytes": 6743
+    },
+    {
+      "module": "Schur.QRApplyAxpyBounds",
+      "file": "Schur/QRApplyAxpyBounds.lean",
+      "bytes": 3304
+    },
+    {
+      "module": "Schur.QRApplyBounds",
+      "file": "Schur/QRApplyBounds.lean",
+      "bytes": 3126
+    },
+    {
+      "module": "Schur.QRApplyCoefficient",
+      "file": "Schur/QRApplyCoefficient.lean",
+      "bytes": 4140
+    },
+    {
+      "module": "Schur.QRApplyCoefficientBounds",
+      "file": "Schur/QRApplyCoefficientBounds.lean",
+      "bytes": 4426
+    },
+    {
+      "module": "Schur.QRApplyControl",
+      "file": "Schur/QRApplyControl.lean",
+      "bytes": 15192
+    },
+    {
+      "module": "Schur.QRApplyControlFrames",
+      "file": "Schur/QRApplyControlFrames.lean",
+      "bytes": 3136
+    },
+    {
+      "module": "Schur.QRApplyCopyBounds",
+      "file": "Schur/QRApplyCopyBounds.lean",
+      "bytes": 3111
+    },
+    {
+      "module": "Schur.QRApplyFinish",
+      "file": "Schur/QRApplyFinish.lean",
+      "bytes": 3225
+    },
+    {
+      "module": "Schur.QRApplyFrames",
+      "file": "Schur/QRApplyFrames.lean",
+      "bytes": 5485
+    },
+    {
+      "module": "Schur.QRApplyKernel",
+      "file": "Schur/QRApplyKernel.lean",
+      "bytes": 2568
+    },
+    {
+      "module": "Schur.QRApplyLayout",
+      "file": "Schur/QRApplyLayout.lean",
+      "bytes": 3745
+    },
+    {
+      "module": "Schur.QRApplyLeft",
+      "file": "Schur/QRApplyLeft.lean",
+      "bytes": 3917
+    },
+    {
+      "module": "Schur.QRApplyLeftBounds",
+      "file": "Schur/QRApplyLeftBounds.lean",
+      "bytes": 4246
+    },
+    {
+      "module": "Schur.QRApplyLinking",
+      "file": "Schur/QRApplyLinking.lean",
+      "bytes": 8819
+    },
+    {
+      "module": "Schur.QRApplyLiteralBounds",
+      "file": "Schur/QRApplyLiteralBounds.lean",
+      "bytes": 1485
+    },
+    {
+      "module": "Schur.QRApplyMemoryCalls",
+      "file": "Schur/QRApplyMemoryCalls.lean",
+      "bytes": 5482
+    },
+    {
+      "module": "Schur.QRApplyOutput",
+      "file": "Schur/QRApplyOutput.lean",
+      "bytes": 4081
+    },
+    {
+      "module": "Schur.QRApplyProgram",
+      "file": "Schur/QRApplyProgram.lean",
+      "bytes": 5067
+    },
+    {
+      "module": "Schur.QRApplyReverseCalls",
+      "file": "Schur/QRApplyReverseCalls.lean",
+      "bytes": 7366
+    },
+    {
+      "module": "Schur.QRApplyRight",
+      "file": "Schur/QRApplyRight.lean",
+      "bytes": 4587
+    },
+    {
+      "module": "Schur.QRApplyRightBounds",
+      "file": "Schur/QRApplyRightBounds.lean",
+      "bytes": 3194
+    },
+    {
+      "module": "Schur.QRApplyScalarCalls",
+      "file": "Schur/QRApplyScalarCalls.lean",
+      "bytes": 4527
+    },
+    {
+      "module": "Schur.QRApplySetupBounds",
+      "file": "Schur/QRApplySetupBounds.lean",
+      "bytes": 4138
+    },
+    {
+      "module": "Schur.QRAxpyBounds",
+      "file": "Schur/QRAxpyBounds.lean",
+      "bytes": 6360
+    },
+    {
+      "module": "Schur.QRAxpyExecution",
+      "file": "Schur/QRAxpyExecution.lean",
+      "bytes": 6103
+    },
+    {
+      "module": "Schur.QRAxpyMemory",
+      "file": "Schur/QRAxpyMemory.lean",
+      "bytes": 5833
+    },
+    {
+      "module": "Schur.QRAxpyProgram",
+      "file": "Schur/QRAxpyProgram.lean",
+      "bytes": 6733
+    },
+    {
+      "module": "Schur.QRBackward",
+      "file": "Schur/QRBackward.lean",
+      "bytes": 4540
+    },
+    {
+      "module": "Schur.QRChecked",
+      "file": "Schur/QRChecked.lean",
+      "bytes": 4485
+    },
+    {
+      "module": "Schur.QRCoefficientProgram",
+      "file": "Schur/QRCoefficientProgram.lean",
+      "bytes": 2880
+    },
+    {
+      "module": "Schur.QRCompositeLiteralBounds",
+      "file": "Schur/QRCompositeLiteralBounds.lean",
+      "bytes": 3284
+    },
+    {
+      "module": "Schur.QRCopyFrame",
+      "file": "Schur/QRCopyFrame.lean",
+      "bytes": 2215
+    },
+    {
+      "module": "Schur.QRDotBounds",
+      "file": "Schur/QRDotBounds.lean",
+      "bytes": 4475
+    },
+    {
+      "module": "Schur.QRDotExecution",
+      "file": "Schur/QRDotExecution.lean",
+      "bytes": 5737
+    },
+    {
+      "module": "Schur.QRDotProgram",
+      "file": "Schur/QRDotProgram.lean",
+      "bytes": 4860
+    },
+    {
+      "module": "Schur.QRDotReversal",
+      "file": "Schur/QRDotReversal.lean",
+      "bytes": 2881
+    },
+    {
+      "module": "Schur.QRFactorAfterUnitBounds",
+      "file": "Schur/QRFactorAfterUnitBounds.lean",
+      "bytes": 7421
+    },
+    {
+      "module": "Schur.QRFactorBounds",
+      "file": "Schur/QRFactorBounds.lean",
+      "bytes": 4914
+    },
+    {
+      "module": "Schur.QRFactorCalls",
+      "file": "Schur/QRFactorCalls.lean",
+      "bytes": 4942
+    },
+    {
+      "module": "Schur.QRFactorColumnBounds",
+      "file": "Schur/QRFactorColumnBounds.lean",
+      "bytes": 5435
+    },
+    {
+      "module": "Schur.QRFactorColumnControl",
+      "file": "Schur/QRFactorColumnControl.lean",
+      "bytes": 6701
+    },
+    {
+      "module": "Schur.QRFactorColumnFrames",
+      "file": "Schur/QRFactorColumnFrames.lean",
+      "bytes": 1665
+    },
+    {
+      "module": "Schur.QRFactorColumnMemory",
+      "file": "Schur/QRFactorColumnMemory.lean",
+      "bytes": 4639
+    },
+    {
+      "module": "Schur.QRFactorColumns",
+      "file": "Schur/QRFactorColumns.lean",
+      "bytes": 6656
+    },
+    {
+      "module": "Schur.QRFactorControl",
+      "file": "Schur/QRFactorControl.lean",
+      "bytes": 12984
+    },
+    {
+      "module": "Schur.QRFactorIdentityCall",
+      "file": "Schur/QRFactorIdentityCall.lean",
+      "bytes": 3806
+    },
+    {
+      "module": "Schur.QRFactorInitialControl",
+      "file": "Schur/QRFactorInitialControl.lean",
+      "bytes": 7907
+    },
+    {
+      "module": "Schur.QRFactorInitialization",
+      "file": "Schur/QRFactorInitialization.lean",
+      "bytes": 7311
+    },
+    {
+      "module": "Schur.QRFactorInitializationBounds",
+      "file": "Schur/QRFactorInitializationBounds.lean",
+      "bytes": 5825
+    },
+    {
+      "module": "Schur.QRFactorIterations",
+      "file": "Schur/QRFactorIterations.lean",
+      "bytes": 4345
+    },
+    {
+      "module": "Schur.QRFactorKernel",
+      "file": "Schur/QRFactorKernel.lean",
+      "bytes": 5236
+    },
+    {
+      "module": "Schur.QRFactorLinking",
+      "file": "Schur/QRFactorLinking.lean",
+      "bytes": 12917
+    },
+    {
+      "module": "Schur.QRFactorPrepareBounds",
+      "file": "Schur/QRFactorPrepareBounds.lean",
+      "bytes": 5137
+    },
+    {
+      "module": "Schur.QRFactorProgram",
+      "file": "Schur/QRFactorProgram.lean",
+      "bytes": 6768
+    },
+    {
+      "module": "Schur.QRFactorReflectorBounds",
+      "file": "Schur/QRFactorReflectorBounds.lean",
+      "bytes": 6000
+    },
+    {
+      "module": "Schur.QRFactorReflectorCalls",
+      "file": "Schur/QRFactorReflectorCalls.lean",
+      "bytes": 5235
+    },
+    {
+      "module": "Schur.QRFactorReflectorMatrix",
+      "file": "Schur/QRFactorReflectorMatrix.lean",
+      "bytes": 2766
+    },
+    {
+      "module": "Schur.QRFactorSetupBounds",
+      "file": "Schur/QRFactorSetupBounds.lean",
+      "bytes": 6286
+    },
+    {
+      "module": "Schur.QRFactorSourceStep",
+      "file": "Schur/QRFactorSourceStep.lean",
+      "bytes": 6416
+    },
+    {
+      "module": "Schur.QRFactorStepControl",
+      "file": "Schur/QRFactorStepControl.lean",
+      "bytes": 6275
+    },
+    {
+      "module": "Schur.QRFactorTailControl",
+      "file": "Schur/QRFactorTailControl.lean",
+      "bytes": 4726
+    },
+    {
+      "module": "Schur.QRFactorTailPrepare",
+      "file": "Schur/QRFactorTailPrepare.lean",
+      "bytes": 9322
+    },
+    {
+      "module": "Schur.QRFactorTwoMatrices",
+      "file": "Schur/QRFactorTwoMatrices.lean",
+      "bytes": 10114
+    },
+    {
+      "module": "Schur.QRFactorUnitBounds",
+      "file": "Schur/QRFactorUnitBounds.lean",
+      "bytes": 2521
+    },
+    {
+      "module": "Schur.QRHouseholder",
+      "file": "Schur/QRHouseholder.lean",
+      "bytes": 6604
+    },
+    {
+      "module": "Schur.QRLeadingProgram",
+      "file": "Schur/QRLeadingProgram.lean",
+      "bytes": 4359
+    },
+    {
+      "module": "Schur.QRLeftStep",
+      "file": "Schur/QRLeftStep.lean",
+      "bytes": 3883
+    },
+    {
+      "module": "Schur.QRLinkedApplyBounds",
+      "file": "Schur/QRLinkedApplyBounds.lean",
+      "bytes": 1905
+    },
+    {
+      "module": "Schur.QRLinkedDotBounds",
+      "file": "Schur/QRLinkedDotBounds.lean",
+      "bytes": 1622
+    },
+    {
+      "module": "Schur.QRLinkedFactorBounds",
+      "file": "Schur/QRLinkedFactorBounds.lean",
+      "bytes": 2578
+    },
+    {
+      "module": "Schur.QRLinkedLiteralBounds",
+      "file": "Schur/QRLinkedLiteralBounds.lean",
+      "bytes": 3128
+    },
+    {
+      "module": "Schur.QRLinkedNormalizeBounds",
+      "file": "Schur/QRLinkedNormalizeBounds.lean",
+      "bytes": 1978
+    },
+    {
+      "module": "Schur.QRLinkedScalarBounds",
+      "file": "Schur/QRLinkedScalarBounds.lean",
+      "bytes": 6250
+    },
+    {
+      "module": "Schur.QRLinkedTriMaskBounds",
+      "file": "Schur/QRLinkedTriMaskBounds.lean",
+      "bytes": 1810
+    },
+    {
+      "module": "Schur.QRLinkedUnitBounds",
+      "file": "Schur/QRLinkedUnitBounds.lean",
+      "bytes": 2019
+    },
+    {
+      "module": "Schur.QRLinkedVectorBounds",
+      "file": "Schur/QRLinkedVectorBounds.lean",
+      "bytes": 4978
+    },
+    {
+      "module": "Schur.QRMaskedStep",
+      "file": "Schur/QRMaskedStep.lean",
+      "bytes": 4367
+    },
+    {
+      "module": "Schur.QRMatrixColumns",
+      "file": "Schur/QRMatrixColumns.lean",
+      "bytes": 3870
+    },
+    {
+      "module": "Schur.QRNormBounds",
+      "file": "Schur/QRNormBounds.lean",
+      "bytes": 6125
+    },
+    {
+      "module": "Schur.QRNormExecution",
+      "file": "Schur/QRNormExecution.lean",
+      "bytes": 9029
+    },
+    {
+      "module": "Schur.QRNormProgram",
+      "file": "Schur/QRNormProgram.lean",
+      "bytes": 5052
+    },
+    {
+      "module": "Schur.QRNormalizeBounds",
+      "file": "Schur/QRNormalizeBounds.lean",
+      "bytes": 5986
+    },
+    {
+      "module": "Schur.QRNormalizeExecution",
+      "file": "Schur/QRNormalizeExecution.lean",
+      "bytes": 6725
+    },
+    {
+      "module": "Schur.QRNormalizeMemory",
+      "file": "Schur/QRNormalizeMemory.lean",
+      "bytes": 5101
+    },
+    {
+      "module": "Schur.QRNormalizeProgram",
+      "file": "Schur/QRNormalizeProgram.lean",
+      "bytes": 6676
+    },
+    {
+      "module": "Schur.QRPhaseProgram",
+      "file": "Schur/QRPhaseProgram.lean",
+      "bytes": 7889
+    },
+    {
+      "module": "Schur.QRRealDivProgram",
+      "file": "Schur/QRRealDivProgram.lean",
+      "bytes": 4976
+    },
+    {
+      "module": "Schur.QRRectangular",
+      "file": "Schur/QRRectangular.lean",
+      "bytes": 4929
+    },
+    {
+      "module": "Schur.QRRectangularCore",
+      "file": "Schur/QRRectangularCore.lean",
+      "bytes": 5718
+    },
+    {
+      "module": "Schur.QRReverseBounds",
+      "file": "Schur/QRReverseBounds.lean",
+      "bytes": 7809
+    },
+    {
+      "module": "Schur.QRReverseExecution",
+      "file": "Schur/QRReverseExecution.lean",
+      "bytes": 6707
+    },
+    {
+      "module": "Schur.QRReverseMemory",
+      "file": "Schur/QRReverseMemory.lean",
+      "bytes": 8789
+    },
+    {
+      "module": "Schur.QRReverseProgram",
+      "file": "Schur/QRReverseProgram.lean",
+      "bytes": 6641
+    },
+    {
+      "module": "Schur.QRScalarNaturalBounds",
+      "file": "Schur/QRScalarNaturalBounds.lean",
+      "bytes": 3926
+    },
+    {
+      "module": "Schur.QRSmallness",
+      "file": "Schur/QRSmallness.lean",
+      "bytes": 1508
+    },
+    {
+      "module": "Schur.QRStorageFrame",
+      "file": "Schur/QRStorageFrame.lean",
+      "bytes": 1613
+    },
+    {
+      "module": "Schur.QRStructure",
+      "file": "Schur/QRStructure.lean",
+      "bytes": 4922
+    },
+    {
+      "module": "Schur.QRSubroutineCall",
+      "file": "Schur/QRSubroutineCall.lean",
+      "bytes": 1966
+    },
+    {
+      "module": "Schur.QRTriangularMaskBounds",
+      "file": "Schur/QRTriangularMaskBounds.lean",
+      "bytes": 8046
+    },
+    {
+      "module": "Schur.QRTriangularMaskCalls",
+      "file": "Schur/QRTriangularMaskCalls.lean",
+      "bytes": 6494
+    },
+    {
+      "module": "Schur.QRTriangularMaskControl",
+      "file": "Schur/QRTriangularMaskControl.lean",
+      "bytes": 8649
+    },
+    {
+      "module": "Schur.QRTriangularMaskKernel",
+      "file": "Schur/QRTriangularMaskKernel.lean",
+      "bytes": 3620
+    },
+    {
+      "module": "Schur.QRTriangularMaskLinking",
+      "file": "Schur/QRTriangularMaskLinking.lean",
+      "bytes": 4542
+    },
+    {
+      "module": "Schur.QRTriangularMaskPrepare",
+      "file": "Schur/QRTriangularMaskPrepare.lean",
+      "bytes": 5402
+    },
+    {
+      "module": "Schur.QRTriangularMaskProgram",
+      "file": "Schur/QRTriangularMaskProgram.lean",
+      "bytes": 2909
+    },
+    {
+      "module": "Schur.QRTriangularMaskValue",
+      "file": "Schur/QRTriangularMaskValue.lean",
+      "bytes": 2570
+    },
+    {
+      "module": "Schur.QRUnitBounds",
+      "file": "Schur/QRUnitBounds.lean",
+      "bytes": 4598
+    },
+    {
+      "module": "Schur.QRUnitCallBounds",
+      "file": "Schur/QRUnitCallBounds.lean",
+      "bytes": 4022
+    },
+    {
+      "module": "Schur.QRUnitCalls",
+      "file": "Schur/QRUnitCalls.lean",
+      "bytes": 13413
+    },
+    {
+      "module": "Schur.QRUnitControl",
+      "file": "Schur/QRUnitControl.lean",
+      "bytes": 17011
+    },
+    {
+      "module": "Schur.QRUnitCopy",
+      "file": "Schur/QRUnitCopy.lean",
+      "bytes": 4831
+    },
+    {
+      "module": "Schur.QRUnitFinish",
+      "file": "Schur/QRUnitFinish.lean",
+      "bytes": 6343
+    },
+    {
+      "module": "Schur.QRUnitFinishBounds",
+      "file": "Schur/QRUnitFinishBounds.lean",
+      "bytes": 3417
+    },
+    {
+      "module": "Schur.QRUnitKernel",
+      "file": "Schur/QRUnitKernel.lean",
+      "bytes": 6921
+    },
+    {
+      "module": "Schur.QRUnitLinking",
+      "file": "Schur/QRUnitLinking.lean",
+      "bytes": 8602
+    },
+    {
+      "module": "Schur.QRUnitMemory",
+      "file": "Schur/QRUnitMemory.lean",
+      "bytes": 4907
+    },
+    {
+      "module": "Schur.QRUnitPrefix",
+      "file": "Schur/QRUnitPrefix.lean",
+      "bytes": 6716
+    },
+    {
+      "module": "Schur.QRUnitPrefixBounds",
+      "file": "Schur/QRUnitPrefixBounds.lean",
+      "bytes": 4733
+    },
+    {
+      "module": "Schur.QRUnitPrepare",
+      "file": "Schur/QRUnitPrepare.lean",
+      "bytes": 4528
+    },
+    {
+      "module": "Schur.QRUnitProgram",
+      "file": "Schur/QRUnitProgram.lean",
+      "bytes": 4821
+    },
+    {
+      "module": "Schur.QRUnitSetupBounds",
+      "file": "Schur/QRUnitSetupBounds.lean",
+      "bytes": 2746
+    },
+    {
+      "module": "Schur.QRUnitVector",
+      "file": "Schur/QRUnitVector.lean",
+      "bytes": 4151
+    },
+    {
+      "module": "Schur.QRUnitVectorBounds",
+      "file": "Schur/QRUnitVectorBounds.lean",
+      "bytes": 4881
+    },
+    {
+      "module": "Schur.QRVectorRefinement",
+      "file": "Schur/QRVectorRefinement.lean",
+      "bytes": 4474
+    },
+    {
+      "module": "Schur.QRZeroApply",
+      "file": "Schur/QRZeroApply.lean",
+      "bytes": 1130
+    },
+    {
+      "module": "Schur.RandomWordBounds",
+      "file": "Schur/RandomWordBounds.lean",
+      "bytes": 5024
+    },
+    {
+      "module": "Schur.RandomWordFinish",
+      "file": "Schur/RandomWordFinish.lean",
+      "bytes": 5950
+    },
+    {
+      "module": "Schur.RandomWordLinked",
+      "file": "Schur/RandomWordLinked.lean",
+      "bytes": 4995
+    },
+    {
+      "module": "Schur.RandomWordLoop",
+      "file": "Schur/RandomWordLoop.lean",
+      "bytes": 3230
+    },
+    {
+      "module": "Schur.RandomWordProgram",
+      "file": "Schur/RandomWordProgram.lean",
+      "bytes": 3844
+    },
+    {
+      "module": "Schur.RangeAlignment",
+      "file": "Schur/RangeAlignment.lean",
+      "bytes": 6515
+    },
+    {
+      "module": "Schur.RangeColumnCover",
+      "file": "Schur/RangeColumnCover.lean",
+      "bytes": 4045
+    },
+    {
+      "module": "Schur.RangeFormation",
+      "file": "Schur/RangeFormation.lean",
+      "bytes": 12546
+    },
+    {
+      "module": "Schur.RangeNormal",
+      "file": "Schur/RangeNormal.lean",
+      "bytes": 3612
+    },
+    {
+      "module": "Schur.RangePacketCouplingValue",
+      "file": "Schur/RangePacketCouplingValue.lean",
+      "bytes": 2796
+    },
+    {
+      "module": "Schur.RangePerturbation",
+      "file": "Schur/RangePerturbation.lean",
+      "bytes": 5759
+    },
+    {
+      "module": "Schur.RangeProjector",
+      "file": "Schur/RangeProjector.lean",
+      "bytes": 3294
+    },
+    {
+      "module": "Schur.RangeWitnessValue",
+      "file": "Schur/RangeWitnessValue.lean",
+      "bytes": 2517
+    },
+    {
+      "module": "Schur.RangeZeroColumns",
+      "file": "Schur/RangeZeroColumns.lean",
+      "bytes": 1742
+    },
+    {
+      "module": "Schur.RectangularRange",
+      "file": "Schur/RectangularRange.lean",
+      "bytes": 10330
+    },
+    {
+      "module": "Schur.RegisterFrame",
+      "file": "Schur/RegisterFrame.lean",
+      "bytes": 4044
+    },
+    {
+      "module": "Schur.ReindexedBlock",
+      "file": "Schur/ReindexedBlock.lean",
+      "bytes": 3238
+    },
+    {
+      "module": "Schur.RequestEncoding",
+      "file": "Schur/RequestEncoding.lean",
+      "bytes": 1254
+    },
+    {
+      "module": "Schur.RequestGlobalGeometry",
+      "file": "Schur/RequestGlobalGeometry.lean",
+      "bytes": 2988
+    },
+    {
+      "module": "Schur.RequestGrowthTransfer",
+      "file": "Schur/RequestGrowthTransfer.lean",
+      "bytes": 3096
+    },
+    {
+      "module": "Schur.RequestLogScale",
+      "file": "Schur/RequestLogScale.lean",
+      "bytes": 3117
+    },
+    {
+      "module": "Schur.RequestSchedule",
+      "file": "Schur/RequestSchedule.lean",
+      "bytes": 2369
+    },
+    {
+      "module": "Schur.RequestSplitBudgets",
+      "file": "Schur/RequestSplitBudgets.lean",
+      "bytes": 4999
+    },
+    {
+      "module": "Schur.RequestedFailureLedger",
+      "file": "Schur/RequestedFailureLedger.lean",
+      "bytes": 3357
+    },
+    {
+      "module": "Schur.RequestedFormation",
+      "file": "Schur/RequestedFormation.lean",
+      "bytes": 3404
+    },
+    {
+      "module": "Schur.RequestedGatedCorrectness",
+      "file": "Schur/RequestedGatedCorrectness.lean",
+      "bytes": 6142
+    },
+    {
+      "module": "Schur.RequestedGatedLevel",
+      "file": "Schur/RequestedGatedLevel.lean",
+      "bytes": 3381
+    },
+    {
+      "module": "Schur.RequestedGatedPackets",
+      "file": "Schur/RequestedGatedPackets.lean",
+      "bytes": 4704
+    },
+    {
+      "module": "Schur.RequestedInitialFormation",
+      "file": "Schur/RequestedInitialFormation.lean",
+      "bytes": 2651
+    },
+    {
+      "module": "Schur.RequestedInvariantData",
+      "file": "Schur/RequestedInvariantData.lean",
+      "bytes": 3727
+    },
+    {
+      "module": "Schur.RequestedInvariantGatedCorrectness",
+      "file": "Schur/RequestedInvariantGatedCorrectness.lean",
+      "bytes": 6664
+    },
+    {
+      "module": "Schur.RequestedLevelInvariant",
+      "file": "Schur/RequestedLevelInvariant.lean",
+      "bytes": 6585
+    },
+    {
+      "module": "Schur.RequestedProcessBlocks",
+      "file": "Schur/RequestedProcessBlocks.lean",
+      "bytes": 9840
+    },
+    {
+      "module": "Schur.RequestedScalarDepth",
+      "file": "Schur/RequestedScalarDepth.lean",
+      "bytes": 2716
+    },
+    {
+      "module": "Schur.RequestedSubdivisionControls",
+      "file": "Schur/RequestedSubdivisionControls.lean",
+      "bytes": 1377
+    },
+    {
+      "module": "Schur.RequestedVMFormation",
+      "file": "Schur/RequestedVMFormation.lean",
+      "bytes": 1191
+    },
+    {
+      "module": "Schur.RequestedVMHypotheses",
+      "file": "Schur/RequestedVMHypotheses.lean",
+      "bytes": 3573
+    },
+    {
+      "module": "Schur.ResolventPerturbation",
+      "file": "Schur/ResolventPerturbation.lean",
+      "bytes": 6550
+    },
+    {
+      "module": "Schur.RobustEigenbasis",
+      "file": "Schur/RobustEigenbasis.lean",
+      "bytes": 7480
+    },
+    {
+      "module": "Schur.RootInitializationBounds",
+      "file": "Schur/RootInitializationBounds.lean",
+      "bytes": 4636
+    },
+    {
+      "module": "Schur.RootInitializationCodes",
+      "file": "Schur/RootInitializationCodes.lean",
+      "bytes": 3434
+    },
+    {
+      "module": "Schur.RootInitializationKernel",
+      "file": "Schur/RootInitializationKernel.lean",
+      "bytes": 3669
+    },
+    {
+      "module": "Schur.RootInitializationLinkedBounds",
+      "file": "Schur/RootInitializationLinkedBounds.lean",
+      "bytes": 2271
+    },
+    {
+      "module": "Schur.RootInitializationMemory",
+      "file": "Schur/RootInitializationMemory.lean",
+      "bytes": 4026
+    },
+    {
+      "module": "Schur.RootInitializationPartition",
+      "file": "Schur/RootInitializationPartition.lean",
+      "bytes": 2225
+    },
+    {
+      "module": "Schur.RootInitializationProgram",
+      "file": "Schur/RootInitializationProgram.lean",
+      "bytes": 3639
+    },
+    {
+      "module": "Schur.RootInitializationSetup",
+      "file": "Schur/RootInitializationSetup.lean",
+      "bytes": 5180
+    },
+    {
+      "module": "Schur.RootInitializationTail",
+      "file": "Schur/RootInitializationTail.lean",
+      "bytes": 3547
+    },
+    {
+      "module": "Schur.RoundedSum",
+      "file": "Schur/RoundedSum.lean",
+      "bytes": 4352
+    },
+    {
+      "module": "Schur.RoundedTrace",
+      "file": "Schur/RoundedTrace.lean",
+      "bytes": 5177
+    },
+    {
+      "module": "Schur.RoundedTraceBounds",
+      "file": "Schur/RoundedTraceBounds.lean",
+      "bytes": 5604
+    },
+    {
+      "module": "Schur.RoundedTraceExecution",
+      "file": "Schur/RoundedTraceExecution.lean",
+      "bytes": 4035
+    },
+    {
+      "module": "Schur.RoundedTraceProgram",
+      "file": "Schur/RoundedTraceProgram.lean",
+      "bytes": 5363
+    },
+    {
+      "module": "Schur.Rounding",
+      "file": "Schur/Rounding.lean",
+      "bytes": 7043
+    },
+    {
+      "module": "Schur.RunFromBitBounds",
+      "file": "Schur/RunFromBitBounds.lean",
+      "bytes": 1610
+    },
+    {
+      "module": "Schur.SamplerAngle",
+      "file": "Schur/SamplerAngle.lean",
+      "bytes": 2774
+    },
+    {
+      "module": "Schur.SamplerArctanTruncation",
+      "file": "Schur/SamplerArctanTruncation.lean",
+      "bytes": 4481
+    },
+    {
+      "module": "Schur.SamplerAtanBounds",
+      "file": "Schur/SamplerAtanBounds.lean",
+      "bytes": 4889
+    },
+    {
+      "module": "Schur.SamplerAtanExecution",
+      "file": "Schur/SamplerAtanExecution.lean",
+      "bytes": 5902
+    },
+    {
+      "module": "Schur.SamplerAtanProgram",
+      "file": "Schur/SamplerAtanProgram.lean",
+      "bytes": 5174
+    },
+    {
+      "module": "Schur.SamplerBinadeBounds",
+      "file": "Schur/SamplerBinadeBounds.lean",
+      "bytes": 4366
+    },
+    {
+      "module": "Schur.SamplerBinadeExecution",
+      "file": "Schur/SamplerBinadeExecution.lean",
+      "bytes": 11280
+    },
+    {
+      "module": "Schur.SamplerBinadeProgram",
+      "file": "Schur/SamplerBinadeProgram.lean",
+      "bytes": 6349
+    },
+    {
+      "module": "Schur.SamplerBinadeSelector",
+      "file": "Schur/SamplerBinadeSelector.lean",
+      "bytes": 2479
+    },
+    {
+      "module": "Schur.SamplerCachedArithmetic",
+      "file": "Schur/SamplerCachedArithmetic.lean",
+      "bytes": 8802
+    },
+    {
+      "module": "Schur.SamplerCachedBounds",
+      "file": "Schur/SamplerCachedBounds.lean",
+      "bytes": 7506
+    },
+    {
+      "module": "Schur.SamplerCachedControl",
+      "file": "Schur/SamplerCachedControl.lean",
+      "bytes": 8030
+    },
+    {
+      "module": "Schur.SamplerCachedFront",
+      "file": "Schur/SamplerCachedFront.lean",
+      "bytes": 3929
+    },
+    {
+      "module": "Schur.SamplerCachedFrontBounds",
+      "file": "Schur/SamplerCachedFrontBounds.lean",
+      "bytes": 2194
+    },
+    {
+      "module": "Schur.SamplerCachedKernel",
+      "file": "Schur/SamplerCachedKernel.lean",
+      "bytes": 9553
+    },
+    {
+      "module": "Schur.SamplerCachedLogBounds",
+      "file": "Schur/SamplerCachedLogBounds.lean",
+      "bytes": 6027
+    },
+    {
+      "module": "Schur.SamplerCachedLogarithm",
+      "file": "Schur/SamplerCachedLogarithm.lean",
+      "bytes": 4890
+    },
+    {
+      "module": "Schur.SamplerCachedNativeBounds",
+      "file": "Schur/SamplerCachedNativeBounds.lean",
+      "bytes": 4599
+    },
+    {
+      "module": "Schur.SamplerCachedNativePrelude",
+      "file": "Schur/SamplerCachedNativePrelude.lean",
+      "bytes": 4223
+    },
+    {
+      "module": "Schur.SamplerCachedPolar",
+      "file": "Schur/SamplerCachedPolar.lean",
+      "bytes": 9124
+    },
+    {
+      "module": "Schur.SamplerCachedPolarBounds",
+      "file": "Schur/SamplerCachedPolarBounds.lean",
+      "bytes": 4615
+    },
+    {
+      "module": "Schur.SamplerCachedPrefix",
+      "file": "Schur/SamplerCachedPrefix.lean",
+      "bytes": 8591
+    },
+    {
+      "module": "Schur.SamplerCachedPrefixBounds",
+      "file": "Schur/SamplerCachedPrefixBounds.lean",
+      "bytes": 4604
+    },
+    {
+      "module": "Schur.SamplerCachedValue",
+      "file": "Schur/SamplerCachedValue.lean",
+      "bytes": 5977
+    },
+    {
+      "module": "Schur.SamplerCachedValueBounds",
+      "file": "Schur/SamplerCachedValueBounds.lean",
+      "bytes": 6553
+    },
+    {
+      "module": "Schur.SamplerComplexCircle",
+      "file": "Schur/SamplerComplexCircle.lean",
+      "bytes": 3071
+    },
+    {
+      "module": "Schur.SamplerConstantPrep",
+      "file": "Schur/SamplerConstantPrep.lean",
+      "bytes": 15053
+    },
+    {
+      "module": "Schur.SamplerConstantPrepBounds",
+      "file": "Schur/SamplerConstantPrepBounds.lean",
+      "bytes": 6305
+    },
+    {
+      "module": "Schur.SamplerCoupledEntry",
+      "file": "Schur/SamplerCoupledEntry.lean",
+      "bytes": 3061
+    },
+    {
+      "module": "Schur.SamplerCutoffs",
+      "file": "Schur/SamplerCutoffs.lean",
+      "bytes": 2741
+    },
+    {
+      "module": "Schur.SamplerEntryLedger",
+      "file": "Schur/SamplerEntryLedger.lean",
+      "bytes": 2559
+    },
+    {
+      "module": "Schur.SamplerEntryLinking",
+      "file": "Schur/SamplerEntryLinking.lean",
+      "bytes": 22079
+    },
+    {
+      "module": "Schur.SamplerEntryNativeCalls",
+      "file": "Schur/SamplerEntryNativeCalls.lean",
+      "bytes": 4284
+    },
+    {
+      "module": "Schur.SamplerEntryPairCall",
+      "file": "Schur/SamplerEntryPairCall.lean",
+      "bytes": 3558
+    },
+    {
+      "module": "Schur.SamplerEntryProgram",
+      "file": "Schur/SamplerEntryProgram.lean",
+      "bytes": 8141
+    },
+    {
+      "module": "Schur.SamplerEntryScalarCalls",
+      "file": "Schur/SamplerEntryScalarCalls.lean",
+      "bytes": 12079
+    },
+    {
+      "module": "Schur.SamplerFiniteEntry",
+      "file": "Schur/SamplerFiniteEntry.lean",
+      "bytes": 4189
+    },
+    {
+      "module": "Schur.SamplerIntegerCutoff",
+      "file": "Schur/SamplerIntegerCutoff.lean",
+      "bytes": 1903
+    },
+    {
+      "module": "Schur.SamplerLinkedElementaryBounds",
+      "file": "Schur/SamplerLinkedElementaryBounds.lean",
+      "bytes": 6077
+    },
+    {
+      "module": "Schur.SamplerLinkedSeriesBounds",
+      "file": "Schur/SamplerLinkedSeriesBounds.lean",
+      "bytes": 3493
+    },
+    {
+      "module": "Schur.SamplerLinkedWordBounds",
+      "file": "Schur/SamplerLinkedWordBounds.lean",
+      "bytes": 1869
+    },
+    {
+      "module": "Schur.SamplerLogBounds",
+      "file": "Schur/SamplerLogBounds.lean",
+      "bytes": 5013
+    },
+    {
+      "module": "Schur.SamplerLogExecution",
+      "file": "Schur/SamplerLogExecution.lean",
+      "bytes": 6977
+    },
+    {
+      "module": "Schur.SamplerLogInput",
+      "file": "Schur/SamplerLogInput.lean",
+      "bytes": 4485
+    },
+    {
+      "module": "Schur.SamplerLogProgram",
+      "file": "Schur/SamplerLogProgram.lean",
+      "bytes": 5753
+    },
+    {
+      "module": "Schur.SamplerLogTruncation",
+      "file": "Schur/SamplerLogTruncation.lean",
+      "bytes": 3393
+    },
+    {
+      "module": "Schur.SamplerMatrixAllPathsFrame",
+      "file": "Schur/SamplerMatrixAllPathsFrame.lean",
+      "bytes": 5418
+    },
+    {
+      "module": "Schur.SamplerMatrixCall",
+      "file": "Schur/SamplerMatrixCall.lean",
+      "bytes": 3911
+    },
+    {
+      "module": "Schur.SamplerMatrixCallBounds",
+      "file": "Schur/SamplerMatrixCallBounds.lean",
+      "bytes": 5525
+    },
+    {
+      "module": "Schur.SamplerMatrixConditionalBounds",
+      "file": "Schur/SamplerMatrixConditionalBounds.lean",
+      "bytes": 2705
+    },
+    {
+      "module": "Schur.SamplerMatrixConditionalCap",
+      "file": "Schur/SamplerMatrixConditionalCap.lean",
+      "bytes": 4497
+    },
+    {
+      "module": "Schur.SamplerMatrixControl",
+      "file": "Schur/SamplerMatrixControl.lean",
+      "bytes": 8180
+    },
+    {
+      "module": "Schur.SamplerMatrixDescriptor",
+      "file": "Schur/SamplerMatrixDescriptor.lean",
+      "bytes": 3442
+    },
+    {
+      "module": "Schur.SamplerMatrixExecution",
+      "file": "Schur/SamplerMatrixExecution.lean",
+      "bytes": 5611
+    },
+    {
+      "module": "Schur.SamplerMatrixIteration",
+      "file": "Schur/SamplerMatrixIteration.lean",
+      "bytes": 5077
+    },
+    {
+      "module": "Schur.SamplerMatrixIterationBounds",
+      "file": "Schur/SamplerMatrixIterationBounds.lean",
+      "bytes": 4695
+    },
+    {
+      "module": "Schur.SamplerMatrixLayout",
+      "file": "Schur/SamplerMatrixLayout.lean",
+      "bytes": 4209
+    },
+    {
+      "module": "Schur.SamplerMatrixLinkedBounds",
+      "file": "Schur/SamplerMatrixLinkedBounds.lean",
+      "bytes": 2778
+    },
+    {
+      "module": "Schur.SamplerMatrixNaturalBounds",
+      "file": "Schur/SamplerMatrixNaturalBounds.lean",
+      "bytes": 6387
+    },
+    {
+      "module": "Schur.SamplerMatrixNormalAccounting",
+      "file": "Schur/SamplerMatrixNormalAccounting.lean",
+      "bytes": 5458
+    },
+    {
+      "module": "Schur.SamplerMatrixPhaseBounds",
+      "file": "Schur/SamplerMatrixPhaseBounds.lean",
+      "bytes": 3145
+    },
+    {
+      "module": "Schur.SamplerMatrixReady",
+      "file": "Schur/SamplerMatrixReady.lean",
+      "bytes": 3803
+    },
+    {
+      "module": "Schur.SamplerMatrixRefinement",
+      "file": "Schur/SamplerMatrixRefinement.lean",
+      "bytes": 6494
+    },
+    {
+      "module": "Schur.SamplerMatrixReservation",
+      "file": "Schur/SamplerMatrixReservation.lean",
+      "bytes": 1736
+    },
+    {
+      "module": "Schur.SamplerMatrixSamples",
+      "file": "Schur/SamplerMatrixSamples.lean",
+      "bytes": 4310
+    },
+    {
+      "module": "Schur.SamplerMatrixValue",
+      "file": "Schur/SamplerMatrixValue.lean",
+      "bytes": 4047
+    },
+    {
+      "module": "Schur.SamplerMeshBoxMuller",
+      "file": "Schur/SamplerMeshBoxMuller.lean",
+      "bytes": 4256
+    },
+    {
+      "module": "Schur.SamplerMeshRadial",
+      "file": "Schur/SamplerMeshRadial.lean",
+      "bytes": 4407
+    },
+    {
+      "module": "Schur.SamplerOddBounds",
+      "file": "Schur/SamplerOddBounds.lean",
+      "bytes": 4801
+    },
+    {
+      "module": "Schur.SamplerOddLoop",
+      "file": "Schur/SamplerOddLoop.lean",
+      "bytes": 4252
+    },
+    {
+      "module": "Schur.SamplerOddProgram",
+      "file": "Schur/SamplerOddProgram.lean",
+      "bytes": 6856
+    },
+    {
+      "module": "Schur.SamplerOddRoundoff",
+      "file": "Schur/SamplerOddRoundoff.lean",
+      "bytes": 9261
+    },
+    {
+      "module": "Schur.SamplerOddValues",
+      "file": "Schur/SamplerOddValues.lean",
+      "bytes": 4325
+    },
+    {
+      "module": "Schur.SamplerPacketIndex",
+      "file": "Schur/SamplerPacketIndex.lean",
+      "bytes": 2273
+    },
+    {
+      "module": "Schur.SamplerPolarProduct",
+      "file": "Schur/SamplerPolarProduct.lean",
+      "bytes": 3009
+    },
+    {
+      "module": "Schur.SamplerPrecisionBudget",
+      "file": "Schur/SamplerPrecisionBudget.lean",
+      "bytes": 3659
+    },
+    {
+      "module": "Schur.SamplerPrescribed",
+      "file": "Schur/SamplerPrescribed.lean",
+      "bytes": 3769
+    },
+    {
+      "module": "Schur.SamplerRadialDomain",
+      "file": "Schur/SamplerRadialDomain.lean",
+      "bytes": 2708
+    },
+    {
+      "module": "Schur.SamplerRadius",
+      "file": "Schur/SamplerRadius.lean",
+      "bytes": 4096
+    },
+    {
+      "module": "Schur.SamplerRangeLog",
+      "file": "Schur/SamplerRangeLog.lean",
+      "bytes": 5278
+    },
+    {
+      "module": "Schur.SamplerRealSummation",
+      "file": "Schur/SamplerRealSummation.lean",
+      "bytes": 4047
+    },
+    {
+      "module": "Schur.SamplerReducedLog",
+      "file": "Schur/SamplerReducedLog.lean",
+      "bytes": 2449
+    },
+    {
+      "module": "Schur.SamplerRelativeArithmetic",
+      "file": "Schur/SamplerRelativeArithmetic.lean",
+      "bytes": 3267
+    },
+    {
+      "module": "Schur.SamplerRepresentability",
+      "file": "Schur/SamplerRepresentability.lean",
+      "bytes": 2439
+    },
+    {
+      "module": "Schur.SamplerRoundedPi",
+      "file": "Schur/SamplerRoundedPi.lean",
+      "bytes": 6210
+    },
+    {
+      "module": "Schur.SamplerScheduleGuards",
+      "file": "Schur/SamplerScheduleGuards.lean",
+      "bytes": 3534
+    },
+    {
+      "module": "Schur.SamplerSeriesReset",
+      "file": "Schur/SamplerSeriesReset.lean",
+      "bytes": 3860
+    },
+    {
+      "module": "Schur.SamplerStoredValues",
+      "file": "Schur/SamplerStoredValues.lean",
+      "bytes": 1433
+    },
+    {
+      "module": "Schur.SamplerTaylorBounds",
+      "file": "Schur/SamplerTaylorBounds.lean",
+      "bytes": 5344
+    },
+    {
+      "module": "Schur.SamplerTaylorLoop",
+      "file": "Schur/SamplerTaylorLoop.lean",
+      "bytes": 4583
+    },
+    {
+      "module": "Schur.SamplerTaylorProgram",
+      "file": "Schur/SamplerTaylorProgram.lean",
+      "bytes": 7192
+    },
+    {
+      "module": "Schur.SamplerTaylorRoundoff",
+      "file": "Schur/SamplerTaylorRoundoff.lean",
+      "bytes": 4693
+    },
+    {
+      "module": "Schur.SamplerTaylorSummation",
+      "file": "Schur/SamplerTaylorSummation.lean",
+      "bytes": 3466
+    },
+    {
+      "module": "Schur.SamplerTaylorValues",
+      "file": "Schur/SamplerTaylorValues.lean",
+      "bytes": 4845
+    },
+    {
+      "module": "Schur.SamplerTaylorWeight",
+      "file": "Schur/SamplerTaylorWeight.lean",
+      "bytes": 2120
+    },
+    {
+      "module": "Schur.SamplerTrigBounds",
+      "file": "Schur/SamplerTrigBounds.lean",
+      "bytes": 6110
+    },
+    {
+      "module": "Schur.SamplerTrigExecution",
+      "file": "Schur/SamplerTrigExecution.lean",
+      "bytes": 5232
+    },
+    {
+      "module": "Schur.SamplerTrigKernel",
+      "file": "Schur/SamplerTrigKernel.lean",
+      "bytes": 5147
+    },
+    {
+      "module": "Schur.SamplerTrigProgram",
+      "file": "Schur/SamplerTrigProgram.lean",
+      "bytes": 5328
+    },
+    {
+      "module": "Schur.SamplerTrigReset",
+      "file": "Schur/SamplerTrigReset.lean",
+      "bytes": 2539
+    },
+    {
+      "module": "Schur.SamplerTrigTruncation",
+      "file": "Schur/SamplerTrigTruncation.lean",
+      "bytes": 6443
+    },
+    {
+      "module": "Schur.SamplerWordCoupling",
+      "file": "Schur/SamplerWordCoupling.lean",
+      "bytes": 2716
+    },
+    {
+      "module": "Schur.SamplerWordEntry",
+      "file": "Schur/SamplerWordEntry.lean",
+      "bytes": 4344
+    },
+    {
+      "module": "Schur.SamplerWordPairBounds",
+      "file": "Schur/SamplerWordPairBounds.lean",
+      "bytes": 5664
+    },
+    {
+      "module": "Schur.SamplerWordPairExecution",
+      "file": "Schur/SamplerWordPairExecution.lean",
+      "bytes": 5604
+    },
+    {
+      "module": "Schur.SamplerWordPairProgram",
+      "file": "Schur/SamplerWordPairProgram.lean",
+      "bytes": 6168
+    },
+    {
+      "module": "Schur.SamplerWordReduction",
+      "file": "Schur/SamplerWordReduction.lean",
+      "bytes": 2897
+    },
+    {
+      "module": "Schur.ScalarCount",
+      "file": "Schur/ScalarCount.lean",
+      "bytes": 8540
+    },
+    {
+      "module": "Schur.ScalarExecutionFrame",
+      "file": "Schur/ScalarExecutionFrame.lean",
+      "bytes": 1799
+    },
+    {
+      "module": "Schur.ScalarNaturalBounds",
+      "file": "Schur/ScalarNaturalBounds.lean",
+      "bytes": 1798
+    },
+    {
+      "module": "Schur.ScalarNewton",
+      "file": "Schur/ScalarNewton.lean",
+      "bytes": 6154
+    },
+    {
+      "module": "Schur.ScalarOrbit",
+      "file": "Schur/ScalarOrbit.lean",
+      "bytes": 8026
+    },
+    {
+      "module": "Schur.ScalarSubroutineCall",
+      "file": "Schur/ScalarSubroutineCall.lean",
+      "bytes": 2292
+    },
+    {
+      "module": "Schur.ScheduleBase",
+      "file": "Schur/ScheduleBase.lean",
+      "bytes": 3062
+    },
+    {
+      "module": "Schur.ScheduleBaseGrowth",
+      "file": "Schur/ScheduleBaseGrowth.lean",
+      "bytes": 4519
+    },
+    {
+      "module": "Schur.ScheduleCost",
+      "file": "Schur/ScheduleCost.lean",
+      "bytes": 3810
+    },
+    {
+      "module": "Schur.ScheduleLateGrowth",
+      "file": "Schur/ScheduleLateGrowth.lean",
+      "bytes": 3891
+    },
+    {
+      "module": "Schur.ScheduleMiddleGrowth",
+      "file": "Schur/ScheduleMiddleGrowth.lean",
+      "bytes": 6017
+    },
+    {
+      "module": "Schur.SelectedPrecision",
+      "file": "Schur/SelectedPrecision.lean",
+      "bytes": 591
+    },
+    {
+      "module": "Schur.SelectorComparisons",
+      "file": "Schur/SelectorComparisons.lean",
+      "bytes": 2269
+    },
+    {
+      "module": "Schur.SelectorExecution",
+      "file": "Schur/SelectorExecution.lean",
+      "bytes": 3084
+    },
+    {
+      "module": "Schur.SelectorProgram",
+      "file": "Schur/SelectorProgram.lean",
+      "bytes": 10098
+    },
+    {
+      "module": "Schur.ShiftedSign",
+      "file": "Schur/ShiftedSign.lean",
+      "bytes": 4085
+    },
+    {
+      "module": "Schur.SignBudgets",
+      "file": "Schur/SignBudgets.lean",
+      "bytes": 3286
+    },
+    {
+      "module": "Schur.SourceBlockSign",
+      "file": "Schur/SourceBlockSign.lean",
+      "bytes": 5364
+    },
+    {
+      "module": "Schur.SourceCellCuts",
+      "file": "Schur/SourceCellCuts.lean",
+      "bytes": 5368
+    },
+    {
+      "module": "Schur.SourceFrameCertificate",
+      "file": "Schur/SourceFrameCertificate.lean",
+      "bytes": 4799
+    },
+    {
+      "module": "Schur.SourceLocalBlockData",
+      "file": "Schur/SourceLocalBlockData.lean",
+      "bytes": 4457
+    },
+    {
+      "module": "Schur.SourceLocalSplit",
+      "file": "Schur/SourceLocalSplit.lean",
+      "bytes": 7965
+    },
+    {
+      "module": "Schur.SourceLocalWitness",
+      "file": "Schur/SourceLocalWitness.lean",
+      "bytes": 3482
+    },
+    {
+      "module": "Schur.SourceRangeDiscard",
+      "file": "Schur/SourceRangeDiscard.lean",
+      "bytes": 2253
+    },
+    {
+      "module": "Schur.SourceRangeGuards",
+      "file": "Schur/SourceRangeGuards.lean",
+      "bytes": 6387
+    },
+    {
+      "module": "Schur.SpectralCellInvariant",
+      "file": "Schur/SpectralCellInvariant.lean",
+      "bytes": 5116
+    },
+    {
+      "module": "Schur.SpectralHalfLabels",
+      "file": "Schur/SpectralHalfLabels.lean",
+      "bytes": 13721
+    },
+    {
+      "module": "Schur.SpectralLabels",
+      "file": "Schur/SpectralLabels.lean",
+      "bytes": 2973
+    },
+    {
+      "module": "Schur.SpectralNorm",
+      "file": "Schur/SpectralNorm.lean",
+      "bytes": 4878
+    },
+    {
+      "module": "Schur.SpectralProjectorPolynomials",
+      "file": "Schur/SpectralProjectorPolynomials.lean",
+      "bytes": 2417
+    },
+    {
+      "module": "Schur.SpectrumEnclosure",
+      "file": "Schur/SpectrumEnclosure.lean",
+      "bytes": 3944
+    },
+    {
+      "module": "Schur.SplitChildCases",
+      "file": "Schur/SplitChildCases.lean",
+      "bytes": 2658
+    },
+    {
+      "module": "Schur.SplitLocalCells",
+      "file": "Schur/SplitLocalCells.lean",
+      "bytes": 5843
+    },
+    {
+      "module": "Schur.SplitMaskValue",
+      "file": "Schur/SplitMaskValue.lean",
+      "bytes": 2545
+    },
+    {
+      "module": "Schur.SqrtUpperSchedule",
+      "file": "Schur/SqrtUpperSchedule.lean",
+      "bytes": 2817
+    },
+    {
+      "module": "Schur.StorageInvariant",
+      "file": "Schur/StorageInvariant.lean",
+      "bytes": 3240
+    },
+    {
+      "module": "Schur.StoredSign",
+      "file": "Schur/StoredSign.lean",
+      "bytes": 1164
+    },
+    {
+      "module": "Schur.StridedFillBounds",
+      "file": "Schur/StridedFillBounds.lean",
+      "bytes": 5199
+    },
+    {
+      "module": "Schur.StridedFillProgram",
+      "file": "Schur/StridedFillProgram.lean",
+      "bytes": 10387
+    },
+    {
+      "module": "Schur.StructuralBoundaryCallBounds",
+      "file": "Schur/StructuralBoundaryCallBounds.lean",
+      "bytes": 3057
+    },
+    {
+      "module": "Schur.StructuralCallBounds",
+      "file": "Schur/StructuralCallBounds.lean",
+      "bytes": 3628
+    },
+    {
+      "module": "Schur.StructuralLoopCallBounds",
+      "file": "Schur/StructuralLoopCallBounds.lean",
+      "bytes": 3728
+    },
+    {
+      "module": "Schur.StructuralPointCallBounds",
+      "file": "Schur/StructuralPointCallBounds.lean",
+      "bytes": 3486
+    },
+    {
+      "module": "Schur.StructuralReset",
+      "file": "Schur/StructuralReset.lean",
+      "bytes": 2067
+    },
+    {
+      "module": "Schur.SubdivisionAlgorithm",
+      "file": "Schur/SubdivisionAlgorithm.lean",
+      "bytes": 6990
+    },
+    {
+      "module": "Schur.SubdivisionCellDepth",
+      "file": "Schur/SubdivisionCellDepth.lean",
+      "bytes": 5522
+    },
+    {
+      "module": "Schur.SubdivisionCounters",
+      "file": "Schur/SubdivisionCounters.lean",
+      "bytes": 4238
+    },
+    {
+      "module": "Schur.SubdivisionEntryBudget",
+      "file": "Schur/SubdivisionEntryBudget.lean",
+      "bytes": 8307
+    },
+    {
+      "module": "Schur.SubdivisionInvariant",
+      "file": "Schur/SubdivisionInvariant.lean",
+      "bytes": 1712
+    },
+    {
+      "module": "Schur.SubdivisionLevelPrefixes",
+      "file": "Schur/SubdivisionLevelPrefixes.lean",
+      "bytes": 2526
+    },
+    {
+      "module": "Schur.SubdivisionMaskInvariant",
+      "file": "Schur/SubdivisionMaskInvariant.lean",
+      "bytes": 2080
+    },
+    {
+      "module": "Schur.SubdivisionNumericInvariant",
+      "file": "Schur/SubdivisionNumericInvariant.lean",
+      "bytes": 9161
+    },
+    {
+      "module": "Schur.SubdivisionPacketFit",
+      "file": "Schur/SubdivisionPacketFit.lean",
+      "bytes": 3147
+    },
+    {
+      "module": "Schur.SubdivisionPartition",
+      "file": "Schur/SubdivisionPartition.lean",
+      "bytes": 7328
+    },
+    {
+      "module": "Schur.SubdivisionPrefixProgress",
+      "file": "Schur/SubdivisionPrefixProgress.lean",
+      "bytes": 5074
+    },
+    {
+      "module": "Schur.SubdivisionPrefixes",
+      "file": "Schur/SubdivisionPrefixes.lean",
+      "bytes": 8291
+    },
+    {
+      "module": "Schur.SubdivisionStructure",
+      "file": "Schur/SubdivisionStructure.lean",
+      "bytes": 3680
+    },
+    {
+      "module": "Schur.SubroutineChosenBounds",
+      "file": "Schur/SubroutineChosenBounds.lean",
+      "bytes": 2598
+    },
+    {
+      "module": "Schur.SubroutineDescriptorTrace",
+      "file": "Schur/SubroutineDescriptorTrace.lean",
+      "bytes": 1077
+    },
+    {
+      "module": "Schur.SubroutineFrame",
+      "file": "Schur/SubroutineFrame.lean",
+      "bytes": 2787
+    },
+    {
+      "module": "Schur.SubroutineJumpNaturalBounds",
+      "file": "Schur/SubroutineJumpNaturalBounds.lean",
+      "bytes": 2215
+    },
+    {
+      "module": "Schur.SubroutineLiteralBounds",
+      "file": "Schur/SubroutineLiteralBounds.lean",
+      "bytes": 785
+    },
+    {
+      "module": "Schur.SubroutinePatchedJumpBounds",
+      "file": "Schur/SubroutinePatchedJumpBounds.lean",
+      "bytes": 1708
+    },
+    {
+      "module": "Schur.SubroutineReturnBounds",
+      "file": "Schur/SubroutineReturnBounds.lean",
+      "bytes": 1639
+    },
+    {
+      "module": "Schur.SubspaceGap",
+      "file": "Schur/SubspaceGap.lean",
+      "bytes": 5508
+    },
+    {
+      "module": "Schur.TapeLocality",
+      "file": "Schur/TapeLocality.lean",
+      "bytes": 3219
+    },
+    {
+      "module": "Schur.TerminalErrors",
+      "file": "Schur/TerminalErrors.lean",
+      "bytes": 6713
+    },
+    {
+      "module": "Schur.TraceProjector",
+      "file": "Schur/TraceProjector.lean",
+      "bytes": 2654
+    },
+    {
+      "module": "Schur.TraceRank",
+      "file": "Schur/TraceRank.lean",
+      "bytes": 4987
+    },
+    {
+      "module": "Schur.TraceRankBounds",
+      "file": "Schur/TraceRankBounds.lean",
+      "bytes": 6160
+    },
+    {
+      "module": "Schur.TraceRankCalls",
+      "file": "Schur/TraceRankCalls.lean",
+      "bytes": 5079
+    },
+    {
+      "module": "Schur.TraceRankControl",
+      "file": "Schur/TraceRankControl.lean",
+      "bytes": 6986
+    },
+    {
+      "module": "Schur.TraceRankControllerBounds",
+      "file": "Schur/TraceRankControllerBounds.lean",
+      "bytes": 4261
+    },
+    {
+      "module": "Schur.TraceRankControllerExecution",
+      "file": "Schur/TraceRankControllerExecution.lean",
+      "bytes": 5978
+    },
+    {
+      "module": "Schur.TraceRankControllerNatural",
+      "file": "Schur/TraceRankControllerNatural.lean",
+      "bytes": 4739
+    },
+    {
+      "module": "Schur.TraceRankControllerNaturalBounds",
+      "file": "Schur/TraceRankControllerNaturalBounds.lean",
+      "bytes": 2230
+    },
+    {
+      "module": "Schur.TraceRankExecution",
+      "file": "Schur/TraceRankExecution.lean",
+      "bytes": 8095
+    },
+    {
+      "module": "Schur.TraceRankGuard",
+      "file": "Schur/TraceRankGuard.lean",
+      "bytes": 6242
+    },
+    {
+      "module": "Schur.TraceRankLayout",
+      "file": "Schur/TraceRankLayout.lean",
+      "bytes": 4267
+    },
+    {
+      "module": "Schur.TraceRankProgram",
+      "file": "Schur/TraceRankProgram.lean",
+      "bytes": 3810
+    },
+    {
+      "module": "Schur.TriangularSolve",
+      "file": "Schur/TriangularSolve.lean",
+      "bytes": 5163
+    },
+    {
+      "module": "Schur.TrivialRanks",
+      "file": "Schur/TrivialRanks.lean",
+      "bytes": 3522
+    },
+    {
+      "module": "Schur.UniformQuantization",
+      "file": "Schur/UniformQuantization.lean",
+      "bytes": 4181
+    },
+    {
+      "module": "Schur.UniformQuantizationEvents",
+      "file": "Schur/UniformQuantizationEvents.lean",
+      "bytes": 4203
+    },
+    {
+      "module": "Schur.UniformQuantizedBits",
+      "file": "Schur/UniformQuantizedBits.lean",
+      "bytes": 4083
+    },
+    {
+      "module": "Schur.WorkBound",
+      "file": "Schur/WorkBound.lean",
+      "bytes": 2780
+    },
+    {
+      "module": "Solution",
+      "file": "Solution.lean",
+      "bytes": 499
+    }
+  ],
+  "excluded": [
+    ".lake caches",
+    "failed and exploratory Lean drafts",
+    "unused component and continuation targets",
+    "experimental software and data",
+    "manuscript outside the theorem excerpt"
+  ]
+}

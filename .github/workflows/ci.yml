@@ -1,0 +1,57 @@
+name: Proof checks
+
+# Manual by design: the complete comparison can require substantial resources.
+on:
+  workflow_dispatch:
+    inputs:
+      comparator:
+        description: Also run the full Lean and NanoDa comparison
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      # Pins taken from the official PalomarTemplate on 2026-11-20.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Check the local submission surface
+        run: python3 scripts/check-package.py --output verification/local/package-check.json
+      - name: Check metadata against the retained official schema
+        run: |
+          python3 -m pip install -r scripts/requirements.txt
+          python3 scripts/verify-metadata.py
+      - uses: leanprover/lean-action@38fbc41a8c28c4cbaec22d7f7de508ec2e7c0dd9
+        with:
+          build: false
+      - name: Build the theorem and independent statement
+        run: |
+          set -o pipefail
+          ulimit -n 65536
+          lake exe cache get
+          lake build Schur Solution Challenge
+          lake env lean verification/FullMainAxioms.lean | tee verification/local/main-axioms.log
+          python3 scripts/check-main-axioms.py verification/local/main-axioms.log
+      - name: Install the Comparator sandbox
+        if: inputs.comparator
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq bubblewrap
+          # This adjustment applies only to this disposable hosted runner.
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+      - name: Compare the complete theorem with Lean and NanoDa
+        if: inputs.comparator
+        run: |
+          set -o pipefail
+          bash scripts/verify-comparator.sh comparator.json | tee verification/local/main-comparator.log
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a
+        if: always()
+        with:
+          name: checking-evidence
+          path: verification/local/

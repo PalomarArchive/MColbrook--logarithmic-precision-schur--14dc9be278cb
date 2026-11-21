@@ -1,0 +1,19 @@
+{
+  "scope": "Actual local full-main NanoDa configuration; only num_threads differs from the pinned default",
+  "configuration": {
+    "export_file_path": "/tmp/tmp.XXNPQ08a",
+    "nat_extension": true,
+    "num_threads": 32,
+    "permitted_axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "string_extension": true,
+    "unpermitted_axiom_hard_error": false,
+    "use_stdin": false
+  },
+  "pinned_default_workers": 4,
+  "local_workers": 32,
+  "production_note": "Palomar supplies its own protected configuration and independently reruns the submitted snapshot."
+}

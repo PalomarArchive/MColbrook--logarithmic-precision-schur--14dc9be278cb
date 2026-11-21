@@ -1,0 +1,19 @@
+Command: <home>/.elan/toolchains/leanprover--lean4---v4.35.0-rc3/bin/leanexport Schur.MainSweepHeapResources -- SchurFormal.MainVM.main_suffix_heap_address
+Export exit: 0; elapsed: 16.609s; bytes: 14729122
+Command: <home>/.elan/toolchains/leanprover--lean4---v4.35.0-rc3/bin/con-ron --verified --jobs=32 --progress=1000 <development-root>/verification/work/main-suffix-canonical-export.ndjson
+con-ron: 1 inductive blocks modelled in-process: Lean.Syntax (30 generated records, checked by the fold as declarations and not counted as records of the file)
+con-ron: parse done: 4209 fold records — 4201 declarations after the 8 built-in prelude records (7 stream copies of prelude records dropped) t=0.150s (parse 0.150s)
+con-ron: install 0/4209 basis t=0.150s
+con-ron: install 1000/4209 def GroupWithZero.toDivInvMonoid t=0.801s
+con-ron: install 2000/4209 thm and_imp t=3.905s
+con-ron: install 3000/4209 def Lean.Omega.Coeffs.smul t=4.038s
+con-ron: install 4000/4209 inductive EquivLike t=4.098s
+con-ron: install done: 4209/4209 declarations installed, 3956 checks pending t=4.142s (install 3.992s)
+con-ron: check 1000/3956 definition AddZeroClass.toAddZero t=4.201s
+con-ron: check 2000/3956 theorem sub_eq_neg_add t=4.226s
+con-ron: check 3000/3956 theorem Lean.Omega.Constraint.combine_sat' t=4.273s
+con-ron: check done: 3956/3956 t=4.400s (check 0.258s)
+con-ron: done: parse 0.150s, install 3.992s, check 0.258s, 32 workers t=4.400s
+con-ron: accepted 4178 declarations (--verified)
+ConRon exit: 0; elapsed: 4.602s
+SSH attempt 1 exit: 0

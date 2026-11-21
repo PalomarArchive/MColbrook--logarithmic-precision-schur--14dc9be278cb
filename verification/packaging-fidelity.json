@@ -1,0 +1,15 @@
+{
+  "status": "PASS",
+  "proof_files_compared_byte_for_byte": 1436,
+  "challenge_unchanged": true,
+  "toolchain_unchanged": true,
+  "comparator_configuration_unchanged": true,
+  "python_scripts_parsed": [
+    "scripts/check-main-axioms.py",
+    "scripts/check-package.py",
+    "scripts/nanoda-workers.py",
+    "scripts/verify-metadata.py"
+  ],
+  "metadata_schema": "v0.4, jsonschema4.23.0",
+  "scope": "Packaging fidelity and retained checking evidence only. This packaging check does not rerun Lean; the completed full proof checks are reported separately in verification/check-result.json."
+}

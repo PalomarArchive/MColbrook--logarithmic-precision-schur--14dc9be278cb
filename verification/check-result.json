@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "date": "2026-11-21",
+  "theorem": "SchurFormal.main_result",
+  "challenge": "Challenge",
+  "solution": "Solution",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "lean_build": "PASS",
+  "main_axiom_audit": "PASS",
+  "comparator_statement_match": "PASS",
+  "nanoda_full_proof": "PASS",
+  "lean_default_kernel_full_proof": "PASS",
+  "nanoda_workers": 32,
+  "source_files_unchanged_during_run": true,
+  "supplemental_bundled_conron": "Reduction-fuel capacity limit; not part of the successful mandatory Comparator configuration.",
+  "proof_files_unchanged_from_development": 1436,
+  "manuscript_unchanged": true,
+  "palomar_production_acceptance_claimed": false,
+  "reproduce": "SCHUR_NANODA_THREADS=32 bash scripts/check-main.sh"
+}

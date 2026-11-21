@@ -1,0 +1,7 @@
+Schur decomposition with logarithmic precision in cubic time up to squared logarithmic factors
+Copyright 2026 Matthew J. Colbrook
+
+This formalisation was developed with AI assistance under the author's direction.
+It uses Lean and Mathlib, which retain their own contributor credits and licences.
+The operational statement design draws on the OpenProblemsInNLA IE-08 statement.
+See ATTRIBUTION.md and formalization.yaml for provenance and scope.

@@ -1,0 +1,7 @@
+Command: python scripts/verify-metadata.py (local temporary validator dependencies)
+PASS: formalization.yaml satisfies the retained official v0.4 schema
+The file uses JSON syntax, a subset of YAML.
+Python: 3.12.14
+jsonschema: 4.23.0
+Validation was performed locally. No metadata was sent to another machine.
+Exit: 0
