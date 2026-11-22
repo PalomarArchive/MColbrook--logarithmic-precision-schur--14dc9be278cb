@@ -1,7 +1,8 @@
 {
-  "date": "2026-11-20",
+  "date": "2026-11-22",
   "selection": "Exact recursive local import closure of Solution, plus the independent Challenge and a minimal Schur aggregate.",
-  "proof_bytes_unchanged": true,
+  "baseline_commit": "1769c1a5de5f358db748e2c562b98af326d5c87d",
+  "revised_proof_modules": ["Schur.MainFormationRunControl", "Schur.QRDotProgram"],
   "local_proof_modules": 1436,
   "files": [
     {
@@ -3917,7 +3918,7 @@
     {
       "module": "Schur.MainFormationRunControl",
       "file": "Schur/MainFormationRunControl.lean",
-      "bytes": 2013
+      "bytes": 3107
     },
     {
       "module": "Schur.MainFormationRunSetup",
@@ -5487,7 +5488,7 @@
     {
       "module": "Schur.QRDotProgram",
       "file": "Schur/QRDotProgram.lean",
-      "bytes": 4860
+      "bytes": 6116
     },
     {
       "module": "Schur.QRDotReversal",

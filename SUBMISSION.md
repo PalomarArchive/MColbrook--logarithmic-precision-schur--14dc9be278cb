@@ -29,17 +29,17 @@ detector.
 The toolchain at the resolved Mathlib revision was read directly from its
 canonical public source and retained as `sources/mathlib-lean-toolchain`.
 The packaged metadata validator passed locally, as shown in
-`verification/metadata-schema.log`. All 1,436 files in Solution's local proof
-closure were compared byte for byte with the development sources.
+`verification/metadata-schema.log`. The first package compared all 1,436
+files in Solution's local proof closure with the development sources.
+`verification/source-inventory.json` identifies the proofs revised for resubmission.
 
 ## Completed local verification and submission steps
 
-The complete submitted proof has now passed the full Lean build and exact
-three-axiom audit. Lean Comparator matched the main theorem against Challenge,
-and both NanoDa and Lean's default kernel accepted the full exported proof.
-The local comparison used 32 NanoDa workers, with all other checker settings
-unchanged. The actual output is retained in `verification/full-main-comparator.log`.
-All checked input files remained unchanged during the run.
+The resubmission uses a one-step branch lemma for the main program's two
+formation outcomes and an induction for the dot-product program counter.
+The [verification record](verification/check-result.json) identifies the
+checked proof and records the full build, main-theorem axiom audit, Comparator
+output and memory use with the pinned default of four NanoDa workers.
 
 Palomar's production verifier rebuilds the submitted public commit with its
 own protected configuration and pinned tools. Current production requires Lean
@@ -51,9 +51,9 @@ local checks are documented separately from Palomar's own verification.
 On the [submission form](https://submit.palomar-registry.org/), enter
 `MColbrook/logarithmic-precision-schur`, the full 40-character SHA of the
 public commit, and `comparator.json`. Leave the project directory and metadata
-path blank to use the root project and its `formalization.yaml`. For a first
-registration, leave the existing Palomar ID blank. Matthew J. Colbrook is the
-responsible author and maintainer named in the metadata. After signing in
+path blank to use the root project and its `formalization.yaml`. Leave the
+existing Palomar ID blank when retrying the unsuccessful submission. Matthew
+J. Colbrook is the responsible author and maintainer named in the metadata. After signing in
 with GitHub and submitting, save the status link to review Palomar's results
 and decide whether to register.
 

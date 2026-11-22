@@ -39,12 +39,11 @@ local proof dependency closure.
 
 ## Scope and checking status
 
-The exact submission proof passed the full Lean build, the three-axiom audit,
-and Lean Comparator against the independent Challenge. Both NanoDa and Lean's
-default kernel accepted the full exported proof. The local run used 32 NanoDa
-workers, changing only scheduling. No proof source changed during the checks.
-Exact commands, output and scope are in
-[verification/README.md](verification/README.md).
+The full Lean build and the main theorem's three-axiom audit passed.
+NanoDa and Lean's default kernel accepted the full proof against the
+independent Challenge. Comparator ran with four NanoDa workers and a 24 GiB
+hard limit. Its sampled peak was 5.46 GiB. The
+[verification record](verification/check-result.json) identifies the exact exports.
 
 The arithmetic model allows unrestricted binary exponents and rounds half
 ties upward. The result is a unit-operation theorem. It does not certify a

@@ -61,7 +61,6 @@ schedule its complete failure ledger is at most `31*p/32`, so the final
 `1-p` conclusion follows. The paper's sharper intermediate coefficient 576
 and `5*p/8` ledger are not part of the formal verification claim.
 
-The mathematical statement has passed a separate AI fidelity review. The
-complete submission has also passed Lean Comparator, including full NanoDa
-and Lean default-kernel verification. The local run used 32 NanoDa workers
-without changing the proof, allowed axioms or checker semantics.
+The mathematical statement has passed a separate AI fidelity review.
+The [verification record](verification/check-result.json) gives the exact
+exports, checker results and memory measurements for the full main theorem.

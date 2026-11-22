@@ -50,14 +50,38 @@ instance dotProgram_literals : NeZero dotProgram.literals :=
     rw [if_pos hp]
     cases hcode : multiplyProgram.code pc <;> rfl
 
+private theorem dot_linear_pc_step {inputOrder cap b : ℕ}
+    (A : Matrix (Fin inputOrder) (Fin inputOrder) ℂ) (tape : Fin cap → Bool)
+    (s : MachineState multiplyProgram) (j : Fin 22)
+    (hpc : s.pc.val = 11 + j.val) (hs : s.status = .running)
+    (hp : s.precision = some b) :
+    (transition multiplyProgram A tape s).pc.val = 12 + j.val ∧
+    (transition multiplyProgram A tape s).status = .running ∧
+    (transition multiplyProgram A tape s).precision = some b := by
+  fin_cases j <;> simp [transition, multiplyProgram, hpc, hs, hp]
+
 theorem source_dot_inner_pc {inputOrder cap : ℕ}
     (A : Matrix (Fin inputOrder) (Fin inputOrder) ℂ) (tape : Fin cap → Bool)
     (s : MachineState multiplyProgram) (b m a c i j k : ℕ)
     (h : DotReady s b m a c i j (k+1)) (t : Fin 24) :
     (runFrom multiplyProgram A tape s t.val).pc.val = 10+t.val := by
-  fin_cases t <;>
-    simp [runFrom, transition, multiplyProgram, h.pc, h.status, h.precision,
-      h.remaining, h.zero, h.one, naturalOperation, realOperation]
+  have invariant (u : ℕ) (hu : u < 24) :
+      (runFrom multiplyProgram A tape s u).pc.val = 10 + u ∧
+      (runFrom multiplyProgram A tape s u).status = .running ∧
+      (runFrom multiplyProgram A tape s u).precision = some b := by
+    induction u with
+    | zero => exact ⟨congrArg Fin.val h.pc, h.status, h.precision⟩
+    | succ u ih =>
+      cases u with
+      | zero =>
+        simp [runFrom, transition, multiplyProgram, h.pc, h.status,
+          h.precision, h.remaining, h.zero]
+      | succ v =>
+        obtain ⟨hp, hr, hb⟩ := ih (by omega)
+        have he := dot_linear_pc_step A tape (runFrom multiplyProgram A tape s (v+1))
+          (⟨v, by omega⟩ : Fin 22) (by change _ = 11 + v; omega) hr hb
+        exact ⟨he.1.trans (by change 12 + v = 10 + (v + 1 + 1); omega), he.2⟩
+  exact (invariant t.val t.isLt).1
 
 theorem source_dot_body_prefix {inputOrder cap : ℕ}
     (A : Matrix (Fin inputOrder) (Fin inputOrder) ℂ) (tape : Fin cap → Bool)

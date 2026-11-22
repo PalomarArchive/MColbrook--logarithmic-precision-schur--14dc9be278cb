@@ -1,5 +1,6 @@
 {
   "status": "PASS",
+  "baseline_commit": "1769c1a5de5f358db748e2c562b98af326d5c87d",
   "proof_files_compared_byte_for_byte": 1436,
   "challenge_unchanged": true,
   "toolchain_unchanged": true,

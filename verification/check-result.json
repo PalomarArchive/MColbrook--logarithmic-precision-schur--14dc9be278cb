@@ -1,9 +1,10 @@
 {
   "status": "PASS",
-  "date": "2026-11-21",
+  "date": "2026-11-22",
   "theorem": "SchurFormal.main_result",
   "challenge": "Challenge",
   "solution": "Solution",
+  "lean_toolchain": "v4.35.0-rc3",
   "permitted_axioms": [
     "propext",
     "Classical.choice",
@@ -14,11 +15,62 @@
   "comparator_statement_match": "PASS",
   "nanoda_full_proof": "PASS",
   "lean_default_kernel_full_proof": "PASS",
-  "nanoda_workers": 32,
-  "source_files_unchanged_during_run": true,
-  "supplemental_bundled_conron": "Reduction-fuel capacity limit; not part of the successful mandatory Comparator configuration.",
-  "proof_files_unchanged_from_development": 1436,
-  "manuscript_unchanged": true,
+  "nanoda_workers": 4,
+  "bounded_comparator": {
+    "command": "lake comparator --config <protected-config> --challenge-from-export <challenge-export> --solution-from-export <solution-export>",
+    "cpus": 16,
+    "memory_high_bytes": 24696061952,
+    "memory_max_bytes": 25769803776,
+    "swap_max_bytes": 0,
+    "sample_interval_seconds": 1,
+    "sampled_peak_bytes": 5862035456,
+    "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0
+    },
+    "elapsed_seconds": 2012.1,
+    "exit_code": 0,
+    "output": [
+      "Running nanoda kernel on solution",
+      "nanoda kernel accepts the solution",
+      "Running Lean default kernel on solution",
+      "Lean default kernel accepts the solution",
+      "Your solution is okay!"
+    ]
+  },
+  "proof_inputs": {
+    "count": 1443,
+    "sha256": "d339dab43e030be40487b54952e56934c48ee7f64fe1a8e2cc970c4788441549",
+    "method": "For each input in ascending relative path order, append its lowercase SHA-256, two spaces, its path and LF. Hash the resulting ASCII bytes. Inputs are the 1,436 Solution closure files in source-inventory.json plus Challenge.lean, Schur.lean, verification/FullMainAxioms.lean, comparator.json, lake-manifest.json, lakefile.toml and lean-toolchain."
+  },
+  "exports": {
+    "challenge_sha256": "99177cce776e245d2260ea4c9a03dda8dcfa23a041920354dc776023931bf002",
+    "solution_sha256": "bf1a34852ee9c5d6cef8d79a11db1baff609d996158388a5118a257a270e5c5d",
+    "solution_bytes": 1077833355,
+    "normal_lake_build_export_matched": true
+  },
+  "original_commit": "1769c1a5de5f358db748e2c562b98af326d5c87d",
+  "original_comparator": {
+    "nanoda_exit": 137,
+    "memory_limit_bytes": 33042522112,
+    "sampled_peak_bytes": 33042305024,
+    "oom_kills": 1
+  },
+  "advisory_conron": {
+    "release": "v4.36.0-rc1",
+    "binary_sha256": "4e5616d94374cae37324dad2594f6230c2bb2297240249fc78ff508f3bc5acef",
+    "flags": [
+      "--jobs=2",
+      "--verified"
+    ],
+    "exit_code": 3,
+    "result": "declined/fuel-exhausted",
+    "declaration": "SchurFormal.MainVM.main_sweep_private_suffix_outside",
+    "elapsed_seconds": 688.245
+  },
   "palomar_production_acceptance_claimed": false,
-  "reproduce": "SCHUR_NANODA_THREADS=32 bash scripts/check-main.sh"
+  "reproduce": "bash scripts/check-main.sh"
 }

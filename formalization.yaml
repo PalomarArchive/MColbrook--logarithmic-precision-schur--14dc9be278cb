@@ -81,7 +81,7 @@
           "spend_usd": "not tracked",
           "hardware": "Local workstation and remote Linux proof builds"
         },
-        "prompting_notes": "The author requested the full main theorem without statement weakening or unproved assumptions, independent AI checks, and an unchanged manuscript and numerical files. An earlier full comparison was deferred, then the author explicitly authorised completion. The successful full local run used a scheduling-only 32-worker NanoDa adapter with the same pinned checker and axiom settings."
+        "prompting_notes": "The author requested the full main theorem, independent AI checks and a repair for the verifier's memory exhaustion. Codex refactored the formation branch proofs and the dot-product program-counter proof. The original package used a 32-worker NanoDa adapter for local verification. The resubmission uses the pinned four-worker default."
       }
     ],
     "notes": "Human authorship and responsibility are distinct from the material AI contribution. There is no claim of independent human certification."
@@ -116,17 +116,13 @@
     "mathlib": "c55e6e786f49471c72fbddbec5415808896aec1e",
     "dependency_lock": "lake-manifest.json",
     "local_static_check": "python3 scripts/check-package.py --output verification/package-check.json",
-    "reproduce_full_check": "SCHUR_NANODA_THREADS=32 bash scripts/check-main.sh",
+    "reproduce_full_check": "bash scripts/check-main.sh",
     "full_main_comparator": "PASS: complete local main-theorem comparison, NanoDa and Lean default kernel",
     "evidence_index": "verification/README.md",
     "evidence": [
       "verification/check-result.json",
-      "verification/full-submission-check.log",
-      "verification/full-main-comparator.log",
-      "verification/full-main-axioms.log",
-      "verification/full-main-axiom-policy.log",
-      "verification/checker-versions.log",
-      "verification/checker-configuration.json"
+      "verification/source-inventory.json",
+      "verification/package-check.json"
     ]
   },
   "acknowledgements": "Lean, Mathlib and its contributors, the public OpenProblemsInNLA statement infrastructure, Palomar's public submission documentation, and OpenAI Codex assistance."

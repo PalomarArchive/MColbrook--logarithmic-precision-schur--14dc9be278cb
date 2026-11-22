@@ -4,7 +4,7 @@
   "policy_checked": "Official Palomar submission requirements inspected 2026-11-20; minimum v4.35.0-rc2",
   "root": ".",
   "file_count": 1493,
-  "package_bytes_excluding_build_caches": 11919729,
+  "package_bytes_excluding_build_caches": 11926189,
   "solution_local_module_count": 1436,
   "challenge_lines": 310,
   "challenge_bytes": 14005,
